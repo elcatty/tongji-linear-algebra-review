@@ -5135,6 +5135,34 @@ export const RESOURCES = [
       "习题册"
     ],
     "free": true
+  },
+  {
+    "id": "r-textbook6",
+    "title": "同济《线性代数》第六版（PDF）",
+    "source": "GitHub 开源重建",
+    "type": "教材",
+    "url": "assets/materials/tongji-linear-algebra-6e.pdf",
+    "why": "第六版与第七版主体结构一致，可作为教材对照；本站按第七版章节整理。",
+    "how": "以第七版为主，第六版用于补充例题与习题。",
+    "tags": [
+      "教材",
+      "PDF"
+    ],
+    "free": true
+  },
+  {
+    "id": "r-workbook6",
+    "title": "同济《线性代数》第六版 做题本（PDF）",
+    "source": "GitHub 开源重建",
+    "type": "习题",
+    "url": "assets/materials/workbook-tongji-linear-algebra-6e.pdf",
+    "why": "只保留题干的做题本，适合打印后反复练习。",
+    "how": "先做，再对照本站题库解析。",
+    "tags": [
+      "做题本",
+      "PDF"
+    ],
+    "free": true
   }
 ];
 export const STUDY_TIPS = [
