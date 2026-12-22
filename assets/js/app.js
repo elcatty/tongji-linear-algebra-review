@@ -364,7 +364,7 @@ function filteredQuestions() {  const st = Store.get();
     if (ui.quizType !== '全部' && q.type !== ui.quizType) return false;
     if (ui.quizStatus === '未做' && st.quizStats[q.id]) return false;
     if (ui.quizStatus === '错题' && !st.wrong[q.id]) return false;
-    if (ui.quizStatus === '收藏' && !st.bookmarks.includes(q.id)) return false;
+    if (ui.quizStatus === '收藏题目' && !st.bookmarks.includes(q.id)) return false;
     if (ui.quizStatus === '已掌握' && !(st.quizStats[q.id] && st.quizStats[q.id].wrong === 0 && st.quizStats[q.id].right > 0)) return false;
     const kw = ui.quizQuery.trim().toLowerCase();
     if (kw) {
@@ -379,7 +379,7 @@ function renderQuiz(ctx) {
   if (ctx.query.chapter) ui.quizChapter = ctx.query.chapter;
   const chapters = ['全部', ...CHAPTERS.map((c) => c.id)];
   const types = ['全部', 'choice', 'fill', 'calc', 'proof', 'short'];
-  const statuses = ['全部', '未做', '错题', '收藏', '已掌握'];
+  const statuses = ['全部', '未做', '错题', '收藏题目', '已掌握'];
   const list = filteredQuestions();
   const st = Store.get();
   return `
@@ -405,13 +405,20 @@ function renderQuestion(ctx, qid) {
   const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
   const relatedNotes = CONCEPT_NOTES.filter((n) => n.chapter === q.chapter).slice(0, 4);
   return `
-  <div class="row row--between row--wrap" style="margin-bottom:14px;"><a class="btn btn--ghost btn--sm" href="#/quiz">${icon('arrowRight', 14)} 返回题库</a><div class="chip-row"><span class="chip">${esc(chapterLabel(q.chapter))}</span><span class="chip">${esc(typeLabel(q.type))}</span><span class="chip">难度 ${'★'.repeat(q.difficulty || 2)}</span></div></div>
+  <div class="row row--between row--wrap" style="margin-bottom:14px;">
+    <a class="btn btn--ghost btn--sm" href="#/quiz">${icon('arrowRight', 14)} 返回题库</a>
+    <div class="q-toolbar">
+      <div class="chip-row"><span class="chip">${esc(chapterLabel(q.chapter))}</span><span class="chip">${esc(typeLabel(q.type))}</span><span class="chip">难度 ${'★'.repeat(q.difficulty || 2)}</span></div>
+      <button class="btn btn--ghost btn--sm q-fav-btn ${bm ? 'is-on' : ''}" type="button" data-toggle-bookmark="${esc(q.id)}" aria-pressed="${bm}" title="${bm ? '取消收藏题目' : '收藏题目'}">${icon('bookmark', 16)} ${bm ? '已收藏' : '收藏题目'}</button>
+      ${next ? `<a class="btn btn--accent btn--sm q-next-btn" href="#/quiz/q/${esc(next.id)}" title="下一题" aria-label="下一题">${icon('arrowRight', 18)}</a>` : `<button class="btn btn--ghost btn--sm q-next-btn" type="button" disabled title="已经是最后一题" aria-label="已经是最后一题">${icon('arrowRight', 18)}</button>`}
+    </div>
+  </div>
   <article class="card" style="padding:clamp(18px,3vw,32px);">
     <div class="card__label">QUESTION · ${esc(q.id)}</div>
     <h1 style="font-family:var(--font-serif);font-size:clamp(24px,3vw,34px);line-height:1.3;margin:8px 0 14px;">${esc(q.title || '题目')}</h1>
     <div class="md-body q-body">${q.question || ''}</div>
     ${q.options?.length ? `<div class="q-options">${q.options.map((o, i) => `<div class="q-option"><span>${String.fromCharCode(65 + i)}.</span><span>${o}</span></div>`).join('')}</div>` : ''}
-    <div class="btn-row" style="margin-top:18px;"><button class="btn btn--accent" type="button" data-show-answer>${icon('eye', 16)} 显示答案与解析</button><button class="btn btn--ghost" type="button" data-quiz-right="${esc(q.id)}">${icon('checkCircle', 16)} 我会了</button><button class="btn btn--ghost" type="button" data-quiz-wrong="${esc(q.id)}">${icon('alert', 16)} 还要练</button><button class="btn btn--ghost" type="button" data-toggle-bookmark="${esc(q.id)}">${icon('bookmark', 16)} ${bm ? '已收藏' : '收藏'}</button></div>
+    <div class="btn-row" style="margin-top:18px;"><button class="btn btn--accent" type="button" data-show-answer>${icon('eye', 16)} 显示答案与解析</button><button class="btn btn--ghost" type="button" data-quiz-right="${esc(q.id)}">${icon('checkCircle', 16)} 我会了</button><button class="btn btn--ghost" type="button" data-quiz-wrong="${esc(q.id)}">${icon('alert', 16)} 还要练</button></div>
     <div class="answer-panel" id="answerPanel" hidden>
       <div class="callout callout--green" style="margin-top:18px;">${icon('checkCircle', 17)}<div><strong>${q.answerLabel || (q.type === 'proof' ? '证明' : '答案')}</strong><div class="md-body">${q.answer || ''}</div></div></div>
       ${q.explanation ? `<div class="callout" style="margin-top:12px;">${icon('lightbulb', 17)}<div><strong>解析</strong><div class="md-body">${q.explanation}</div></div></div>` : ''}
