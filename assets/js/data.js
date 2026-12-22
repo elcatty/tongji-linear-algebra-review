@@ -2938,7 +2938,7 @@ export const NOTES = [
     "chapter": "ch6",
     "section": "测验卷",
     "title": "6-3 线性空间与线性变换测验卷（原书 p77–p80）",
-    "html": "<div class=\"callout \"><div><strong>这份卷子考什么</strong><div><p>子空间验证、基与坐标、过渡矩阵、线性变换在基下的矩阵、像与核。\n这一章抽象，但套路固定：<strong>先验证封闭，再找基，最后算矩阵</strong>。</p>\n</div></div></div>\n<hr>\n<h2>一、基本题</h2>\n<h3>1. 迹为零的二阶矩阵空间</h3>\n<p>以 $\\mathfrak{sl}(2,\\mathbb R)$ 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。</p>\n<p>(1) 试验证该集合对于矩阵的加法和数乘运算构成实数域上的线性空间；</p>\n<p>(2) 验证</p>\n<p>$$\nA_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nA_2=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix},\\\nA_3=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>为该空间的一组基，并写出 $M=\\begin{pmatrix}2&3\\\\-1&-2\\end{pmatrix}$ 在这组基下的坐标；</p>\n<p>(3) 试再写出该空间的一组基，并求出由这组基到 $A_1,A_2,A_3$ 的过渡矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 迹是线性的：$\\operatorname{tr}(A+B)=\\operatorname{tr}A+\\operatorname{tr}B$，$\\operatorname{tr}(kA)=k\\operatorname{tr}A$，故迹为零的矩阵对加法、数乘封闭，非空，构成子空间。</p>\n<p>(2) $A_1,A_2,A_3$ 线性无关且张成整个空间（任意迹零矩阵 $\\begin{pmatrix}a&b\\\\c&-a\\end{pmatrix}=aA_1+bA_2+cA_3$）。故是基。$M=2A_1+3A_2-A_3$，坐标为 $(2,3,-1)^T$。</p>\n<p>(3) 例如取</p>\n<p>$$\nB_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nB_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},\\\nB_3=\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix},\n$$</p>\n<p>过渡矩阵按 $B_j$ 在 $A$ 下的坐标作列即可。</p>\n<p><strong>答案</strong>：(2) $(2,3,-1)^T$；(3) 见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（坐标、过渡矩阵）</p>\n<h3>2. 多项式函数空间上的求导</h3>\n<p>函数集合</p>\n<p>$$\nV_3=\\{(a_2x^2+a_1x+a_0)e^x\\mid a_0,a_1,a_2\\in\\mathbb R\\}\n$$</p>\n<p>对于函数的线性运算构成 3 维实线性空间。证明：求导算子 $D:f\\mapsto f'$ 为 $V_3$ 上的线性变换，并给出 $D$ 在基 $\\alpha_1=x^2e^x,\\alpha_2=xe^x,\\alpha_3=e^x$ 下的矩阵。</p>\n<p><strong>证明/解</strong>：</p>\n<p>$$\nD(f+g)=(f+g)'=f'+g'=D(f)+D(g),\n$$</p>\n<p>$$\nD(kf)=(kf)'=kf'=kD(f).\n$$</p>\n<p>故 $D$ 线性。</p>\n<p>计算：</p>\n<p>$$\nD(\\alpha_1)=(x^2+2x)e^x=\\alpha_1+2\\alpha_2,\n$$</p>\n<p>$$\nD(\\alpha_2)=(x+1)e^x=\\alpha_2+\\alpha_3,\\qquad\nD(\\alpha_3)=e^x=\\alpha_3.\n$$</p>\n<p>按列排：</p>\n<p>$$\nA=\\begin{pmatrix}\n1&0&0\\\\\n2&1&0\\\\\n0&1&1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$A$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<h3>3. 三个向量张成的空间</h3>\n<p>已知</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix},\n$$</p>\n<p>由它们生成的向量空间为 $V$，$\\mathbb R^3$ 为所有 3 维向量所构成的线性空间。问：</p>\n<p>(1) $t$ 为何值时，$V\\ne\\mathbb R^3$，为什么？</p>\n<p>(2) $t$ 为何值时，$V=\\mathbb R^3$，为什么？</p>\n<p><strong>解</strong>：按题面</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\quad\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix}=-\\alpha_1,\\quad\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\t\\end{pmatrix}.\n$$</p>\n<p>$\\alpha_1,\\alpha_2$ 成比例，故 $V=\\operatorname{span}\\{\\alpha_1,\\alpha_3\\}$，维数最多为 2。$\\alpha_3$ 与 $\\alpha_1$ 不成比例（前两个分量 $1,1$ 与 $1,2$ 不成比例），故对任意 $t$，$\\dim V=2$。</p>\n<p>因此：</p>\n<ul>\n<li>对任意 $t$，$V\\ne\\mathbb R^3$；</li>\n<li>不存在 $t$ 使 $V=\\mathbb R^3$。</li>\n</ul>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写「$t=5$ 时 $V\\ne\\mathbb R^3$；$t\\ne5$ 时 $V=\\mathbb R^3$」。按照片中的 $\\alpha_2=-\\alpha_1$，这个结论不成立；原书该题很可能有一处符号/分量印错（例如 $\\alpha_2=(-1,2,3)^T$ 时才会出现临界 $t$）。以题面为准，考试遇到时先看 $\\alpha_2$ 是否真的等于 $-\\alpha_1$。</p>\n</div></div></div>\n<p><strong>答案</strong>：按题面，对任意 $t$ 都有 $V\\ne\\mathbb R^3$，不存在使 $V=\\mathbb R^3$ 的 $t$（答案键的 $t=5$ 存疑）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n<h3>4. 矩阵方程的解空间</h3>\n<p>设 $A$ 为已知的 $m\\times n$ 矩阵，集合 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }n\\text{ 阶方阵}\\}$。</p>\n<p>(1) 验证 $V$ 对矩阵的加法和数乘构成实数域上的线性空间；</p>\n<p>(2) 当 $A=(0,1)$ 时，求线性空间 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }2\\text{ 阶方阵}\\}$ 的一组基。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 若 $AX_1=O,AX_2=O$，则 $A(X_1+X_2)=O$，$A(kX_1)=O$，故封闭；零矩阵在 $V$ 中。</p>\n<p>(2) $A=(0,1)$，$AX$ 取 $X$ 的第 2 行。$AX=O$ 即 $X$ 的第 2 行为零。故</p>\n<p>$$\nE_{11}=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\quad\nE_{21}=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>构成一组基（第 1 行任意，第 2 行为零，维数 2）。</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<h3>5. 求生成空间的维数与基</h3>\n<p>设 $V$ 是由向量</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\1\\\\4\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}0\\\\-1\\\\3\\\\2\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}3\\\\0\\\\7\\\\14\\end{pmatrix},\\\n\\alpha_4=\\begin{pmatrix}1\\\\-1\\\\2\\\\0\\end{pmatrix},\\\n\\alpha_5=\\begin{pmatrix}2\\\\1\\\\5\\\\6\\end{pmatrix}\n$$</p>\n<p>所生成的向量空间，求 $V$ 的维数与一组基。</p>\n<p><strong>解</strong>：以 $\\alpha_1,\\dots,\\alpha_5$ 为列作矩阵，行变换化行最简形，主元落在第 1、2、4 列，故</p>\n<p>$$\n\\dim V=3,\n$$</p>\n<p>一组基为 $\\alpha_1,\\alpha_2,\\alpha_4$。</p>\n<p><strong>答案</strong>：3 维；基 $\\alpha_1,\\alpha_2,\\alpha_4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n<h3>6. 对称矩阵空间上的合同变换</h3>\n<p>记 2 阶实对称矩阵的全体为 $S$。</p>\n<p>(1) 证明：$S$ 对矩阵的线性运算构成 3 维实线性空间；</p>\n<p>(2) 证明：合同变换 $T(A)=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}A\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}^T$ 是 $S$ 上的线性变换；</p>\n<p>(3) 取 $S$ 的一组基 $A_1=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},A_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},A_3=\\begin{pmatrix}0&0\\\\0&1\\end{pmatrix}$，求 $T$ 在基 $A_1,A_2,A_3$ 下的矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 对称矩阵对加法、数乘封闭；维数 3，基如上。</p>\n<p>(2) 合同变换对 $A$ 线性（左乘、右乘固定矩阵是线性的）。</p>\n<p>(3) 计算 $T(A_j)=PA_jP^T$，按列排得</p>\n<p>$$\nM=\\begin{pmatrix}\n1&0&0\\\\\n1&1&0\\\\\n1&2&1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（合同变换）</p>\n<h3>7. 迹的投影变换</h3>\n<p>设 $\\mathbb R^{n\\times n}$ 为所有 $n$ 阶实方阵关于矩阵加法和数乘构成的实线性空间，定义 $\\mathbb R^{n\\times n}$ 上的变换 $T$ 如下：对任意 $A\\in\\mathbb R^{n\\times n}$，</p>\n<p>$$\nT(A)=A-\\frac1n\\operatorname{tr}(A)E.\n$$</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^{n\\times n}$ 上的一个线性变换；</p>\n<p>(2) 设 $n=2$，求 $T$ 在 $\\mathbb R^{2\\times2}$ 的基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 迹线性，故 $T$ 线性。</p>\n<p>(2) $n=2$ 时 $T(A)=A-\\frac12\\operatorname{tr}(A)E$。逐基计算：</p>\n<p>$$\nT(E_{11})=\\frac12E_{11}-\\frac12E_{22},\\quad\nT(E_{12})=E_{12},\n$$</p>\n<p>$$\nT(E_{21})=E_{21},\\quad\nT(E_{22})=-\\frac12E_{11}+\\frac12E_{22}.\n$$</p>\n<p>按列排：</p>\n<p>$$\nM=\\begin{pmatrix}\n\\frac12&0&0&-\\frac12\\\\[3pt]\n0&1&0&0\\\\[3pt]\n0&0&1&0\\\\[3pt]\n-\\frac12&0&0&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<hr>\n<h2>二、附加题</h2>\n<h3>8. 一般矩阵乘法定义的变换</h3>\n<p>定义映射 $T:\\mathbb R^{2\\times2}\\to\\mathbb R^{2\\times2}$ 为</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}A.\n$$</p>\n<p>(1) 证明：$T$ 为 $\\mathbb R^{2\\times2}$ 上的线性变换；</p>\n<p>(2) 求 $T$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵；</p>\n<p>(3) 已知 $\\mathbb R^{2\\times2}$ 中的元素 $A$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的坐标为 $(1,2,3,4)^T$，求 $T(A)$；</p>\n<p>(4) 是否存在一组基，使得 $T$ 在这组基下的矩阵为对角阵？如存在，求出这组基和相应的对角阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 左乘固定矩阵是线性的。</p>\n<p>(2) 逐基计算：</p>\n<p>$$\nM=\\begin{pmatrix}\n1&1&2&2\\\\\n0&0&0&0\\\\\n0&1&\\frac12&-\\frac12\\\\\n0&-1&-\\frac12&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p>(3) 坐标为 $(1,2,3,4)$ 的矩阵 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，故</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}\n\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\n=\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}.\n$$</p>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写 $T(A)=\\begin{pmatrix}17&3\\\\0&0\\end{pmatrix}$，与题面坐标 $(1,2,3,4)$ 不符；按题面计算应为 $\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}$。若原书坐标顺序或数值不同，以原书为准。</p>\n</div></div></div>\n<p>(4) $M$ 的特征值为 $1,0,0,0$，但 $R(M)=2$，几何重数与代数重数不一致，故不能对角化。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n<hr>\n<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>迹零空间，维数 3</td>\n</tr>\n<tr>\n<td>2</td>\n<td>求导把 $x^2e^x$ 降次</td>\n</tr>\n<tr>\n<td>3</td>\n<td>生成空间维数</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$AX=0$ 逐行约束</td>\n</tr>\n<tr>\n<td>5</td>\n<td>行最简形找主元列</td>\n</tr>\n<tr>\n<td>6</td>\n<td>合同变换的矩阵</td>\n</tr>\n<tr>\n<td>7</td>\n<td>迹的投影</td>\n</tr>\n<tr>\n<td>8</td>\n<td>左乘矩阵的矩阵表示</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-2\" data-wiki=\"6-2 线性变换及其矩阵表示\">6-2 线性变换及其矩阵表示</a> ｜ <strong>返回</strong>：<span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：习题册-首页\">习题册-首页</span> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
+    "html": "<div class=\"callout \"><div><strong>这份卷子考什么</strong><div><p>子空间验证、基与坐标、过渡矩阵、线性变换在基下的矩阵、像与核。\n这一章抽象，但套路固定：<strong>先验证封闭，再找基，最后算矩阵</strong>。</p>\n</div></div></div>\n<hr>\n<h2>一、基本题</h2>\n<h3>1. 迹为零的二阶矩阵空间</h3>\n<p>以 $\\mathfrak{sl}(2,\\mathbb R)$ 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。</p>\n<p>(1) 试验证该集合对于矩阵的加法和数乘运算构成实数域上的线性空间；</p>\n<p>(2) 验证</p>\n<p>$$\nA_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nA_2=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix},\\\nA_3=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>为该空间的一组基，并写出 $M=\\begin{pmatrix}2&3\\\\-1&-2\\end{pmatrix}$ 在这组基下的坐标；</p>\n<p>(3) 试再写出该空间的一组基，并求出由这组基到 $A_1,A_2,A_3$ 的过渡矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 迹是线性的：$\\operatorname{tr}(A+B)=\\operatorname{tr}A+\\operatorname{tr}B$，$\\operatorname{tr}(kA)=k\\operatorname{tr}A$，故迹为零的矩阵对加法、数乘封闭，非空，构成子空间。</p>\n<p>(2) $A_1,A_2,A_3$ 线性无关且张成整个空间（任意迹零矩阵 $\\begin{pmatrix}a&b\\\\c&-a\\end{pmatrix}=aA_1+bA_2+cA_3$）。故是基。$M=2A_1+3A_2-A_3$，坐标为 $(2,3,-1)^T$。</p>\n<p>(3) 例如取</p>\n<p>$$\nB_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nB_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},\\\nB_3=\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix},\n$$</p>\n<p>过渡矩阵按 $B_j$ 在 $A$ 下的坐标作列即可。</p>\n<p><strong>答案</strong>：(2) $(2,3,-1)^T$；(3) 见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（坐标、过渡矩阵）</p>\n<h3>2. 多项式函数空间上的求导</h3>\n<p>函数集合</p>\n<p>$$\nV_3=\\{(a_2x^2+a_1x+a_0)e^x\\mid a_0,a_1,a_2\\in\\mathbb R\\}\n$$</p>\n<p>对于函数的线性运算构成 3 维实线性空间。证明：求导算子 $D:f\\mapsto f'$ 为 $V_3$ 上的线性变换，并给出 $D$ 在基 $\\alpha_1=x^2e^x,\\alpha_2=xe^x,\\alpha_3=e^x$ 下的矩阵。</p>\n<p><strong>证明/解</strong>：</p>\n<p>$$\nD(f+g)=(f+g)'=f'+g'=D(f)+D(g),\n$$</p>\n<p>$$\nD(kf)=(kf)'=kf'=kD(f).\n$$</p>\n<p>故 $D$ 线性。</p>\n<p>计算：</p>\n<p>$$\nD(\\alpha_1)=(x^2+2x)e^x=\\alpha_1+2\\alpha_2,\n$$</p>\n<p>$$\nD(\\alpha_2)=(x+1)e^x=\\alpha_2+\\alpha_3,\\qquad\nD(\\alpha_3)=e^x=\\alpha_3.\n$$</p>\n<p>按列排：</p>\n<p>$$\nA=\\begin{pmatrix}\n1&0&0\\\\\n2&1&0\\\\\n0&1&1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$A$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<h3>3. 三个向量张成的空间</h3>\n<p>已知</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\t\\end{pmatrix},\n$$</p>\n<p>由它们生成的向量空间为 $V$，$\\mathbb R^3$ 为所有 3 维向量所构成的线性空间。问：</p>\n<p>(1) $t$ 为何值时，$V\\ne\\mathbb R^3$，为什么？</p>\n<p>(2) $t$ 为何值时，$V=\\mathbb R^3$，为什么？</p>\n<p><strong>解</strong>：按题面</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\quad\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix}=-\\alpha_1,\\quad\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\t\\end{pmatrix}.\n$$</p>\n<p>$\\alpha_1,\\alpha_2$ 成比例，故 $V=\\operatorname{span}\\{\\alpha_1,\\alpha_3\\}$，维数最多为 2。$\\alpha_3$ 与 $\\alpha_1$ 不成比例（前两个分量 $1,1$ 与 $1,2$ 不成比例），故对任意 $t$，$\\dim V=2$。</p>\n<p>因此：</p>\n<ul>\n<li>对任意 $t$，$V\\ne\\mathbb R^3$；</li>\n<li>不存在 $t$ 使 $V=\\mathbb R^3$。</li>\n</ul>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写「$t=5$ 时 $V\\ne\\mathbb R^3$；$t\\ne5$ 时 $V=\\mathbb R^3$」。按照片中的 $\\alpha_2=-\\alpha_1$，这个结论不成立；原书该题很可能有一处符号/分量印错（例如 $\\alpha_2=(-1,2,3)^T$ 时才会出现临界 $t$）。以题面为准，考试遇到时先看 $\\alpha_2$ 是否真的等于 $-\\alpha_1$。</p>\n</div></div></div>\n<p><strong>答案</strong>：按题面，对任意 $t$ 都有 $V\\ne\\mathbb R^3$，不存在使 $V=\\mathbb R^3$ 的 $t$（答案键的 $t=5$ 存疑）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n<h3>4. 矩阵方程的解空间</h3>\n<p>设 $A$ 为已知的 $m\\times n$ 矩阵，集合 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }n\\text{ 阶方阵}\\}$。</p>\n<p>(1) 验证 $V$ 对矩阵的加法和数乘构成实数域上的线性空间；</p>\n<p>(2) 当 $A=(0,1)$ 时，求线性空间 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }2\\text{ 阶方阵}\\}$ 的一组基。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 若 $AX_1=O,AX_2=O$，则 $A(X_1+X_2)=O$，$A(kX_1)=O$，故封闭；零矩阵在 $V$ 中。</p>\n<p>(2) $A=(0,1)$，$AX$ 取 $X$ 的第 2 行。$AX=O$ 即 $X$ 的第 2 行为零。故</p>\n<p>$$\nE_{11}=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\quad\nE_{21}=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>构成一组基（第 1 行任意，第 2 行为零，维数 2）。</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<h3>5. 求生成空间的维数与基</h3>\n<p>设 $V$ 是由向量</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\1\\\\4\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}0\\\\-1\\\\3\\\\2\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}3\\\\0\\\\7\\\\14\\end{pmatrix},\\\n\\alpha_4=\\begin{pmatrix}1\\\\-1\\\\2\\\\0\\end{pmatrix},\\\n\\alpha_5=\\begin{pmatrix}2\\\\1\\\\5\\\\6\\end{pmatrix}\n$$</p>\n<p>所生成的向量空间，求 $V$ 的维数与一组基。</p>\n<p><strong>解</strong>：以 $\\alpha_1,\\dots,\\alpha_5$ 为列作矩阵，行变换化行最简形，主元落在第 1、2、4 列，故</p>\n<p>$$\n\\dim V=3,\n$$</p>\n<p>一组基为 $\\alpha_1,\\alpha_2,\\alpha_4$。</p>\n<p><strong>答案</strong>：3 维；基 $\\alpha_1,\\alpha_2,\\alpha_4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n<h3>6. 对称矩阵空间上的合同变换</h3>\n<p>记 2 阶实对称矩阵的全体为 $S$。</p>\n<p>(1) 证明：$S$ 对矩阵的线性运算构成 3 维实线性空间；</p>\n<p>(2) 证明：合同变换 $T(A)=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}A\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}^T$ 是 $S$ 上的线性变换；</p>\n<p>(3) 取 $S$ 的一组基 $A_1=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},A_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},A_3=\\begin{pmatrix}0&0\\\\0&1\\end{pmatrix}$，求 $T$ 在基 $A_1,A_2,A_3$ 下的矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 对称矩阵对加法、数乘封闭；维数 3，基如上。</p>\n<p>(2) 合同变换对 $A$ 线性（左乘、右乘固定矩阵是线性的）。</p>\n<p>(3) 计算 $T(A_j)=PA_jP^T$，按列排得</p>\n<p>$$\nM=\\begin{pmatrix}\n1&0&0\\\\\n1&1&0\\\\\n1&2&1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（合同变换）</p>\n<h3>7. 迹的投影变换</h3>\n<p>设 $\\mathbb R^{n\\times n}$ 为所有 $n$ 阶实方阵关于矩阵加法和数乘构成的实线性空间，定义 $\\mathbb R^{n\\times n}$ 上的变换 $T$ 如下：对任意 $A\\in\\mathbb R^{n\\times n}$，</p>\n<p>$$\nT(A)=A-\\frac1n\\operatorname{tr}(A)E.\n$$</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^{n\\times n}$ 上的一个线性变换；</p>\n<p>(2) 设 $n=2$，求 $T$ 在 $\\mathbb R^{2\\times2}$ 的基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 迹线性，故 $T$ 线性。</p>\n<p>(2) $n=2$ 时 $T(A)=A-\\frac12\\operatorname{tr}(A)E$。逐基计算：</p>\n<p>$$\nT(E_{11})=\\frac12E_{11}-\\frac12E_{22},\\quad\nT(E_{12})=E_{12},\n$$</p>\n<p>$$\nT(E_{21})=E_{21},\\quad\nT(E_{22})=-\\frac12E_{11}+\\frac12E_{22}.\n$$</p>\n<p>按列排：</p>\n<p>$$\nM=\\begin{pmatrix}\n\\frac12&0&0&-\\frac12\\\\[3pt]\n0&1&0&0\\\\[3pt]\n0&0&1&0\\\\[3pt]\n-\\frac12&0&0&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<hr>\n<h2>二、附加题</h2>\n<h3>8. 一般矩阵乘法定义的变换</h3>\n<p>定义映射 $T:\\mathbb R^{2\\times2}\\to\\mathbb R^{2\\times2}$ 为</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}A.\n$$</p>\n<p>(1) 证明：$T$ 为 $\\mathbb R^{2\\times2}$ 上的线性变换；</p>\n<p>(2) 求 $T$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵；</p>\n<p>(3) 已知 $\\mathbb R^{2\\times2}$ 中的元素 $A$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的坐标为 $(1,2,3,4)^T$，求 $T(A)$；</p>\n<p>(4) 是否存在一组基，使得 $T$ 在这组基下的矩阵为对角阵？如存在，求出这组基和相应的对角阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 左乘固定矩阵是线性的。</p>\n<p>(2) 逐基计算：</p>\n<p>$$\nM=\\begin{pmatrix}\n1&1&2&2\\\\\n0&0&0&0\\\\\n0&1&\\frac12&-\\frac12\\\\\n0&-1&-\\frac12&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p>(3) 坐标为 $(1,2,3,4)$ 的矩阵 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，故</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}\n\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\n=\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}.\n$$</p>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写 $T(A)=\\begin{pmatrix}17&3\\\\0&0\\end{pmatrix}$，与题面坐标 $(1,2,3,4)$ 不符；按题面计算应为 $\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}$。若原书坐标顺序或数值不同，以原书为准。</p>\n</div></div></div>\n<p>(4) $M$ 的特征值为 $1,0,0,0$，但 $R(M)=2$，几何重数与代数重数不一致，故不能对角化。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n<hr>\n<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>迹零空间，维数 3</td>\n</tr>\n<tr>\n<td>2</td>\n<td>求导把 $x^2e^x$ 降次</td>\n</tr>\n<tr>\n<td>3</td>\n<td>生成空间维数</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$AX=0$ 逐行约束</td>\n</tr>\n<tr>\n<td>5</td>\n<td>行最简形找主元列</td>\n</tr>\n<tr>\n<td>6</td>\n<td>合同变换的矩阵</td>\n</tr>\n<tr>\n<td>7</td>\n<td>迹的投影</td>\n</tr>\n<tr>\n<td>8</td>\n<td>左乘矩阵的矩阵表示</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-2\" data-wiki=\"6-2 线性变换及其矩阵表示\">6-2 线性变换及其矩阵表示</a> ｜ <strong>返回</strong>：<span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：习题册-首页\">习题册-首页</span> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
     "excerpt": "info 这份卷子考什么 子空间验证、基与坐标、过渡矩阵、线性变换在基下的矩阵、像与核。 这一章抽象，但套路固定： 先验证封闭，再找基，最后算矩阵 。 --- 一、基本题 1. 迹为零的二阶矩阵空间 以 公式 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。 1 试验证该集合对于矩阵的加",
     "minutes": 9,
     "tags": [
@@ -2980,7 +2980,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{vmatrix}a_{11}&a_{12}\\\\a_{21}&a_{22}\\end{vmatrix}=\\underline{\\qquad}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$a_{11}a_{22}-a_{12}a_{21}$</p>\n<p><strong>为什么</strong>：对角线法则——主对角线之积减副对角线之积。这是 <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a> 里 $n=2$ 的特例。</p>\n",
+    "answer": "<p>$a_{11}a_{22}-a_{12}a_{21}$</p>\n<p><strong>为什么</strong>：对角线法则——主对角线之积减副对角线之积。这是 <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a> 里 $n=2$ 的特例。</p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-1 行列式的定义 · 1. 二阶行列式",
@@ -3000,7 +3000,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{vmatrix}\na_{11}&a_{12}&a_{13}\\\\\na_{21}&a_{22}&a_{23}\\\\\na_{31}&a_{32}&a_{33}\n\\end{vmatrix}=\\underline{\\qquad}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：</p>\n<p>$$\na_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}\n-a_{13}a_{22}a_{31}-a_{11}a_{23}a_{32}-a_{12}a_{21}a_{33}\n$$</p>\n<p><strong>为什么</strong>：三阶共 $3!=6$ 项，三项正、三项负。正的三个下标排列是 $(123),(231),(312)$，负的是 $(321),(213),(132)$——正是 <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a> 里的逆序数判别。</p>\n",
+    "answer": "<p>$$\na_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}\n-a_{13}a_{22}a_{31}-a_{11}a_{23}a_{32}-a_{12}a_{21}a_{33}\n$$</p>\n<p><strong>为什么</strong>：三阶共 $3!=6$ 项，三项正、三项负。正的三个下标排列是 $(123),(231),(312)$，负的是 $(321),(213),(132)$——正是 <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a> 里的逆序数判别。</p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-1 行列式的定义 · 2. 三阶行列式",
@@ -3020,7 +3020,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\det(a_{ij})_n=\\underline{\\qquad}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：</p>\n<p>$$\n\\sum_{p_1p_2\\cdots p_n}(-1)^{\\tau(p_1p_2\\cdots p_n)}\na_{1p_1}a_{2p_2}\\cdots a_{np_n}\n$$</p>\n<p><strong>为什么</strong>：$p_1p_2\\cdots p_n$ 取遍 $1,2,\\dots,n$ 的全部排列，$\\tau$ 是逆序数；每一项的符号由列下标排列的奇偶性决定。→ <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></p>\n",
+    "answer": "<p>$$\n\\sum_{p_1p_2\\cdots p_n}(-1)^{\\tau(p_1p_2\\cdots p_n)}\na_{1p_1}a_{2p_2}\\cdots a_{np_n}\n$$</p>\n<p><strong>为什么</strong>：$p_1p_2\\cdots p_n$ 取遍 $1,2,\\dots,n$ 的全部排列，$\\tau$ 是逆序数；每一项的符号由列下标排列的奇偶性决定。→ <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-1 行列式的定义 · 3. $n$ 阶行列式",
@@ -3040,7 +3040,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{vmatrix}\na_{11}&&&\\\\\na_{21}&a_{22}&&\\\\\n\\vdots&\\vdots&\\ddots&\\\\\na_{n1}&a_{n2}&\\cdots&a_{nn}\n\\end{vmatrix}=\\underline{\\qquad}\n$$</p>\n<p>（未写出的元素全为 0）</p>\n",
-    "answer": "<p><strong>答案</strong>：$a_{11}a_{22}\\cdots a_{nn}$</p>\n<p><strong>为什么</strong>：要每一项都非零，第 1 行只能取 $p_1=1$，第 2 行只能取 $p_2=2$……于是只剩 $(1,2,\\dots,n)$ 一个排列，符号为正。三角行列式同理。→ <a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n",
+    "answer": "<p>$a_{11}a_{22}\\cdots a_{nn}$</p>\n<p><strong>为什么</strong>：要每一项都非零，第 1 行只能取 $p_1=1$，第 2 行只能取 $p_2=2$……于是只剩 $(1,2,\\dots,n)$ 一个排列，符号为正。三角行列式同理。→ <a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n",
     "explanation": "",
     "excerpt": "公式 （未写出的元素全为 0）",
     "source": "1-1 行列式的定义 · 4. 下三角行列式",
@@ -3060,7 +3060,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{vmatrix}\n&&&a_{1n}\\\\\n&&a_{2,n-1}&a_{2n}\\\\\n&\\vdots&\\vdots&\\vdots\\\\\na_{n1}&\\cdots&a_{n,n-1}&a_{nn}\n\\end{vmatrix}=\\underline{\\qquad}\n$$</p>\n<p>（未写出的元素全为 0）</p>\n",
-    "answer": "<p><strong>答案</strong>：$(-1)^{\\frac{n(n-1)}{2}}a_{1n}a_{2,n-1}\\cdots a_{n1}$</p>\n<p><strong>为什么</strong>：唯一非零项取排列 $(n,n-1,\\dots,1)$，其逆序数为 $\\frac{n(n-1)}{2}$。<strong>这个符号是本题最大的坑</strong>，别只写对角线乘积。→ <a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<hr>\n<h2>二、练习题</h2>\n",
+    "answer": "<p>$(-1)^{\\frac{n(n-1)}{2}}a_{1n}a_{2,n-1}\\cdots a_{n1}$</p>\n<p><strong>为什么</strong>：唯一非零项取排列 $(n,n-1,\\dots,1)$，其逆序数为 $\\frac{n(n-1)}{2}$。<strong>这个符号是本题最大的坑</strong>，别只写对角线乘积。→ <a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<hr>\n",
     "explanation": "",
     "excerpt": "公式 （未写出的元素全为 0）",
     "source": "1-1 行列式的定义 · 5. 副对角线行列式",
@@ -3080,8 +3080,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\n1&0&1\\\\\n3&2&-1\\\\\n1&5&9\n\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：按对角线法则：</p>\n<p>$$\nD=1\\cdot2\\cdot9+0\\cdot(-1)\\cdot1+1\\cdot3\\cdot5\n-1\\cdot2\\cdot1-0\\cdot3\\cdot9-1\\cdot(-1)\\cdot5\n$$</p>\n<p>$$\n=18+0+15-2-0+5=36\n$$</p>\n<p><strong>答案</strong>：$36$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（对角线法则）</p>\n<p><strong>(2)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\nx&y&x+y\\\\\ny&x+y&x\\\\\nx+y&x&y\n\\end{vmatrix}\n$$</p>\n<p>（写出最简式）</p>\n<p><strong>解</strong>：三阶直接展开并合并同类项。也可以先做列变换：把第 3 列减去第 1、2 列，第 3 列变成 $(0,0,0)^T$？注意 $(x+y)-x-y=0$，$(x)-y-(x+y)=-2y$，$(y)-(x+y)-x=-2x$，并非全零。改用行变换：$r_1+r_2+r_3$ 后每行都是 $2(x+y)$，提公因子 $2(x+y)$，再化三角。</p>\n<p>直接展开：</p>\n<p>$$\nD=x\\big[(x+y)y-x^2\\big]-y\\big[y^2-x(x+y)\\big]+(x+y)\\big[yx-(x+y)^2\\big]\n$$</p>\n<p>$$\n=x(xy+y^2-x^2)-y(y^2-xy-x^2)+(x+y)(xy-x^2-2xy-y^2)\n$$</p>\n<p>合并得</p>\n<p>$$\nD=-2x^3-2y^3=-2(x^3+y^3)\n$$</p>\n<p><strong>答案</strong>：$-2(x^3+y^3)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（提公因子）</p>\n",
-    "explanation": "",
+    "answer": "<p>$36$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（对角线法则）</p>\n<p><strong>(2)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\nx&y&x+y\\\\\ny&x+y&x\\\\\nx+y&x&y\n\\end{vmatrix}\n$$</p>\n<p>（写出最简式）</p>\n<p><strong>解</strong>：三阶直接展开并合并同类项。也可以先做列变换：把第 3 列减去第 1、2 列，第 3 列变成 $(0,0,0)^T$？注意 $(x+y)-x-y=0$，$(x)-y-(x+y)=-2y$，$(y)-(x+y)-x=-2x$，并非全零。改用行变换：$r_1+r_2+r_3$ 后每行都是 $2(x+y)$，提公因子 $2(x+y)$，再化三角。</p>\n<p>直接展开：</p>\n<p>$$\nD=x\\big[(x+y)y-x^2\\big]-y\\big[y^2-x(x+y)\\big]+(x+y)\\big[yx-(x+y)^2\\big]\n$$</p>\n<p>$$\n=x(xy+y^2-x^2)-y(y^2-xy-x^2)+(x+y)(xy-x^2-2xy-y^2)\n$$</p>\n<p>合并得</p>\n<p>$$\nD=-2x^3-2y^3=-2(x^3+y^3)\n$$</p>\n<p><strong>答案</strong>：$-2(x^3+y^3)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（提公因子）</p>\n",
+    "explanation": "<p>按对角线法则：</p>\n<p>$$\nD=1\\cdot2\\cdot9+0\\cdot(-1)\\cdot1+1\\cdot3\\cdot5\n-1\\cdot2\\cdot1-0\\cdot3\\cdot9-1\\cdot(-1)\\cdot5\n$$</p>\n<p>$$\n=18+0+15-2-0+5=36\n$$</p>\n",
     "excerpt": "1 公式",
     "source": "1-1 行列式的定义 · 1. 用对角线法则计算三阶行列式",
     "tags": [
@@ -3100,7 +3100,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>按自然数从小到大的标准次序，求下列各排列的逆序数：</p>\n<p><strong>(1)</strong> $3421$ 的逆序数为 ______</p>\n",
-    "answer": "<p><strong>答案</strong>：$5$</p>\n<p><strong>为什么</strong>：$3$ 后面比它小的有 $2,1$（2 个）；$4$ 后面有 $2,1$（2 个）；$2$ 后面有 $1$（1 个）。合计 $2+2+1=5$。</p>\n<p><strong>(2)</strong> $2413$ 的逆序数为 ______</p>\n<p><strong>答案</strong>：$3$</p>\n<p><strong>为什么</strong>：$2>1$；$4>1,4>3$。共 3 个。</p>\n<p><strong>(3)</strong> $1\\,3\\,\\cdots\\,(2n-1)\\,2\\,4\\,\\cdots\\,(2n)$ 的逆序数为 ______</p>\n<p><strong>答案</strong>：$\\dfrac{n(n-1)}{2}$</p>\n<p><strong>为什么</strong>：每个偶数 $2k$ 前面有 $n$ 个奇数，其中比 $2k$ 大的有 $n-k$ 个（$2k+1,\\dots,2n-1$）。故逆序数</p>\n<p>$$\n\\sum_{k=1}^{n}(n-k)=n(n-1)-\\frac{n(n+1)}{2}=\\frac{n(n-1)}{2}.\n$$</p>\n<p>→ <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（逆序数）</p>\n",
+    "answer": "<p>$5$</p>\n<p><strong>为什么</strong>：$3$ 后面比它小的有 $2,1$（2 个）；$4$ 后面有 $2,1$（2 个）；$2$ 后面有 $1$（1 个）。合计 $2+2+1=5$。</p>\n<p><strong>(2)</strong> $2413$ 的逆序数为 ______</p>\n<p><strong>答案</strong>：$3$</p>\n<p><strong>为什么</strong>：$2>1$；$4>1,4>3$。共 3 个。</p>\n<p><strong>(3)</strong> $1\\,3\\,\\cdots\\,(2n-1)\\,2\\,4\\,\\cdots\\,(2n)$ 的逆序数为 ______</p>\n<p><strong>答案</strong>：$\\dfrac{n(n-1)}{2}$</p>\n<p><strong>为什么</strong>：每个偶数 $2k$ 前面有 $n$ 个奇数，其中比 $2k$ 大的有 $n-k$ 个（$2k+1,\\dots,2n-1$）。故逆序数</p>\n<p>$$\n\\sum_{k=1}^{n}(n-k)=n(n-1)-\\frac{n(n+1)}{2}=\\frac{n(n-1)}{2}.\n$$</p>\n<p>→ <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（逆序数）</p>\n",
     "explanation": "",
     "excerpt": "按自然数从小到大的标准次序，求下列各排列的逆序数： 1 公式 的逆序数为",
     "source": "1-1 行列式的定义 · 2. 求排列的逆序数",
@@ -3119,10 +3119,10 @@ export const QUESTIONS = [
     "title": "写出四阶行列式中含 a_11a_23 的项",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p><strong>题目</strong>：写出 4 阶行列式中含有因子 $a_{11}a_{23}$ 的项。</p>\n",
-    "answer": "<p><strong>解</strong>：第 1 行取第 1 列、第 2 行取第 3 列后，第 3、4 行只能取第 2、4 列，有两种搭配：</p>\n<ul>\n<li>$a_{11}a_{23}a_{32}a_{44}$，列排列 $(1,3,2,4)$，逆序数 $1$，取负号；</li>\n<li>$a_{11}a_{23}a_{34}a_{42}$，列排列 $(1,3,4,2)$，逆序数 $2$，取正号。</li>\n</ul>\n<p><strong>答案</strong>：$-a_{11}a_{23}a_{32}a_{44}+a_{11}a_{23}a_{34}a_{42}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（一般项、符号）</p>\n<hr>\n<h2>三、思考题</h2>\n<p><strong>4 阶及 4 阶以上行列式可否用对角线法则？为什么？</strong></p>\n<p><strong>答</strong>：不可以。$n$ 阶行列式共有 $n!$ 项，而对角线法则只能画出 $2n$ 项：4 阶有 $4!=24$ 项，对角线只给出 $8$ 项，漏掉 $16$ 项；阶数越高漏得越多。对角线法则只是 $n=2,3$ 时定义式恰好能排成对角线形状的巧合。→ <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>题型</th>\n<th>方法</th>\n<th>链接</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>二、三阶计算</td>\n<td>对角线法则</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></td>\n</tr>\n<tr>\n<td>逆序数</td>\n<td>逐个数「后面比它小的」</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></td>\n</tr>\n<tr>\n<td>一般项/符号</td>\n<td>列排列的逆序数</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></td>\n</tr>\n<tr>\n<td>三角、副对角</td>\n<td>直接读对角线，注意副对角符号</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></td>\n</tr>\n</tbody></table>\n<p><strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-2\" data-wiki=\"1-2 行列式的性质\">1-2 行列式的性质</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a> ｜ <strong>返回</strong>：<span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：习题册-首页\">习题册-首页</span></p>\n",
-    "explanation": "",
-    "excerpt": "题目 ：写出 4 阶行列式中含有因子 公式 的项。",
+    "question": "<p>写出 4 阶行列式中含有因子 $a_{11}a_{23}$ 的项。</p>\n",
+    "answer": "<p>$-a_{11}a_{23}a_{32}a_{44}+a_{11}a_{23}a_{34}a_{42}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（一般项、符号）</p>\n<hr>\n",
+    "explanation": "<p>第 1 行取第 1 列、第 2 行取第 3 列后，第 3、4 行只能取第 2、4 列，有两种搭配：</p>\n<ul>\n<li>$a_{11}a_{23}a_{32}a_{44}$，列排列 $(1,3,2,4)$，逆序数 $1$，取负号；</li>\n<li>$a_{11}a_{23}a_{34}a_{42}$，列排列 $(1,3,4,2)$，逆序数 $2$，取正号。</li>\n</ul>\n",
+    "excerpt": "写出 4 阶行列式中含有因子 公式 的项。",
     "source": "1-1 行列式的定义 · 3. 写出四阶行列式中含 $a_{11}a_{23}$ 的项",
     "tags": [
       "习题"
@@ -3140,7 +3140,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>$D$ 与 $D^T$ 的值 ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：相等，即 $D^T=D$。</p>\n<p><strong>为什么</strong>：行列互换不改变展开式中每一项的符号与因子。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 性质 1</p>\n",
+    "answer": "<p>相等，即 $D^T=D$。</p>\n<p><strong>为什么</strong>：行列互换不改变展开式中每一项的符号与因子。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 性质 1</p>\n",
     "explanation": "",
     "excerpt": "公式 与 公式 的值 。",
     "source": "1-2 行列式的性质 · 1. $D$ 与 $D^T$",
@@ -3160,7 +3160,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>对换行列式的两行（列），则行列式的值 ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：变号（乘以 $-1$）。</p>\n<p><strong>为什么</strong>：对换一次相当于排列做一次对换，逆序数奇偶性翻转。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 性质 2</p>\n",
+    "answer": "<p>变号（乘以 $-1$）。</p>\n<p><strong>为什么</strong>：对换一次相当于排列做一次对换，逆序数奇偶性翻转。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 性质 2</p>\n",
     "explanation": "",
     "excerpt": "对换行列式的两行（列），则行列式的值 。",
     "source": "1-2 行列式的性质 · 2. 对换两行（列）",
@@ -3180,7 +3180,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{vmatrix}\nka_{11}&\\cdots&ka_{1n}\\\\\n\\vdots&&\\vdots\\\\\nka_{n1}&\\cdots&ka_{nn}\n\\end{vmatrix}\n=\\underline{\\qquad}\n\\begin{vmatrix}\na_{11}&\\cdots&a_{1n}\\\\\n\\vdots&&\\vdots\\\\\na_{n1}&\\cdots&a_{nn}\n\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$k$</p>\n<p><strong>为什么</strong>：只有<strong>一行</strong>含公因子 $k$，提一次。若<strong>每一行</strong>都提 $k$，才是 $k^n$——见 <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 的易错点。</p>\n",
+    "answer": "<p>$k$</p>\n<p><strong>为什么</strong>：只有<strong>一行</strong>含公因子 $k$，提一次。若<strong>每一行</strong>都提 $k$，才是 $k^n$——见 <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 的易错点。</p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-2 行列式的性质 · 3. 某行提公因子",
@@ -3200,7 +3200,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{vmatrix}\na_{11}&\\cdots&a_{1n}\\\\\n\\vdots&&\\vdots\\\\\na_{i1}+a'_{i1}&\\cdots&a_{in}+a'_{in}\\\\\n\\vdots&&\\vdots\\\\\na_{n1}&\\cdots&a_{nn}\n\\end{vmatrix}\n=\\underline{\\qquad}+\\underline{\\qquad}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：</p>\n<p>$$\n\\begin{vmatrix}\na_{11}&\\cdots&a_{1n}\\\\\n\\vdots&&\\vdots\\\\\na_{i1}&\\cdots&a_{in}\\\\\n\\vdots&&\\vdots\\\\\na_{n1}&\\cdots&a_{nn}\n\\end{vmatrix}\n+\n\\begin{vmatrix}\na_{11}&\\cdots&a_{1n}\\\\\n\\vdots&&\\vdots\\\\\na'_{i1}&\\cdots&a'_{in}\\\\\n\\vdots&&\\vdots\\\\\na_{n1}&\\cdots&a_{nn}\n\\end{vmatrix}\n$$</p>\n<p><strong>为什么</strong>：行列式对<strong>单独一行</strong>是线性的。注意只能拆一行；同时拆两行会变成四个行列式。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 性质 6</p>\n",
+    "answer": "<p>$$\n\\begin{vmatrix}\na_{11}&\\cdots&a_{1n}\\\\\n\\vdots&&\\vdots\\\\\na_{i1}&\\cdots&a_{in}\\\\\n\\vdots&&\\vdots\\\\\na_{n1}&\\cdots&a_{nn}\n\\end{vmatrix}\n+\n\\begin{vmatrix}\na_{11}&\\cdots&a_{1n}\\\\\n\\vdots&&\\vdots\\\\\na'_{i1}&\\cdots&a'_{in}\\\\\n\\vdots&&\\vdots\\\\\na_{n1}&\\cdots&a_{nn}\n\\end{vmatrix}\n$$</p>\n<p><strong>为什么</strong>：行列式对<strong>单独一行</strong>是线性的。注意只能拆一行；同时拆两行会变成四个行列式。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 性质 6</p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-2 行列式的性质 · 4. 某行拆成两项",
@@ -3220,7 +3220,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{vmatrix}\na_{11}&\\cdots&a_{1n}\\\\\n\\vdots&&\\vdots\\\\\na_{i1}+ka_{j1}&\\cdots&a_{in}+ka_{jn}\\\\\n\\vdots&&\\vdots\\\\\na_{n1}&\\cdots&a_{nn}\n\\end{vmatrix}\n=\\underline{\\qquad}\n\\begin{vmatrix}\na_{11}&\\cdots&a_{1n}\\\\\n\\vdots&&\\vdots\\\\\na_{i1}&\\cdots&a_{in}\\\\\n\\vdots&&\\vdots\\\\\na_{n1}&\\cdots&a_{nn}\n\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$1$（值不变）</p>\n<p><strong>为什么</strong>：拆成「原行列式」+「第 $i$ 行是第 $j$ 行的 $k$ 倍」两个，后者两行成比例，值为 0。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 性质 5</p>\n",
+    "answer": "<p>$1$（值不变）</p>\n<p><strong>为什么</strong>：拆成「原行列式」+「第 $i$ 行是第 $j$ 行的 $k$ 倍」两个，后者两行成比例，值为 0。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 性质 5</p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-2 行列式的性质 · 5. 倍加不变",
@@ -3240,7 +3240,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>若行列式中有两行（列）成比例，则行列式的值为 ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：$0$</p>\n<p><strong>为什么</strong>：先把比例系数提出来，就得到两行相同；两行相同再交换一次，$D=-D$，故 $D=0$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n<h2>二、练习题</h2>\n",
+    "answer": "<p>$0$</p>\n<p><strong>为什么</strong>：先把比例系数提出来，就得到两行相同；两行相同再交换一次，$D=-D$，故 $D=0$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n",
     "explanation": "",
     "excerpt": "若行列式中有两行（列）成比例，则行列式的值为 。",
     "source": "1-2 行列式的性质 · 6. 两行（列）成比例",
@@ -3260,8 +3260,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\n4&1&2&4\\\\\n1&2&0&2\\\\\n10&5&2&0\\\\\n0&1&1&7\n\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：用倍加性质造零。以第 2 行为基准：</p>\n<p>$$\nr_1-4r_2=(0,-7,2,-4),\\qquad\nr_3-10r_2=(0,-15,2,-20)\n$$</p>\n<p>按第 1 列展开，剩下三阶行列式：</p>\n<p>$$\nD=\\begin{vmatrix}\n-7&2&-4\\\\\n-15&2&-20\\\\\n1&1&7\n\\end{vmatrix}\n$$</p>\n<p>$$\n=-7(14+20)-2(-105+20)+(-4)(-15-2)\n=-238+170+68=0\n$$</p>\n<p><strong>答案</strong>：$0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（倍加造零）、<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n<p><strong>(2)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\n-ab&ac&ae\\\\\nbd&-cd&de\\\\\nbf&cf&-ef\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：第 1、2、3 行分别提出 $a,d,f$；第 1、2、3 列分别提出 $b,c,e$：</p>\n<p>$$\nD=adf\\cdot bce\n\\begin{vmatrix}\n-1&1&1\\\\\n1&-1&1\\\\\n1&1&-1\n\\end{vmatrix}\n$$</p>\n<p>而</p>\n<p>$$\n\\begin{vmatrix}\n-1&1&1\\\\\n1&-1&1\\\\\n1&1&-1\n\\end{vmatrix}\n=4\n$$</p>\n<p>（可直接展开，或注意它是 $J-2I$，特征值为 $1,-2,-2$。）</p>\n<p><strong>答案</strong>：$4abcdef$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（提公因子）</p>\n<p><strong>(3)</strong> 已知</p>\n<p>$$\n\\begin{vmatrix}\na_{11}&a_{12}&a_{13}&a_{14}\\\\\na_{21}&a_{22}&a_{23}&a_{24}\\\\\na_{31}&a_{32}&a_{33}&a_{34}\\\\\na_{41}&a_{42}&a_{43}&a_{44}\n\\end{vmatrix}=1,\n$$</p>\n<p>求</p>\n<p>$$\n\\begin{vmatrix}\n2a_{11}&2a_{12}&2a_{13}&2a_{14}\\\\\n2a_{21}&2a_{22}&2a_{23}&2a_{24}\\\\\n2a_{31}&2a_{32}&2a_{33}&2a_{34}\\\\\n2a_{41}&2a_{42}&2a_{43}&2a_{44}\n\\end{vmatrix}\n\\quad\\text{与}\\quad\n\\begin{vmatrix}\na_{11}&a_{12}-3a_{14}&a_{13}&-a_{14}\\\\\na_{21}&a_{22}-3a_{24}&a_{23}&-a_{24}\\\\\na_{31}&a_{32}-3a_{34}&a_{33}&-a_{34}\\\\\na_{41}&a_{42}-3a_{44}&a_{43}&-a_{44}\n\\end{vmatrix}.\n$$</p>\n<p><strong>解</strong>：</p>\n<ul>\n<li>第一个：每一行都提出因子 $2$，共提 $4$ 次，得 $2^4\\cdot1=16$。</li>\n<li>第二个：先做列变换 $c_2-3c_4$（值不变），再做 $c_4\\to -c_4$（值乘 $-1$），得 $-1$。</li>\n</ul>\n<p><strong>答案</strong>：$16$；$-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（$|kA|=k^n|A|$、倍加、提因子）</p>\n",
-    "explanation": "",
+    "answer": "<p>$0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（倍加造零）、<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n<p><strong>(2)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\n-ab&ac&ae\\\\\nbd&-cd&de\\\\\nbf&cf&-ef\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：第 1、2、3 行分别提出 $a,d,f$；第 1、2、3 列分别提出 $b,c,e$：</p>\n<p>$$\nD=adf\\cdot bce\n\\begin{vmatrix}\n-1&1&1\\\\\n1&-1&1\\\\\n1&1&-1\n\\end{vmatrix}\n$$</p>\n<p>而</p>\n<p>$$\n\\begin{vmatrix}\n-1&1&1\\\\\n1&-1&1\\\\\n1&1&-1\n\\end{vmatrix}\n=4\n$$</p>\n<p>（可直接展开，或注意它是 $J-2I$，特征值为 $1,-2,-2$。）</p>\n<p><strong>答案</strong>：$4abcdef$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（提公因子）</p>\n<p><strong>(3)</strong> 已知</p>\n<p>$$\n\\begin{vmatrix}\na_{11}&a_{12}&a_{13}&a_{14}\\\\\na_{21}&a_{22}&a_{23}&a_{24}\\\\\na_{31}&a_{32}&a_{33}&a_{34}\\\\\na_{41}&a_{42}&a_{43}&a_{44}\n\\end{vmatrix}=1,\n$$</p>\n<p>求</p>\n<p>$$\n\\begin{vmatrix}\n2a_{11}&2a_{12}&2a_{13}&2a_{14}\\\\\n2a_{21}&2a_{22}&2a_{23}&2a_{24}\\\\\n2a_{31}&2a_{32}&2a_{33}&2a_{34}\\\\\n2a_{41}&2a_{42}&2a_{43}&2a_{44}\n\\end{vmatrix}\n\\quad\\text{与}\\quad\n\\begin{vmatrix}\na_{11}&a_{12}-3a_{14}&a_{13}&-a_{14}\\\\\na_{21}&a_{22}-3a_{24}&a_{23}&-a_{24}\\\\\na_{31}&a_{32}-3a_{34}&a_{33}&-a_{34}\\\\\na_{41}&a_{42}-3a_{44}&a_{43}&-a_{44}\n\\end{vmatrix}.\n$$</p>\n<p><strong>解</strong>：</p>\n<ul>\n<li>第一个：每一行都提出因子 $2$，共提 $4$ 次，得 $2^4\\cdot1=16$。</li>\n<li>第二个：先做列变换 $c_2-3c_4$（值不变），再做 $c_4\\to -c_4$（值乘 $-1$），得 $-1$。</li>\n</ul>\n<p><strong>答案</strong>：$16$；$-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（$|kA|=k^n|A|$、倍加、提因子）</p>\n",
+    "explanation": "<p>用倍加性质造零。以第 2 行为基准：</p>\n<p>$$\nr_1-4r_2=(0,-7,2,-4),\\qquad\nr_3-10r_2=(0,-15,2,-20)\n$$</p>\n<p>按第 1 列展开，剩下三阶行列式：</p>\n<p>$$\nD=\\begin{vmatrix}\n-7&2&-4\\\\\n-15&2&-20\\\\\n1&1&7\n\\end{vmatrix}\n$$</p>\n<p>$$\n=-7(14+20)-2(-105+20)+(-4)(-15-2)\n=-238+170+68=0\n$$</p>\n",
     "excerpt": "1 公式",
     "source": "1-2 行列式的性质 · 1. 计算下列行列式",
     "tags": [
@@ -3280,8 +3280,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知 $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=m$，求</p>\n<p>$$\n\\begin{vmatrix}2a&5a+3b\\\\2c&5c+3d\\end{vmatrix}.\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：第 1 列提出 $2$：</p>\n<p>$$\n=2\\begin{vmatrix}a&5a+3b\\\\c&5c+3d\\end{vmatrix}\n$$</p>\n<p>再做 $c_2-5c_1$：</p>\n<p>$$\n=2\\begin{vmatrix}a&3b\\\\c&3d\\end{vmatrix}\n=2\\cdot3\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=6m.\n$$</p>\n<p><strong>答案</strong>：$6m$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（提因子、倍加）</p>\n<hr>\n<h2>三、思考题</h2>\n<p>设 $n$ 阶行列式 $D=\\det(a_{ij})$，</p>\n<p>$$\nD_1=\\begin{vmatrix}\na_{n1}&\\cdots&a_{nn}\\\\\n\\vdots&&\\vdots\\\\\na_{11}&\\cdots&a_{1n}\n\\end{vmatrix},\\quad\nD_2=\\begin{vmatrix}\na_{1n}&\\cdots&a_{11}\\\\\n\\vdots&&\\vdots\\\\\na_{nn}&\\cdots&a_{n1}\n\\end{vmatrix},\\quad\nD_3=\\begin{vmatrix}\na_{nn}&\\cdots&a_{n1}\\\\\n\\vdots&&\\vdots\\\\\na_{1n}&\\cdots&a_{11}\n\\end{vmatrix}.\n$$</p>\n<p>问 $D$ 与 $D_1,D_2,D_3$ 之间的关系如何？</p>\n<p><strong>答</strong>：把行序完全颠倒需要 $\\frac{n(n-1)}{2}$ 次相邻对换，记 $s=(-1)^{\\frac{n(n-1)}{2}}$。则</p>\n<ul>\n<li>$D_1=sD$（只颠倒行序）；</li>\n<li>$D_2=sD$（只颠倒列序）；</li>\n<li>$D_3=s^2D=D$（行列都颠倒）。</li>\n</ul>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（对换变号）</p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>看到什么</th>\n<th>用哪条</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>整行有公因子</td>\n<td>提一次；整矩阵提 $k$ 是 $k^n$</td>\n</tr>\n<tr>\n<td>某行是两项和</td>\n<td>拆成两个行列式</td>\n</tr>\n<tr>\n<td>想造零</td>\n<td>倍加，值不变</td>\n</tr>\n<tr>\n<td>两行相同/成比例</td>\n<td>直接判 0</td>\n</tr>\n<tr>\n<td>行序、列序颠倒</td>\n<td>数对换次数，定符号</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-1\" data-wiki=\"1-1 行列式的定义\">1-1 行列式的定义</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-3\" data-wiki=\"1-3 行列式的计算\">1-3 行列式的计算</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$6m$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（提因子、倍加）</p>\n<hr>\n",
+    "explanation": "<p>第 1 列提出 $2$：</p>\n<p>$$\n=2\\begin{vmatrix}a&5a+3b\\\\c&5c+3d\\end{vmatrix}\n$$</p>\n<p>再做 $c_2-5c_1$：</p>\n<p>$$\n=2\\begin{vmatrix}a&3b\\\\c&3d\\end{vmatrix}\n=2\\cdot3\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=6m.\n$$</p>\n",
     "excerpt": "已知 公式 ，求 公式",
     "source": "1-2 行列式的性质 · 2. 已知二阶行列式，求另一个",
     "tags": [
@@ -3300,7 +3300,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>$n$ 阶行列式中，$(i,j)$ 元 $a_{ij}$ 的余子式 $M_{ij}$ 是指 ______；代数余子式 $A_{ij}$ 是指 ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：$M_{ij}$ 是划去第 $i$ 行、第 $j$ 列后剩下的 $n-1$ 阶行列式；$A_{ij}=(-1)^{i+j}M_{ij}$。</p>\n<p><strong>为什么</strong>：符号由位置决定，不是由元素正负决定。→ <a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n",
+    "answer": "<p>$M_{ij}$ 是划去第 $i$ 行、第 $j$ 列后剩下的 $n-1$ 阶行列式；$A_{ij}=(-1)^{i+j}M_{ij}$。</p>\n<p><strong>为什么</strong>：符号由位置决定，不是由元素正负决定。→ <a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n",
     "explanation": "",
     "excerpt": "公式 阶行列式中， 公式 元 公式 的余子式 公式 是指 ；代数余子式 公式 是指 。",
     "source": "1-3 行列式的计算 · 1. 余子式与代数余子式",
@@ -3320,7 +3320,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\na_{i1}A_{i1}+a_{i2}A_{i2}+\\cdots+a_{in}A_{in}=\\underline{\\qquad}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$|A|$（即 $D$）</p>\n<p><strong>为什么</strong>：这是展开定理本身：某行元素与自己的代数余子式乘积之和等于行列式。→ <a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n",
+    "answer": "<p>$|A|$（即 $D$）</p>\n<p><strong>为什么</strong>：这是展开定理本身：某行元素与自己的代数余子式乘积之和等于行列式。→ <a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-3 行列式的计算 · 2. 按行展开",
@@ -3340,7 +3340,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\na_{11}A_{21}+a_{12}A_{22}+\\cdots+a_{1n}A_{2n}=\\underline{\\qquad}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$0$</p>\n<p><strong>为什么</strong>：这是「第 1 行元素 × 第 2 行的代数余子式」，相当于把第 2 行换成第 1 行后的行列式；两行相同，值为 0。口诀「异乘变零」。→ <a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n",
+    "answer": "<p>$0$</p>\n<p><strong>为什么</strong>：这是「第 1 行元素 × 第 2 行的代数余子式」，相当于把第 2 行换成第 1 行后的行列式；两行相同，值为 0。口诀「异乘变零」。→ <a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-3 行列式的计算 · 3. 异乘变零",
@@ -3360,7 +3360,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\nD_n=\\begin{vmatrix}\n1&1&\\cdots&1\\\\\nx_1&x_2&\\cdots&x_n\\\\\nx_1^2&x_2^2&\\cdots&x_n^2\\\\\n\\vdots&\\vdots&&\\vdots\\\\\nx_1^{n-1}&x_2^{n-1}&\\cdots&x_n^{n-1}\n\\end{vmatrix}\n=\\underline{\\qquad}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：</p>\n<p>$$\n\\prod_{1\\le j<i\\le n}(x_i-x_j)\n$$</p>\n<p><strong>为什么</strong>：从第 $n$ 行起逐行减上一行的 $x_1$ 倍，可归纳出连乘积；符号约定是「大下标减小下标」。→ <a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<hr>\n<h2>二、练习题</h2>\n",
+    "answer": "<p>$$\n\\prod_{1\\le j<i\\le n}(x_i-x_j)\n$$</p>\n<p><strong>为什么</strong>：从第 $n$ 行起逐行减上一行的 $x_1$ 倍，可归纳出连乘积；符号约定是「大下标减小下标」。→ <a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<hr>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-3 行列式的计算 · 4. 范德蒙德行列式",
@@ -3379,10 +3379,10 @@ export const QUESTIONS = [
     "title": "用代数余子式表示目标式",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设</p>\n<p>$$\nD=\\begin{vmatrix}\n3&1&-1&2\\\\\n-5&1&3&-4\\\\\n2&0&1&-1\\\\\n1&-5&3&-3\n\\end{vmatrix},\n$$</p>\n<p>求 $-2A_{31}-4A_{32}+A_{33}$。</p>\n<p><strong>思路</strong>：$A_{31},A_{32},A_{33}$ 是第 3 行的代数余子式。把第 3 行换成系数 $(-2,-4,1,0)$，其余行不动，新行列式按第 3 行展开正好就是所求。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>$$\n-2A_{31}-4A_{32}+A_{33}\n=\\begin{vmatrix}\n3&1&-1&2\\\\\n-5&1&3&-4\\\\\n-2&-4&1&0\\\\\n1&-5&3&-3\n\\end{vmatrix}\n$$</p>\n<p>按第 3 行展开或化三角计算，得 $90$。</p>\n<p><strong>答案</strong>：$90$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>（代数余子式的线性组合）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
-    "explanation": "",
-    "excerpt": "设 公式 求 公式 。 思路 ： 公式 是第 3 行的代数余子式。把第 3 行换成系数 公式 ，其余行不动，新行列式按第 3 行展开正好就是所求。",
+    "question": "<p>设</p>\n<p>$$\nD=\\begin{vmatrix}\n3&1&-1&2\\\\\n-5&1&3&-4\\\\\n2&0&1&-1\\\\\n1&-5&3&-3\n\\end{vmatrix},\n$$</p>\n<p>求 $-2A_{31}-4A_{32}+A_{33}$。</p>\n",
+    "answer": "<p>$90$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>（代数余子式的线性组合）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
+    "explanation": "<p><strong>思路</strong>：$A_{31},A_{32},A_{33}$ 是第 3 行的代数余子式。把第 3 行换成系数 $(-2,-4,1,0)$，其余行不动，新行列式按第 3 行展开正好就是所求。</p>\n<p><strong>解</strong>：</p>\n<p>$$\n-2A_{31}-4A_{32}+A_{33}\n=\\begin{vmatrix}\n3&1&-1&2\\\\\n-5&1&3&-4\\\\\n-2&-4&1&0\\\\\n1&-5&3&-3\n\\end{vmatrix}\n$$</p>\n<p>按第 3 行展开或化三角计算，得 $90$。</p>\n",
+    "excerpt": "设 公式 求 公式 。",
     "source": "1-3 行列式的计算 · 1. 用代数余子式表示目标式",
     "tags": [
       "习题"
@@ -3400,8 +3400,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\n1&2&3&0\\\\\n2&3&0&1\\\\\n3&0&1&2\\\\\n0&1&2&3\n\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：每行元素之和都是 $6$。把第 2、3、4 列加到第 1 列，提出 $6$：</p>\n<p>$$\nD=6\\begin{vmatrix}\n1&2&3&0\\\\\n1&3&0&1\\\\\n1&0&1&2\\\\\n1&1&2&3\n\\end{vmatrix}\n$$</p>\n<p>第 2、3、4 行各减第 1 行，再化三角，得 $D=6\\cdot(-16)=-96$。</p>\n<p><strong>答案</strong>：$-96$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（各行和相等）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<p><strong>(2)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\n1&-1&1&-1\\\\\n1&2&4&8\\\\\n1&3&9&27\\\\\n1&5&25&125\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：这是节点为 $-1,2,3,5$ 的范德蒙德行列式：</p>\n<p>$$\nD=\\prod_{i<j}(x_j-x_i)\n=(2+1)(3+1)(5+1)(3-2)(5-2)(5-3)\n$$</p>\n<p>$$\n=3\\cdot4\\cdot6\\cdot1\\cdot3\\cdot2=432.\n$$</p>\n<p><strong>答案</strong>：$432$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德）</p>\n<p><strong>(3)</strong></p>\n<p>$$\nD_4=\\begin{vmatrix}\na&1&0&0\\\\\n-1&b&1&0\\\\\n0&-1&c&1\\\\\n0&0&-1&d\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：按第 1 行展开，得递推</p>\n<p>$$\nD_n=aD_{n-1}+D_{n-2}.\n$$</p>\n<p>逐阶算：$D_1=a$，$D_2=ab+1$，$D_3=abc+a+c$，$D_4=abcd+ab+ad+cd+1$。</p>\n<p><strong>答案</strong>：$abcd+ab+ad+cd+1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（三对角递推）</p>\n<p><strong>(4)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\na^2&(a+1)^2&(a+2)^2&(a+3)^2\\\\\nb^2&(b+1)^2&(b+2)^2&(b+3)^2\\\\\nc^2&(c+1)^2&(c+2)^2&(c+3)^2\\\\\nd^2&(d+1)^2&(d+2)^2&(d+3)^2\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：每一行都是关于该行参数 $t$ 的二次多项式：</p>\n<p>$$\nt^2,\\quad t^2+2t+1,\\quad t^2+4t+4,\\quad t^2+6t+9.\n$$</p>\n<p>第 3、4 列都可由第 1、2 列线性表示（列空间维数 $\\le3$），故四阶行列式为 $0$。</p>\n<p><strong>答案</strong>：$0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（行列式为零的判定）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<p><strong>(5)</strong></p>\n<p>$$\nD_n=\\begin{vmatrix}\n\\beta&a&\\cdots&a\\\\\na&\\beta&\\cdots&a\\\\\n\\vdots&\\vdots&&\\vdots\\\\\na&a&\\cdots&\\beta\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：各行元素之和都是 $\\beta+(n-1)a$。把第 2 至 $n$ 列加到第 1 列，提出公因子：</p>\n<p>$$\nD_n=[\\beta+(n-1)a]\n\\begin{vmatrix}\n1&a&\\cdots&a\\\\\n1&\\beta&\\cdots&a\\\\\n\\vdots&\\vdots&&\\vdots\\\\\n1&a&\\cdots&\\beta\n\\end{vmatrix}\n$$</p>\n<p>第 2 至 $n$ 行各减第 1 行，得下三角，对角线为 $1,\\beta-a,\\dots,\\beta-a$：</p>\n<p>$$\nD_n=[\\beta+(n-1)a](\\beta-a)^{n-1}.\n$$</p>\n<p><strong>答案</strong>：$[\\beta+(n-1)a](\\beta-a)^{n-1}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（各行和相等）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<p><strong>(6)</strong></p>\n<p>$$\nD_n=\\begin{vmatrix}\na&&&1\\\\\n&a&&\\\\\n&&\\ddots&\\\\\n1&&&a\n\\end{vmatrix}\n$$</p>\n<p>（对角线上都是 $a$，其余未写出元素为 $0$，仅 $(1,n)$ 与 $(n,1)$ 为 $1$）</p>\n<p><strong>解</strong>：按第 1 行展开：$a$ 乘去掉第 1 行第 1 列的对角行列式 $a^{n-1}$，加上 $(-1)^{1+n}\\cdot1$ 乘余子式。余子式是副对角线上一个 $1$ 与 $n-2$ 个 $a$，其值为 $(-1)^{n-1}a^{n-2}$。两项合并：</p>\n<p>$$\nD_n=a^n+(-1)^{1+n}(-1)^{n-1}a^{n-2}=a^n-a^{n-2}.\n$$</p>\n<p><strong>答案</strong>：$a^n-a^{n-2}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<hr>\n<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>题型</th>\n<th>第一反应</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>求 $A_{i1}$ 的组合</td>\n<td>把第 $i$ 行换成系数，造新行列式</td>\n</tr>\n<tr>\n<td>各行和相等</td>\n<td>全加到第 1 列，提公因子</td>\n</tr>\n<tr>\n<td>形如 $1,x,x^2,\\dots$</td>\n<td>范德蒙德</td>\n</tr>\n<tr>\n<td>三对角</td>\n<td>按第一行展开得递推</td>\n</tr>\n<tr>\n<td>每行是同一个低次多项式</td>\n<td>列线性相关，行列式为 0</td>\n</tr>\n<tr>\n<td>只有对角与两角非零</td>\n<td>展开，注意副对角符号</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-2\" data-wiki=\"1-2 行列式的性质\">1-2 行列式的性质</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-4\" data-wiki=\"1-4 行列式测验卷\">1-4 行列式测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$-96$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（各行和相等）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<p><strong>(2)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\n1&-1&1&-1\\\\\n1&2&4&8\\\\\n1&3&9&27\\\\\n1&5&25&125\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：这是节点为 $-1,2,3,5$ 的范德蒙德行列式：</p>\n<p>$$\nD=\\prod_{i<j}(x_j-x_i)\n=(2+1)(3+1)(5+1)(3-2)(5-2)(5-3)\n$$</p>\n<p>$$\n=3\\cdot4\\cdot6\\cdot1\\cdot3\\cdot2=432.\n$$</p>\n<p><strong>答案</strong>：$432$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德）</p>\n<p><strong>(3)</strong></p>\n<p>$$\nD_4=\\begin{vmatrix}\na&1&0&0\\\\\n-1&b&1&0\\\\\n0&-1&c&1\\\\\n0&0&-1&d\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：按第 1 行展开，得递推</p>\n<p>$$\nD_n=aD_{n-1}+D_{n-2}.\n$$</p>\n<p>逐阶算：$D_1=a$，$D_2=ab+1$，$D_3=abc+a+c$，$D_4=abcd+ab+ad+cd+1$。</p>\n<p><strong>答案</strong>：$abcd+ab+ad+cd+1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（三对角递推）</p>\n<p><strong>(4)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\na^2&(a+1)^2&(a+2)^2&(a+3)^2\\\\\nb^2&(b+1)^2&(b+2)^2&(b+3)^2\\\\\nc^2&(c+1)^2&(c+2)^2&(c+3)^2\\\\\nd^2&(d+1)^2&(d+2)^2&(d+3)^2\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：每一行都是关于该行参数 $t$ 的二次多项式：</p>\n<p>$$\nt^2,\\quad t^2+2t+1,\\quad t^2+4t+4,\\quad t^2+6t+9.\n$$</p>\n<p>第 3、4 列都可由第 1、2 列线性表示（列空间维数 $\\le3$），故四阶行列式为 $0$。</p>\n<p><strong>答案</strong>：$0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（行列式为零的判定）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<p><strong>(5)</strong></p>\n<p>$$\nD_n=\\begin{vmatrix}\n\\beta&a&\\cdots&a\\\\\na&\\beta&\\cdots&a\\\\\n\\vdots&\\vdots&&\\vdots\\\\\na&a&\\cdots&\\beta\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：各行元素之和都是 $\\beta+(n-1)a$。把第 2 至 $n$ 列加到第 1 列，提出公因子：</p>\n<p>$$\nD_n=[\\beta+(n-1)a]\n\\begin{vmatrix}\n1&a&\\cdots&a\\\\\n1&\\beta&\\cdots&a\\\\\n\\vdots&\\vdots&&\\vdots\\\\\n1&a&\\cdots&\\beta\n\\end{vmatrix}\n$$</p>\n<p>第 2 至 $n$ 行各减第 1 行，得下三角，对角线为 $1,\\beta-a,\\dots,\\beta-a$：</p>\n<p>$$\nD_n=[\\beta+(n-1)a](\\beta-a)^{n-1}.\n$$</p>\n<p><strong>答案</strong>：$[\\beta+(n-1)a](\\beta-a)^{n-1}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（各行和相等）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<p><strong>(6)</strong></p>\n<p>$$\nD_n=\\begin{vmatrix}\na&&&1\\\\\n&a&&\\\\\n&&\\ddots&\\\\\n1&&&a\n\\end{vmatrix}\n$$</p>\n<p>（对角线上都是 $a$，其余未写出元素为 $0$，仅 $(1,n)$ 与 $(n,1)$ 为 $1$）</p>\n<p><strong>解</strong>：按第 1 行展开：$a$ 乘去掉第 1 行第 1 列的对角行列式 $a^{n-1}$，加上 $(-1)^{1+n}\\cdot1$ 乘余子式。余子式是副对角线上一个 $1$ 与 $n-2$ 个 $a$，其值为 $(-1)^{n-1}a^{n-2}$。两项合并：</p>\n<p>$$\nD_n=a^n+(-1)^{1+n}(-1)^{n-1}a^{n-2}=a^n-a^{n-2}.\n$$</p>\n<p><strong>答案</strong>：$a^n-a^{n-2}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<hr>\n",
+    "explanation": "<p>每行元素之和都是 $6$。把第 2、3、4 列加到第 1 列，提出 $6$：</p>\n<p>$$\nD=6\\begin{vmatrix}\n1&2&3&0\\\\\n1&3&0&1\\\\\n1&0&1&2\\\\\n1&1&2&3\n\\end{vmatrix}\n$$</p>\n<p>第 2、3、4 行各减第 1 行，再化三角，得 $D=6\\cdot(-16)=-96$。</p>\n",
     "excerpt": "1 公式",
     "source": "1-3 行列式的计算 · 2. 计算下列行列式",
     "tags": [
@@ -3420,7 +3420,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{vmatrix}\n0&1&0&\\cdots&0\\\\\n0&0&2&\\cdots&0\\\\\n\\vdots&\\vdots&\\vdots&\\ddots&\\vdots\\\\\n0&0&0&\\cdots&n-1\\\\\nn&0&0&\\cdots&0\n\\end{vmatrix}\n=\\underline{\\qquad}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$(-1)^{n+1}n!$</p>\n<p><strong>为什么</strong>：非零项只取 $a_{12}a_{23}\\cdots a_{n-1,n}a_{n1}=1\\cdot2\\cdots n=n!$，列排列是循环移位 $(2,3,\\dots,n,1)$，逆序数 $n-1$，符号 $(-1)^{n-1}=(-1)^{n+1}$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（一般项与符号）</p>\n",
+    "answer": "<p>$(-1)^{n+1}n!$</p>\n<p><strong>为什么</strong>：非零项只取 $a_{12}a_{23}\\cdots a_{n-1,n}a_{n1}=1\\cdot2\\cdots n=n!$，列排列是循环移位 $(2,3,\\dots,n,1)$，逆序数 $n-1$，符号 $(-1)^{n-1}=(-1)^{n+1}$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（一般项与符号）</p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-4 行列式测验卷 · 1. 循环移位型",
@@ -3440,7 +3440,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{vmatrix}\n0&\\cdots&0&1\\\\\n0&\\cdots&2&0\\\\\n\\vdots&\\iddots&\\vdots&\\vdots\\\\\nn&\\cdots&0&0\n\\end{vmatrix}\n=\\underline{\\qquad}\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$(-1)^{\\frac{n(n-1)}{2}}n!$</p>\n<p><strong>为什么</strong>：非零项为 $1\\cdot2\\cdots n$，列排列 $(n,n-1,\\dots,1)$ 的逆序数是 $\\frac{n(n-1)}{2}$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（副对角线符号）</p>\n",
+    "answer": "<p>$(-1)^{\\frac{n(n-1)}{2}}n!$</p>\n<p><strong>为什么</strong>：非零项为 $1\\cdot2\\cdots n$，列排列 $(n,n-1,\\dots,1)$ 的逆序数是 $\\frac{n(n-1)}{2}$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（副对角线符号）</p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "1-4 行列式测验卷 · 2. 副对角线型",
@@ -3460,7 +3460,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>行列式 $\\begin{vmatrix}1&-1&1\\\\a&b&c\\\\1&1&1\\end{vmatrix}$ 中第 1 行元素的代数余子式之和为 ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：$0$</p>\n<p><strong>为什么</strong>：$A_{11}+A_{12}+A_{13}$ 等于把第 1 行换成 $(1,1,1)$ 后的行列式；此时第 1 行与第 3 行相同，行列式为 $0$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>（异乘变零的推广）</p>\n<hr>\n<h2>二、计算题</h2>\n",
+    "answer": "<p>$0$</p>\n<p><strong>为什么</strong>：$A_{11}+A_{12}+A_{13}$ 等于把第 1 行换成 $(1,1,1)$ 后的行列式；此时第 1 行与第 3 行相同，行列式为 $0$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>（异乘变零的推广）</p>\n<hr>\n",
     "explanation": "",
     "excerpt": "行列式 公式 中第 1 行元素的代数余子式之和为 。",
     "source": "1-4 行列式测验卷 · 3. 代数余子式之和",
@@ -3480,8 +3480,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong></p>\n<p>$$\nD_n=\\begin{vmatrix}\n1&1&1&\\cdots&1\\\\\n1&2&2&\\cdots&2\\\\\n1&2&3&\\cdots&3\\\\\n\\vdots&\\vdots&\\vdots&\\ddots&\\vdots\\\\\n1&2&3&\\cdots&n\n\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：做列变换 $c_j-c_{j-1}$（$j=n,n-1,\\dots,2$），第 $i$ 行变成前 $i$ 个为 $1$、其余为 $0$。再自下而上做 $r_i-r_{i-1}$，得到单位下三角，对角线全为 $1$。</p>\n<p><strong>答案</strong>：$1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（倍加造零）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<p><strong>(2)</strong></p>\n<p>$$\nD_n=\\begin{vmatrix}\na_1+b_1&a_2&\\cdots&a_n\\\\\na_1&a_2+b_2&\\cdots&a_n\\\\\n\\vdots&\\vdots&\\ddots&\\vdots\\\\\na_1&a_2&\\cdots&a_n+b_n\n\\end{vmatrix},\n\\quad b_i\\ne0\n$$</p>\n<p><strong>解</strong>：第 $i$ 行提出 $b_i$，矩阵写成 $I+uv^T$，其中 $u=(a_1/b_1,\\dots,a_n/b_n)^T$，$v=(1,\\dots,1)^T$。用行列式引理</p>\n<p>$$\n\\det(I+uv^T)=1+v^Tu=1+\\sum_{i=1}^{n}\\frac{a_i}{b_i}.\n$$</p>\n<p><strong>答案</strong>：$\\displaystyle\\left(\\prod_{i=1}^{n}b_i\\right)\\left(1+\\sum_{i=1}^{n}\\frac{a_i}{b_i}\\right)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（提公因子）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（加边/行列式引理）</p>\n<p><strong>(3)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\na^2&ab&b^2\\\\\n2a&a+b&2b\\\\\n1&1&1\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：这是节点 $a,b$ 的<strong>二重</strong>范德蒙德（第 2 行是第 1 行的导数形式）。直接展开合并：</p>\n<p>$$\nD=(a-b)^3.\n$$</p>\n<p><strong>答案</strong>：$(a-b)^3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德及其退化）</p>\n<p><strong>(4)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\n1&1&1&1\\\\\na&b&c&d\\\\\na^2&b^2&c^2&d^2\\\\\na^4&b^4&c^4&d^4\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：标准范德蒙德是 $1,x,x^2,x^3$。这里把 $x^3$ 换成 $x^4$，相当于在范德蒙德上做一次「升阶」。用多项式插值可证</p>\n<p>$$\nD=(a+b+c+d)\\prod_{i<j}(x_j-x_i).\n$$</p>\n<p><strong>答案</strong>：$(a+b+c+d)(a-b)(a-c)(a-d)(b-c)(b-d)(c-d)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德变形）</p>\n<p><strong>(5)</strong></p>\n<p>$$\nD_{2n}=\\begin{vmatrix}\na_n&&&b_n\\\\\n&\\ddots&&\\\\\n&&a_1&b_1\\\\\n&&c_1&d_1\\\\\n&&&\\ddots\\\\\nc_n&&&d_n\n\\end{vmatrix}\n$$</p>\n<p>（未写出的元素全为 0；$2\\times2$ 块 $\\begin{pmatrix}a_i&b_i\\\\c_i&d_i\\end{pmatrix}$ 沿副对角线排列）</p>\n<p><strong>解</strong>：把 $2n$ 阶按 $2\\times2$ 块看成副对角线分块矩阵。每交换一个 $2\\times2$ 块跨过另一块，符号为 $(-1)^{2}=1$，故总符号为 $+1$，行列式等于各块行列式之积。</p>\n<p><strong>答案</strong>：$\\displaystyle\\prod_{i=1}^{n}(a_id_i-b_ic_i)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（副对角分块）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（倍加造零）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<p><strong>(2)</strong></p>\n<p>$$\nD_n=\\begin{vmatrix}\na_1+b_1&a_2&\\cdots&a_n\\\\\na_1&a_2+b_2&\\cdots&a_n\\\\\n\\vdots&\\vdots&\\ddots&\\vdots\\\\\na_1&a_2&\\cdots&a_n+b_n\n\\end{vmatrix},\n\\quad b_i\\ne0\n$$</p>\n<p><strong>解</strong>：第 $i$ 行提出 $b_i$，矩阵写成 $I+uv^T$，其中 $u=(a_1/b_1,\\dots,a_n/b_n)^T$，$v=(1,\\dots,1)^T$。用行列式引理</p>\n<p>$$\n\\det(I+uv^T)=1+v^Tu=1+\\sum_{i=1}^{n}\\frac{a_i}{b_i}.\n$$</p>\n<p><strong>答案</strong>：$\\displaystyle\\left(\\prod_{i=1}^{n}b_i\\right)\\left(1+\\sum_{i=1}^{n}\\frac{a_i}{b_i}\\right)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（提公因子）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（加边/行列式引理）</p>\n<p><strong>(3)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\na^2&ab&b^2\\\\\n2a&a+b&2b\\\\\n1&1&1\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：这是节点 $a,b$ 的<strong>二重</strong>范德蒙德（第 2 行是第 1 行的导数形式）。直接展开合并：</p>\n<p>$$\nD=(a-b)^3.\n$$</p>\n<p><strong>答案</strong>：$(a-b)^3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德及其退化）</p>\n<p><strong>(4)</strong></p>\n<p>$$\nD=\\begin{vmatrix}\n1&1&1&1\\\\\na&b&c&d\\\\\na^2&b^2&c^2&d^2\\\\\na^4&b^4&c^4&d^4\n\\end{vmatrix}\n$$</p>\n<p><strong>解</strong>：标准范德蒙德是 $1,x,x^2,x^3$。这里把 $x^3$ 换成 $x^4$，相当于在范德蒙德上做一次「升阶」。用多项式插值可证</p>\n<p>$$\nD=(a+b+c+d)\\prod_{i<j}(x_j-x_i).\n$$</p>\n<p><strong>答案</strong>：$(a+b+c+d)(a-b)(a-c)(a-d)(b-c)(b-d)(c-d)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德变形）</p>\n<p><strong>(5)</strong></p>\n<p>$$\nD_{2n}=\\begin{vmatrix}\na_n&&&b_n\\\\\n&\\ddots&&\\\\\n&&a_1&b_1\\\\\n&&c_1&d_1\\\\\n&&&\\ddots\\\\\nc_n&&&d_n\n\\end{vmatrix}\n$$</p>\n<p>（未写出的元素全为 0；$2\\times2$ 块 $\\begin{pmatrix}a_i&b_i\\\\c_i&d_i\\end{pmatrix}$ 沿副对角线排列）</p>\n<p><strong>解</strong>：把 $2n$ 阶按 $2\\times2$ 块看成副对角线分块矩阵。每交换一个 $2\\times2$ 块跨过另一块，符号为 $(-1)^{2}=1$，故总符号为 $+1$，行列式等于各块行列式之积。</p>\n<p><strong>答案</strong>：$\\displaystyle\\prod_{i=1}^{n}(a_id_i-b_ic_i)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（副对角分块）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
+    "explanation": "<p>做列变换 $c_j-c_{j-1}$（$j=n,n-1,\\dots,2$），第 $i$ 行变成前 $i$ 个为 $1$、其余为 $0$。再自下而上做 $r_i-r_{i-1}$，得到单位下三角，对角线全为 $1$。</p>\n",
     "excerpt": "1 公式",
     "source": "1-4 行列式测验卷 · 4. 计算下列行列式（$D_n$ 为 $n$ 阶）",
     "tags": [
@@ -3500,10 +3500,50 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\np_n(x)=\\begin{vmatrix}\n1&1&\\cdots&1&1\\\\\n\\lambda_1&\\lambda_2&\\cdots&\\lambda_n&x\\\\\n\\lambda_1^2&\\lambda_2^2&\\cdots&\\lambda_n^2&x^2\\\\\n\\vdots&\\vdots&&\\vdots&\\vdots\\\\\n\\lambda_1^n&\\lambda_2^n&\\cdots&\\lambda_n^n&x^n\n\\end{vmatrix},\n$$</p>\n<p>且 $\\lambda_1,\\lambda_2,\\dots,\\lambda_n$ 互不相等。求数 $K$，使</p>\n<p>$$\np_n(x)=K(x-\\lambda_1)(x-\\lambda_2)\\cdots(x-\\lambda_n).\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：按最后一列展开，$p_n(x)$ 是 $x$ 的 $n$ 次多项式；把 $x=\\lambda_i$ 代入，有两列相同，故 $p_n(\\lambda_i)=0$。于是 $p_n$ 的根恰为 $\\lambda_1,\\dots,\\lambda_n$，可写成 $K\\prod(x-\\lambda_i)$。</p>\n<p>比较 $x^n$ 的系数：它等于删去最后一行、最后一列后的范德蒙德行列式</p>\n<p>$$\n\\begin{vmatrix}\n1&1&\\cdots&1\\\\\n\\lambda_1&\\lambda_2&\\cdots&\\lambda_n\\\\\n\\vdots&&&\\vdots\\\\\n\\lambda_1^{n-1}&\\lambda_2^{n-1}&\\cdots&\\lambda_n^{n-1}\n\\end{vmatrix}\n=\\prod_{1\\le i<j\\le n}(\\lambda_j-\\lambda_i).\n$$</p>\n<p><strong>答案</strong>：$\\displaystyle K=\\prod_{1\\le i<j\\le n}(\\lambda_j-\\lambda_i)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德）、<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a>（多项式视角）</p>\n<hr>\n<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心手法</th>\n<th>一句话提醒</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>定义式找唯一非零项</td>\n<td>循环移位的符号是 $(-1)^{n-1}$</td>\n</tr>\n<tr>\n<td>2</td>\n<td>副对角线</td>\n<td>符号 $(-1)^{n(n-1)/2}$</td>\n</tr>\n<tr>\n<td>3</td>\n<td>代数余子式之和</td>\n<td>换成全 1 行，看是否两行相同</td>\n</tr>\n<tr>\n<td>4(1)</td>\n<td>列差、行差</td>\n<td>化成单位下三角</td>\n</tr>\n<tr>\n<td>4(2)</td>\n<td>行列式引理</td>\n<td>先提 $b_i$，再 $1+v^Tu$</td>\n</tr>\n<tr>\n<td>4(3)</td>\n<td>退化范德蒙德</td>\n<td>$(a-b)^3$</td>\n</tr>\n<tr>\n<td>4(4)</td>\n<td>范德蒙德升阶</td>\n<td>多一个 $(a+b+c+d)$</td>\n</tr>\n<tr>\n<td>4(5)</td>\n<td>副对角分块</td>\n<td>每块 $2\\times2$，符号为 $+1$</td>\n</tr>\n<tr>\n<td>5</td>\n<td>根 + 比较首项系数</td>\n<td>$K$ 是 $\\lambda$ 的范德蒙德</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-3\" data-wiki=\"1-3 行列式的计算\">1-3 行列式的计算</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-1\" data-wiki=\"2-1 矩阵的基本运算\">2-1 矩阵的基本运算</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$\\displaystyle K=\\prod_{1\\le i<j\\le n}(\\lambda_j-\\lambda_i)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德）、<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a>（多项式视角）</p>\n<hr>\n",
+    "explanation": "<p>按最后一列展开，$p_n(x)$ 是 $x$ 的 $n$ 次多项式；把 $x=\\lambda_i$ 代入，有两列相同，故 $p_n(\\lambda_i)=0$。于是 $p_n$ 的根恰为 $\\lambda_1,\\dots,\\lambda_n$，可写成 $K\\prod(x-\\lambda_i)$。</p>\n<p>比较 $x^n$ 的系数：它等于删去最后一行、最后一列后的范德蒙德行列式</p>\n<p>$$\n\\begin{vmatrix}\n1&1&\\cdots&1\\\\\n\\lambda_1&\\lambda_2&\\cdots&\\lambda_n\\\\\n\\vdots&&&\\vdots\\\\\n\\lambda_1^{n-1}&\\lambda_2^{n-1}&\\cdots&\\lambda_n^{n-1}\n\\end{vmatrix}\n=\\prod_{1\\le i<j\\le n}(\\lambda_j-\\lambda_i).\n$$</p>\n",
     "excerpt": "设 公式 且 公式 互不相等。求数 公式 ，使 公式",
     "source": "1-4 行列式测验卷 · 5. 构造多项式",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0148",
+    "chapter": "ch1",
+    "section": "",
+    "bookSection": "自编-ch1",
+    "sectionTitle": "第1章 自编习题",
+    "kind": "self",
+    "order": 148,
+    "title": "1-1（分块对角）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>计算</p>\n<p>$$\nD=\\begin{vmatrix}1&2&0&0\\\\3&4&0&0\\\\0&0&5&6\\\\0&0&7&8\\end{vmatrix}\n$$</p>\n",
+    "answer": "<p>$4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（分块对角行列式）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：四个角上有两块非零，其余为 0 —— 这是<strong>分块对角</strong>，直接两块相乘。</p>\n<p><strong>解</strong>：按 $\\{1,2\\}$ 与 $\\{3,4\\}$ 分块，$D=|A|\\cdot|B|$，其中 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，$B=\\begin{pmatrix}5&6\\\\7&8\\end{pmatrix}$。</p>\n<p>$|A|=4-6=-2$，$|B|=40-42=-2$，故 $D=(-2)(-2)=4$。</p>\n",
+    "excerpt": "计算 公式",
+    "source": "第1章 自编习题 · 1-1（分块对角）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0149",
+    "chapter": "ch1",
+    "section": "",
+    "bookSection": "自编-ch1",
+    "sectionTitle": "第1章 自编习题",
+    "kind": "self",
+    "order": 149,
+    "title": "1-2（逐行相减造零）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>计算</p>\n<p>$$\nD=\\begin{vmatrix}1&2&3\\\\2&3&4\\\\3&4&5\\end{vmatrix}\n$$</p>\n",
+    "answer": "<p>$0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（两行相同则为零）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（逐行相减法）</p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：元素呈等差排列 → <strong>逐行相减</strong>，很快出现相同的行。</p>\n<p><strong>解</strong>：$r_2-r_1=(1,1,1)$，$r_3-r_2=(1,1,1)$，两行相同，故 $D=0$。</p>\n<p>（严格写：$r_3-r_2$ 后第 2、3 行相同，由 <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 第 2 条推论，$D=0$。）</p>\n",
+    "excerpt": "计算 公式",
+    "source": "第1章 自编习题 · 1-2（逐行相减造零）",
     "tags": [
       "习题"
     ]
@@ -3516,14 +3556,14 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 150,
-    "title": "1-1（分块对角）",
+    "title": "1-3（各行元素之和相等）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\nD=\\begin{vmatrix}1&2&0&0\\\\3&4&0&0\\\\0&0&5&6\\\\0&0&7&8\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：四个角上有两块非零，其余为 0 —— 这是<strong>分块对角</strong>，直接两块相乘。</p>\n<p><strong>解</strong>：按 $\\{1,2\\}$ 与 $\\{3,4\\}$ 分块，$D=|A|\\cdot|B|$，其中 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，$B=\\begin{pmatrix}5&6\\\\7&8\\end{pmatrix}$。</p>\n<p>$|A|=4-6=-2$，$|B|=40-42=-2$，故 $D=(-2)(-2)=4$。</p>\n<p><strong>答案</strong>：$4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（分块对角行列式）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式",
-    "source": "第1章 自编习题 · 1-1（分块对角）",
+    "question": "<p>计算</p>\n<p>$$\nD=\\begin{vmatrix}4&1&1&1\\\\1&4&1&1\\\\1&1&4&1\\\\1&1&1&4\\end{vmatrix}\n$$</p>\n",
+    "answer": "<p>$189$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（倍加不变、提公因子）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（$a$ 主对角、$b$ 其余型公式 $(a-b)^{n-1}(a+(n-1)b)$）</p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：每行之和都是 $4+3=7$ → 全加到第 1 列，提公因子。</p>\n<p><strong>解</strong>：把第 2、3、4 列加到第 1 列，每行第 1 个元素变成 7：</p>\n<p>$$\nD=7\\begin{vmatrix}1&1&1&1\\\\1&4&1&1\\\\1&1&4&1\\\\1&1&1&4\\end{vmatrix}\n$$</p>\n<p>第 2、3、4 行各减去第 1 行：</p>\n<p>$$\nD=7\\begin{vmatrix}1&1&1&1\\\\0&3&0&0\\\\0&0&3&0\\\\0&0&0&3\\end{vmatrix}=7\\cdot3^3=189\n$$</p>\n",
+    "excerpt": "计算 公式",
+    "source": "第1章 自编习题 · 1-3（各行元素之和相等）",
     "tags": [
       "习题"
     ]
@@ -3536,14 +3576,14 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 151,
-    "title": "1-2（逐行相减造零）",
+    "title": "1-4（范德蒙德）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\nD=\\begin{vmatrix}1&2&3\\\\2&3&4\\\\3&4&5\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：元素呈等差排列 → <strong>逐行相减</strong>，很快出现相同的行。</p>\n<p><strong>解</strong>：$r_2-r_1=(1,1,1)$，$r_3-r_2=(1,1,1)$，两行相同，故 $D=0$。</p>\n<p>（严格写：$r_3-r_2$ 后第 2、3 行相同，由 <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a> 第 2 条推论，$D=0$。）</p>\n<p><strong>答案</strong>：$0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（两行相同则为零）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（逐行相减法）</p>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式",
-    "source": "第1章 自编习题 · 1-2（逐行相减造零）",
+    "question": "<p>计算</p>\n<p>$$\nD=\\begin{vmatrix}1&1&1&1\\\\1&2&3&4\\\\1&4&9&16\\\\1&8&27&64\\end{vmatrix}\n$$</p>\n",
+    "answer": "<p>$12$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德）、<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n<div class=\"callout callout--green\"><div><strong>符号方向</strong><div><p>是 $x_i-x_j$（<strong>大下标减小下标</strong>），写成 $x_j-x_i$ 会差一个 $(-1)^{n(n-1)/2}$。</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：这是 $x_1=1,x_2=2,x_3=3,x_4=4$ 的范德蒙德行列式。</p>\n<p><strong>解</strong>：</p>\n<p>$$\nD=\\prod_{4\\ge i>j\\ge1}(x_i-x_j)=(2-1)(3-1)(4-1)(3-2)(4-2)(4-3)\n$$\n$$\n=1\\cdot2\\cdot3\\cdot1\\cdot2\\cdot1=12\n$$</p>\n",
+    "excerpt": "计算 公式",
+    "source": "第1章 自编习题 · 1-4（范德蒙德）",
     "tags": [
       "习题"
     ]
@@ -3556,14 +3596,14 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 152,
-    "title": "1-3（各行元素之和相等）",
+    "title": "1-5（爪型）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\nD=\\begin{vmatrix}4&1&1&1\\\\1&4&1&1\\\\1&1&4&1\\\\1&1&1&4\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：每行之和都是 $4+3=7$ → 全加到第 1 列，提公因子。</p>\n<p><strong>解</strong>：把第 2、3、4 列加到第 1 列，每行第 1 个元素变成 7：</p>\n<p>$$\nD=7\\begin{vmatrix}1&1&1&1\\\\1&4&1&1\\\\1&1&4&1\\\\1&1&1&4\\end{vmatrix}\n$$</p>\n<p>第 2、3、4 行各减去第 1 行：</p>\n<p>$$\nD=7\\begin{vmatrix}1&1&1&1\\\\0&3&0&0\\\\0&0&3&0\\\\0&0&0&3\\end{vmatrix}=7\\cdot3^3=189\n$$</p>\n<p><strong>答案</strong>：$189$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（倍加不变、提公因子）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（$a$ 主对角、$b$ 其余型公式 $(a-b)^{n-1}(a+(n-1)b)$）</p>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式",
-    "source": "第1章 自编习题 · 1-3（各行元素之和相等）",
+    "question": "<p>计算</p>\n<p>$$\nD=\\begin{vmatrix}1&1&1\\\\1&2&0\\\\1&0&3\\end{vmatrix}\n$$</p>\n",
+    "answer": "<p>$1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（爪型公式 $D=\\left(a_1-\\sum\\frac{b_ic_i}{a_i}\\right)\\prod_{i\\ge2}a_i$）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<div class=\"callout callout--warn\"><div><strong>前提</strong><div><p>公式要求 $a_2,\\dots,a_n\\ne0$。这题 $a_2=2,a_3=3$ 都非零，可以直接套。</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：第 1 行 + 第 1 列有元素，其余为 0 —— 典型<strong>爪型</strong>。</p>\n<p><strong>解</strong>：用第 2、3 行把第 1 行的两个 1 消掉：$r_1-\\frac{1}{2}r_2-\\frac{1}{3}r_3$。</p>\n<p>第 1 行变成 $\\left(1-\\frac12-\\frac13,\\ 0,\\ 0\\right)=\\left(\\frac16,0,0\\right)$，于是</p>\n<p>$$\nD=\\frac16\\cdot2\\cdot3=1\n$$</p>\n",
+    "excerpt": "计算 公式",
+    "source": "第1章 自编习题 · 1-5（爪型）",
     "tags": [
       "习题"
     ]
@@ -3576,14 +3616,14 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 153,
-    "title": "1-4（范德蒙德）",
+    "title": "1-6（三对角递推）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\nD=\\begin{vmatrix}1&1&1&1\\\\1&2&3&4\\\\1&4&9&16\\\\1&8&27&64\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：这是 $x_1=1,x_2=2,x_3=3,x_4=4$ 的范德蒙德行列式。</p>\n<p><strong>解</strong>：</p>\n<p>$$\nD=\\prod_{4\\ge i>j\\ge1}(x_i-x_j)=(2-1)(3-1)(4-1)(3-2)(4-2)(4-3)\n$$\n$$\n=1\\cdot2\\cdot3\\cdot1\\cdot2\\cdot1=12\n$$</p>\n<p><strong>答案</strong>：$12$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德）、<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n<div class=\"callout callout--green\"><div><strong>符号方向</strong><div><p>是 $x_i-x_j$（<strong>大下标减小下标</strong>），写成 $x_j-x_i$ 会差一个 $(-1)^{n(n-1)/2}$。</p>\n</div></div></div>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式",
-    "source": "第1章 自编习题 · 1-4（范德蒙德）",
+    "question": "<p>计算 $4$ 阶三对角行列式</p>\n<p>$$\nD_4=\\begin{vmatrix}2&-1&0&0\\\\-1&2&-1&0\\\\0&-1&2&-1\\\\0&0&-1&2\\end{vmatrix}\n$$</p>\n",
+    "answer": "<p>$5$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>（降阶得递推）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（三对角）</p>\n<div class=\"callout \"><div><strong>通项</strong><div><p>本题（$a=2,b=c=-1$）有闭式 $D_n=n+1$，可用数学归纳法验证。</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：按第 1 行展开，得到递推式 $D_n=2D_{n-1}-D_{n-2}$。</p>\n<p><strong>解</strong>：按第 1 行展开：</p>\n<p>$$\nD_n=2D_{n-1}-(-1)\\cdot(-1)\\cdot D_{n-2}=2D_{n-1}-D_{n-2}\n$$</p>\n<p>初值：$D_1=2$，$D_2=\\begin{vmatrix}2&-1\\\\-1&2\\end{vmatrix}=3$。</p>\n<p>依次：$D_3=2\\cdot3-2=4$，$D_4=2\\cdot4-3=5$。</p>\n",
+    "excerpt": "计算 公式 阶三对角行列式 公式",
+    "source": "第1章 自编习题 · 1-6（三对角递推）",
     "tags": [
       "习题"
     ]
@@ -3596,14 +3636,14 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 154,
-    "title": "1-5（爪型）",
+    "title": "1-7（代数余子式之和）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\nD=\\begin{vmatrix}1&1&1\\\\1&2&0\\\\1&0&3\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：第 1 行 + 第 1 列有元素，其余为 0 —— 典型<strong>爪型</strong>。</p>\n<p><strong>解</strong>：用第 2、3 行把第 1 行的两个 1 消掉：$r_1-\\frac{1}{2}r_2-\\frac{1}{3}r_3$。</p>\n<p>第 1 行变成 $\\left(1-\\frac12-\\frac13,\\ 0,\\ 0\\right)=\\left(\\frac16,0,0\\right)$，于是</p>\n<p>$$\nD=\\frac16\\cdot2\\cdot3=1\n$$</p>\n<p><strong>答案</strong>：$1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（爪型公式 $D=\\left(a_1-\\sum\\frac{b_ic_i}{a_i}\\right)\\prod_{i\\ge2}a_i$）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<div class=\"callout callout--warn\"><div><strong>前提</strong><div><p>公式要求 $a_2,\\dots,a_n\\ne0$。这题 $a_2=2,a_3=3$ 都非零，可以直接套。</p>\n</div></div></div>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式",
-    "source": "第1章 自编习题 · 1-5（爪型）",
+    "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}1&2&3\\\\4&5&6\\\\7&8&10\\end{pmatrix}\n$$</p>\n<p>求 $A_{11}+A_{12}+A_{13}$。</p>\n",
+    "answer": "<p>$1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>（展开定理 + 异乘变零）、<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a></p>\n<div class=\"callout callout--green\"><div><strong>一句话方法</strong><div><p>「代数余子式之和」= 把对应行（列）换成全 1 后求行列式。<strong>别去一个个算余子式</strong>。</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：$\\sum_j a_{1j}A_{1j}=|A|$，把 $a_{1j}$ 换成 1 就得到 $\\sum_j A_{1j}$。</p>\n<p><strong>解</strong>：把第 1 行换成 $(1,1,1)$：</p>\n<p>$$\nA_{11}+A_{12}+A_{13}=\\begin{vmatrix}1&1&1\\\\4&5&6\\\\7&8&10\\end{vmatrix}\n$$\n$$\n=1(50-48)-1(40-42)+1(32-35)=2+2-3=1\n$$</p>\n",
+    "excerpt": "设 公式 求 公式 。",
+    "source": "第1章 自编习题 · 1-7（代数余子式之和）",
     "tags": [
       "习题"
     ]
@@ -3616,14 +3656,14 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 155,
-    "title": "1-6（三对角递推）",
+    "title": "1-8（含参数，判定为零）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\nD_4=\\begin{vmatrix}2&-1&0&0\\\\-1&2&-1&0\\\\0&-1&2&-1\\\\0&0&-1&2\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：按第 1 行展开，得到递推式 $D_n=2D_{n-1}-D_{n-2}$。</p>\n<p><strong>解</strong>：按第 1 行展开：</p>\n<p>$$\nD_n=2D_{n-1}-(-1)\\cdot(-1)\\cdot D_{n-2}=2D_{n-1}-D_{n-2}\n$$</p>\n<p>初值：$D_1=2$，$D_2=\\begin{vmatrix}2&-1\\\\-1&2\\end{vmatrix}=3$。</p>\n<p>依次：$D_3=2\\cdot3-2=4$，$D_4=2\\cdot4-3=5$。</p>\n<p><strong>答案</strong>：$5$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>（降阶得递推）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（三对角）</p>\n<div class=\"callout \"><div><strong>通项</strong><div><p>本题（$a=2,b=c=-1$）有闭式 $D_n=n+1$，可用数学归纳法验证。</p>\n</div></div></div>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式",
-    "source": "第1章 自编习题 · 1-6（三对角递推）",
+    "question": "<p>求 $\\lambda$ 使</p>\n<p>$$\n\\begin{vmatrix}\\lambda&1&1\\\\1&\\lambda&1\\\\1&1&\\lambda\\end{vmatrix}=0\n$$</p>\n",
+    "answer": "<p>$\\lambda=1$ 或 $\\lambda=-2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a>（这三个 $\\lambda$ 正是后面齐次方程组有非零解的条件）</p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：各行之和相等型，先把三列加到第 1 列。</p>\n<p><strong>解</strong>：第 1 列加上第 2、3 列，提出公因子 $(\\lambda+2)$：</p>\n<p>$$\nD=(\\lambda+2)\\begin{vmatrix}1&1&1\\\\1&\\lambda&1\\\\1&1&\\lambda\\end{vmatrix}\n$$</p>\n<p>第 2、3 行减第 1 行：$\\begin{vmatrix}1&1&1\\\\0&\\lambda-1&0\\\\0&0&\\lambda-1\\end{vmatrix}=(\\lambda-1)^2$。</p>\n<p>故 $D=(\\lambda+2)(\\lambda-1)^2=0$，得 $\\lambda=1$ 或 $\\lambda=-2$。</p>\n",
+    "excerpt": "求 公式 使 公式",
+    "source": "第1章 自编习题 · 1-8（含参数，判定为零）",
     "tags": [
       "习题"
     ]
@@ -3636,14 +3676,14 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 156,
-    "title": "1-7（代数余子式之和）",
+    "title": "1-9（分块副对角）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\nA=\\begin{pmatrix}1&2&3\\\\4&5&6\\\\7&8&10\\end{pmatrix}\n$$</p>\n<p>求 $A_{11}+A_{12}+A_{13}$。</p>\n",
-    "answer": "<p><strong>思路</strong>：$\\sum_j a_{1j}A_{1j}=|A|$，把 $a_{1j}$ 换成 1 就得到 $\\sum_j A_{1j}$。</p>\n<p><strong>解</strong>：把第 1 行换成 $(1,1,1)$：</p>\n<p>$$\nA_{11}+A_{12}+A_{13}=\\begin{vmatrix}1&1&1\\\\4&5&6\\\\7&8&10\\end{vmatrix}\n$$\n$$\n=1(50-48)-1(40-42)+1(32-35)=2+2-3=1\n$$</p>\n<p><strong>答案</strong>：$1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>（展开定理 + 异乘变零）、<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a></p>\n<div class=\"callout callout--green\"><div><strong>一句话方法</strong><div><p>「代数余子式之和」= 把对应行（列）换成全 1 后求行列式。<strong>别去一个个算余子式</strong>。</p>\n</div></div></div>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式 求 公式 。",
-    "source": "第1章 自编习题 · 1-7（代数余子式之和）",
+    "question": "<p>计算</p>\n<p>$$\nD=\\begin{vmatrix}0&0&1&2\\\\0&0&3&4\\\\1&0&0&0\\\\0&2&0&0\\end{vmatrix}\n$$</p>\n",
+    "answer": "<p>$-4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（副对角分块）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<div class=\"callout callout--warn\"><div><strong>别丢符号</strong><div><p>副对角分块是 $(-1)^{mn}|A||B|$，不是 $|A||B|$。$m,n$ 是两块各自的阶数。</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：非零块在<strong>副对角</strong>位置，公式带符号 $(-1)^{mn}$。</p>\n<p><strong>解</strong>：设 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$（$m=2$），$B=\\begin{pmatrix}1&0\\\\0&2\\end{pmatrix}$（$n=2$），则</p>\n<p>$$\nD=(-1)^{mn}|A||B|=(-1)^4\\cdot(-2)\\cdot2=-4\n$$</p>\n",
+    "excerpt": "计算 公式",
+    "source": "第1章 自编习题 · 1-9（分块副对角）",
     "tags": [
       "习题"
     ]
@@ -3656,14 +3696,14 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 157,
-    "title": "1-8（含参数，判定为零）",
+    "title": "1-10（克拉默法则）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\n\\begin{vmatrix}\\lambda&1&1\\\\1&\\lambda&1\\\\1&1&\\lambda\\end{vmatrix}=0\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：各行之和相等型，先把三列加到第 1 列。</p>\n<p><strong>解</strong>：第 1 列加上第 2、3 列，提出公因子 $(\\lambda+2)$：</p>\n<p>$$\nD=(\\lambda+2)\\begin{vmatrix}1&1&1\\\\1&\\lambda&1\\\\1&1&\\lambda\\end{vmatrix}\n$$</p>\n<p>第 2、3 行减第 1 行：$\\begin{vmatrix}1&1&1\\\\0&\\lambda-1&0\\\\0&0&\\lambda-1\\end{vmatrix}=(\\lambda-1)^2$。</p>\n<p>故 $D=(\\lambda+2)(\\lambda-1)^2=0$，得 $\\lambda=1$ 或 $\\lambda=-2$。</p>\n<p><strong>答案</strong>：$\\lambda=1$ 或 $\\lambda=-2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a>（这三个 $\\lambda$ 正是后面齐次方程组有非零解的条件）</p>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式",
-    "source": "第1章 自编习题 · 1-8（含参数，判定为零）",
+    "question": "<p>用克拉默法则解</p>\n<p>$$\n\\begin{cases}2x_1+x_2+x_3=4\\\\ x_1+2x_2+x_3=4\\\\ x_1+x_2+2x_3=4\\end{cases}\n$$</p>\n",
+    "answer": "<p>$x=(1,1,1)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：先算系数行列式 $D$，非零才能用。</p>\n<p><strong>解</strong>：系数矩阵各行之和为 4，故 $D=(2-1)^{2}\\big(2+2\\cdot1\\big)=4\\ne0$（用 $a$ 主对角、$b$ 其余型公式）。</p>\n<p>$D_1$：把第 1 列换成 $(4,4,4)^T$，提出因子 4：</p>\n<p>$$\nD_1=4\\begin{vmatrix}1&1&1\\\\1&2&1\\\\1&1&2\\end{vmatrix}=4\\cdot1=4\n$$</p>\n<p>（内层行列式：第 2、3 行减第 1 行得 $\\begin{vmatrix}1&1&1\\\\0&1&0\\\\0&0&1\\end{vmatrix}=1$。）</p>\n<p>由对称性 $D_1=D_2=D_3=4$，故</p>\n<p>$$\nx_1=x_2=x_3=\\frac{4}{4}=1\n$$</p>\n",
+    "excerpt": "用克拉默法则解 公式",
+    "source": "第1章 自编习题 · 1-10（克拉默法则）",
     "tags": [
       "习题"
     ]
@@ -3676,14 +3716,14 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 158,
-    "title": "1-9（分块副对角）",
-    "type": "calc",
-    "difficulty": 2,
-    "question": "<p>$$\nD=\\begin{vmatrix}0&0&1&2\\\\0&0&3&4\\\\1&0&0&0\\\\0&2&0&0\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：非零块在<strong>副对角</strong>位置，公式带符号 $(-1)^{mn}$。</p>\n<p><strong>解</strong>：设 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$（$m=2$），$B=\\begin{pmatrix}1&0\\\\0&2\\end{pmatrix}$（$n=2$），则</p>\n<p>$$\nD=(-1)^{mn}|A||B|=(-1)^4\\cdot(-2)\\cdot2=-4\n$$</p>\n<p><strong>答案</strong>：$-4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（副对角分块）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<div class=\"callout callout--warn\"><div><strong>别丢符号</strong><div><p>副对角分块是 $(-1)^{mn}|A||B|$，不是 $|A||B|$。$m,n$ 是两块各自的阶数。</p>\n</div></div></div>\n<hr>\n",
+    "title": "1-11（证明题）",
+    "type": "proof",
+    "difficulty": 3,
+    "question": "<p>设 $A$ 为 $n$ 阶方阵，$A^2=A$ 且 $A\\ne E$。证明 $|A|=0$。</p>\n",
+    "answer": "<p><strong>思路</strong>：反证 —— 假设 $|A|\\ne0$，则 $A$ 可逆，两边乘 $A^{-1}$。</p>\n<p><strong>证明</strong>：</p>\n<p>由 $A^2=A$ 得 $A^2-A=O$，即 $A(A-E)=O$。</p>\n<p>若 $|A|\\ne0$，则 $A$ 可逆（<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>），两边左乘 $A^{-1}$：</p>\n<p>$$\nA^{-1}A(A-E)=A^{-1}O \\Rightarrow A-E=O \\Rightarrow A=E\n$$</p>\n<p>与 $A\\ne E$ 矛盾。故 $|A|=0$。∎</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（可逆的等价条件）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（$|A|=0\\iff$ 不可逆）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n<div class=\"callout callout--green\"><div><strong>这类题的固定套路</strong><div><p>「$A^2=A$」→ 因式分解成 $A(A-E)=O$ → 要么用可逆性推矛盾，要么两边取行列式得 $|A||A-E|=0$。</p>\n</div></div></div>\n<hr>\n",
     "explanation": "",
-    "excerpt": "公式",
-    "source": "第1章 自编习题 · 1-9（分块副对角）",
+    "excerpt": "设 公式 为 公式 阶方阵， 公式 且 公式 。证明 公式 。",
+    "source": "第1章 自编习题 · 1-11（证明题）",
     "tags": [
       "习题"
     ]
@@ -3696,33 +3736,13 @@ export const QUESTIONS = [
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
     "order": 159,
-    "title": "1-10（克拉默法则）",
-    "type": "calc",
-    "difficulty": 2,
-    "question": "<p>$$\n\\begin{cases}2x_1+x_2+x_3=4\\\\ x_1+2x_2+x_3=4\\\\ x_1+x_2+2x_3=4\\end{cases}\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：先算系数行列式 $D$，非零才能用。</p>\n<p><strong>解</strong>：系数矩阵各行之和为 4，故 $D=(2-1)^{2}\\big(2+2\\cdot1\\big)=4\\ne0$（用 $a$ 主对角、$b$ 其余型公式）。</p>\n<p>$D_1$：把第 1 列换成 $(4,4,4)^T$，提出因子 4：</p>\n<p>$$\nD_1=4\\begin{vmatrix}1&1&1\\\\1&2&1\\\\1&1&2\\end{vmatrix}=4\\cdot1=4\n$$</p>\n<p>（内层行列式：第 2、3 行减第 1 行得 $\\begin{vmatrix}1&1&1\\\\0&1&0\\\\0&0&1\\end{vmatrix}=1$。）</p>\n<p>由对称性 $D_1=D_2=D_3=4$，故</p>\n<p>$$\nx_1=x_2=x_3=\\frac{4}{4}=1\n$$</p>\n<p><strong>答案</strong>：$x=(1,1,1)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式",
-    "source": "第1章 自编习题 · 1-10（克拉默法则）",
-    "tags": [
-      "习题"
-    ]
-  },
-  {
-    "id": "q-0160",
-    "chapter": "ch1",
-    "section": "",
-    "bookSection": "自编-ch1",
-    "sectionTitle": "第1章 自编习题",
-    "kind": "self",
-    "order": 160,
     "title": "1-12（a 主对角、b 其余）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\nD_n=\\begin{vmatrix}x&a&\\cdots&a\\\\a&x&\\cdots&a\\\\\\vdots&&\\ddots&\\vdots\\\\a&a&\\cdots&x\\end{vmatrix}\n$$</p>\n",
-    "answer": "<p><strong>思路</strong>：各行之和都是 $x+(n-1)a$，同 1-3 的套路。</p>\n<p><strong>解</strong>：各列加到第 1 列，提公因子 $[x+(n-1)a]$：</p>\n<p>$$\nD_n=[x+(n-1)a]\\begin{vmatrix}1&a&\\cdots&a\\\\1&x&\\cdots&a\\\\\\vdots&&\\ddots&\\vdots\\\\1&a&\\cdots&x\\end{vmatrix}\n$$</p>\n<p>第 2 至 $n$ 行减第 1 行，得上三角，对角线为 $1,x-a,\\dots,x-a$：</p>\n<p>$$\nD_n=[x+(n-1)a](x-a)^{n-1}\n$$</p>\n<p><strong>答案</strong>：$\\big(x+(n-1)a\\big)(x-a)^{n-1}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<div class=\"callout \"><div><strong>特例验算</strong><div><p>$n=3,x=2,a=1$：$(2+2)(2-1)^2=4$，与 1-10 里的系数行列式 $D=4$ 一致 ✓</p>\n</div></div></div>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式",
+    "question": "<p>计算 $n$ 阶行列式</p>\n<p>$$\nD_n=\\begin{vmatrix}x&a&\\cdots&a\\\\a&x&\\cdots&a\\\\\\vdots&&\\ddots&\\vdots\\\\a&a&\\cdots&x\\end{vmatrix}\n$$</p>\n",
+    "answer": "<p>$\\big(x+(n-1)a\\big)(x-a)^{n-1}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<div class=\"callout \"><div><strong>特例验算</strong><div><p>$n=3,x=2,a=1$：$(2+2)(2-1)^2=4$，与 1-10 里的系数行列式 $D=4$ 一致 ✓</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：各行之和都是 $x+(n-1)a$，同 1-3 的套路。</p>\n<p><strong>解</strong>：各列加到第 1 列，提公因子 $[x+(n-1)a]$：</p>\n<p>$$\nD_n=[x+(n-1)a]\\begin{vmatrix}1&a&\\cdots&a\\\\1&x&\\cdots&a\\\\\\vdots&&\\ddots&\\vdots\\\\1&a&\\cdots&x\\end{vmatrix}\n$$</p>\n<p>第 2 至 $n$ 行减第 1 行，得上三角，对角线为 $1,x-a,\\dots,x-a$：</p>\n<p>$$\nD_n=[x+(n-1)a](x-a)^{n-1}\n$$</p>\n",
+    "excerpt": "计算 公式 阶行列式 公式",
     "source": "第1章 自编习题 · 1-12（$a$ 主对角、$b$ 其余）",
     "tags": [
       "习题"
@@ -3740,8 +3760,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong></p>\n<p>$$\n\\begin{pmatrix}4&3&1\\\\1&-2&3\\\\5&7&0\\end{pmatrix}\n\\begin{pmatrix}7\\\\2\\\\1\\end{pmatrix}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：逐行点乘列向量：</p>\n<p>$$\n=\\begin{pmatrix}4\\cdot7+3\\cdot2+1\\cdot1\\\\1\\cdot7-2\\cdot2+3\\cdot1\\\\5\\cdot7+7\\cdot2+0\\cdot1\\end{pmatrix}\n=\\begin{pmatrix}35\\\\6\\\\49\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$(35,6,49)^T$</p>\n<p><strong>(2)</strong></p>\n<p>$$\n(x_1,x_2,x_3)\n\\begin{pmatrix}\na_{11}&a_{12}&a_{13}\\\\\na_{21}&a_{22}&a_{23}\\\\\na_{31}&a_{32}&a_{33}\n\\end{pmatrix}\n\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}\n$$</p>\n<p><strong>解</strong>：先算后两个，或先算前两个，结果是一个数（二次型）：</p>\n<p>$$\n=a_{11}x_1^2+a_{22}x_2^2+a_{33}x_3^2\n+(a_{12}+a_{21})x_1x_2+(a_{13}+a_{31})x_1x_3+(a_{23}+a_{32})x_2x_3.\n$$</p>\n<p><strong>答案</strong>：上式\n<strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（矩阵表示）</p>\n<p><strong>(3)</strong></p>\n<p>$$\n\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}(1,1,1)\n$$</p>\n<p><strong>解</strong>：$3\\times1$ 乘 $1\\times3$，得 $3\\times3$ 全 1 矩阵。</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{pmatrix}$</p>\n<p><strong>(4)</strong></p>\n<p>$$\n(1,1,1)\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}\n$$</p>\n<p><strong>解</strong>：$1\\times3$ 乘 $3\\times1$，得一个数。</p>\n<p><strong>答案</strong>：$3$</p>\n<div class=\"callout callout--warn\"><div><strong>(3) 与 (4) 的区别</strong><div><p>同样是三个 1，<strong>左列右行</strong>得矩阵，<strong>左行右列</strong>得数。维数决定结果，不要凭感觉。→ <a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n</div></div></div>\n",
-    "explanation": "",
+    "answer": "<p>$(35,6,49)^T$</p>\n<p><strong>(2)</strong></p>\n<p>$$\n(x_1,x_2,x_3)\n\\begin{pmatrix}\na_{11}&a_{12}&a_{13}\\\\\na_{21}&a_{22}&a_{23}\\\\\na_{31}&a_{32}&a_{33}\n\\end{pmatrix}\n\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}\n$$</p>\n<p><strong>解</strong>：先算后两个，或先算前两个，结果是一个数（二次型）：</p>\n<p>$$\n=a_{11}x_1^2+a_{22}x_2^2+a_{33}x_3^2\n+(a_{12}+a_{21})x_1x_2+(a_{13}+a_{31})x_1x_3+(a_{23}+a_{32})x_2x_3.\n$$</p>\n<p><strong>答案</strong>：上式\n<strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（矩阵表示）</p>\n<p><strong>(3)</strong></p>\n<p>$$\n\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}(1,1,1)\n$$</p>\n<p><strong>解</strong>：$3\\times1$ 乘 $1\\times3$，得 $3\\times3$ 全 1 矩阵。</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{pmatrix}$</p>\n<p><strong>(4)</strong></p>\n<p>$$\n(1,1,1)\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}\n$$</p>\n<p><strong>解</strong>：$1\\times3$ 乘 $3\\times1$，得一个数。</p>\n<p><strong>答案</strong>：$3$</p>\n<div class=\"callout callout--warn\"><div><strong>(3) 与 (4) 的区别</strong><div><p>同样是三个 1，<strong>左列右行</strong>得矩阵，<strong>左行右列</strong>得数。维数决定结果，不要凭感觉。→ <a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n</div></div></div>\n",
+    "explanation": "<p>逐行点乘列向量：</p>\n<p>$$\n=\\begin{pmatrix}4\\cdot7+3\\cdot2+1\\cdot1\\\\1\\cdot7-2\\cdot2+3\\cdot1\\\\5\\cdot7+7\\cdot2+0\\cdot1\\end{pmatrix}\n=\\begin{pmatrix}35\\\\6\\\\49\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "1 公式",
     "source": "2-1 矩阵的基本运算 · 1. 计算下列乘积",
     "tags": [
@@ -3760,8 +3780,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知两个线性变换</p>\n<p>$$\n\\begin{cases}\nx_1=2y_1+y_3,\\\\\nx_2=-2y_1+3y_2+2y_3,\\\\\nx_3=4y_1+y_2+5y_3,\n\\end{cases}\n\\qquad\n\\begin{cases}\ny_1=-3z_1+z_2,\\\\\ny_2=2z_1+z_3,\\\\\ny_3=-z_2+3z_3.\n\\end{cases}\n$$</p>\n<p>求从 $z_1,z_2,z_3$ 到 $x_1,x_2,x_3$ 的线性变换（用矩阵乘法形式表示）。</p>\n",
-    "answer": "<p><strong>解</strong>：记 $x=Ay$，$y=Bz$，其中</p>\n<p>$$\nA=\\begin{pmatrix}2&0&1\\\\-2&3&2\\\\4&1&5\\end{pmatrix},\\qquad\nB=\\begin{pmatrix}-3&1&0\\\\2&0&1\\\\0&-1&3\\end{pmatrix}.\n$$</p>\n<p>则 $x=ABz$。计算</p>\n<p>$$\nAB=\\begin{pmatrix}\n-6&1&3\\\\\n12&-4&9\\\\\n-10&-1&16\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：</p>\n<p>$$\n\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}\n=\\begin{pmatrix}\n-6&1&3\\\\\n12&-4&9\\\\\n-10&-1&16\n\\end{pmatrix}\n\\begin{pmatrix}z_1\\\\z_2\\\\z_3\\end{pmatrix}\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（乘法）、<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（复合）</p>\n",
-    "explanation": "",
+    "answer": "<p>$$\n\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}\n=\\begin{pmatrix}\n-6&1&3\\\\\n12&-4&9\\\\\n-10&-1&16\n\\end{pmatrix}\n\\begin{pmatrix}z_1\\\\z_2\\\\z_3\\end{pmatrix}\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（乘法）、<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（复合）</p>\n",
+    "explanation": "<p>记 $x=Ay$，$y=Bz$，其中</p>\n<p>$$\nA=\\begin{pmatrix}2&0&1\\\\-2&3&2\\\\4&1&5\\end{pmatrix},\\qquad\nB=\\begin{pmatrix}-3&1&0\\\\2&0&1\\\\0&-1&3\\end{pmatrix}.\n$$</p>\n<p>则 $x=ABz$。计算</p>\n<p>$$\nAB=\\begin{pmatrix}\n-6&1&3\\\\\n12&-4&9\\\\\n-10&-1&16\n\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "已知两个线性变换 公式 求从 公式 到 公式 的线性变换（用矩阵乘法形式表示）。",
     "source": "2-1 矩阵的基本运算 · 2. 用矩阵表示复合线性变换",
     "tags": [
@@ -3780,8 +3800,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知</p>\n<p>$$\nA=\\begin{pmatrix}1&0&3\\\\0&2&1\\\\0&0&1\\end{pmatrix},\\qquad\nB=\\begin{pmatrix}1&0&0\\\\0&2&1\\\\3&0&1\\end{pmatrix}.\n$$</p>\n<p>求：(1) $(A+B)(A-B)$；(2) $A^2-B^2$；(3) 由此题你能得出什么结论？</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>$$\nA+B=\\begin{pmatrix}2&0&3\\\\0&4&2\\\\3&0&2\\end{pmatrix},\\qquad\nA-B=\\begin{pmatrix}0&0&3\\\\0&0&0\\\\-3&0&0\\end{pmatrix}.\n$$</p>\n<p>(1)</p>\n<p>$$\n(A+B)(A-B)=\\begin{pmatrix}-9&0&6\\\\-6&0&0\\\\-6&0&9\\end{pmatrix}.\n$$</p>\n<p>(2) $A^2=\\begin{pmatrix}1&0&6\\\\0&4&3\\\\0&0&1\\end{pmatrix}$，$B^2=\\begin{pmatrix}1&0&0\\\\3&4&3\\\\6&0&1\\end{pmatrix}$，故</p>\n<p>$$\nA^2-B^2=\\begin{pmatrix}0&0&6\\\\-3&0&0\\\\-6&0&0\\end{pmatrix}.\n$$</p>\n<p>(3) 两者不相等。原因：$(A+B)(A-B)=A^2-AB+BA-B^2$，多出 $BA-AB$；这里 $AB\\ne BA$。</p>\n<p><strong>答案</strong>：见上；(3) 矩阵乘法不满足交换律，所以平方差公式不成立。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（不可交换）、<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a></p>\n<hr>\n<h2>三、思考题</h2>\n<p>矩阵 $\\begin{pmatrix}\\cos\\varphi&-\\sin\\varphi\\\\\\sin\\varphi&\\cos\\varphi\\end{pmatrix}$ 对应的线性变换</p>\n<p>$$\n\\begin{cases}\nx_1=x\\cos\\varphi-y\\sin\\varphi,\\\\\ny_1=x\\sin\\varphi+y\\cos\\varphi\n\\end{cases}\n$$</p>\n<p>有什么几何意义？</p>\n<p><strong>答</strong>：这是把平面向量<strong>绕原点逆时针旋转角 $\\varphi$</strong> 的旋转变换；它保持长度和夹角不变，行列式为 $\\cos^2\\varphi+\\sin^2\\varphi=1$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>运算</th>\n<th>合法条件</th>\n<th>结果型</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$A+B$</td>\n<td>同型</td>\n<td>同型</td>\n</tr>\n<tr>\n<td>$kA$</td>\n<td>任意</td>\n<td>同型</td>\n</tr>\n<tr>\n<td>$AB$</td>\n<td>$A$ 的列数 $=$ $B$ 的行数</td>\n<td>$m\\times s$</td>\n</tr>\n<tr>\n<td>$AB$ 与 $BA$</td>\n<td>同型时才可能比较</td>\n<td>一般不相等</td>\n</tr>\n</tbody></table>\n<p><strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-2\" data-wiki=\"2-2 矩阵的乘法与转置\">2-2 矩阵的乘法与转置</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>见上；(3) 矩阵乘法不满足交换律，所以平方差公式不成立。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（不可交换）、<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a></p>\n<hr>\n",
+    "explanation": "<p>$$\nA+B=\\begin{pmatrix}2&0&3\\\\0&4&2\\\\3&0&2\\end{pmatrix},\\qquad\nA-B=\\begin{pmatrix}0&0&3\\\\0&0&0\\\\-3&0&0\\end{pmatrix}.\n$$</p>\n<p>(1)</p>\n<p>$$\n(A+B)(A-B)=\\begin{pmatrix}-9&0&6\\\\-6&0&0\\\\-6&0&9\\end{pmatrix}.\n$$</p>\n<p>(2) $A^2=\\begin{pmatrix}1&0&6\\\\0&4&3\\\\0&0&1\\end{pmatrix}$，$B^2=\\begin{pmatrix}1&0&0\\\\3&4&3\\\\6&0&1\\end{pmatrix}$，故</p>\n<p>$$\nA^2-B^2=\\begin{pmatrix}0&0&6\\\\-3&0&0\\\\-6&0&0\\end{pmatrix}.\n$$</p>\n<p>(3) 两者不相等。原因：$(A+B)(A-B)=A^2-AB+BA-B^2$，多出 $BA-AB$；这里 $AB\\ne BA$。</p>\n",
     "excerpt": "已知 公式 求： 1 公式 ； 2 公式 ； 3 由此题你能得出什么结论？",
     "source": "2-1 矩阵的基本运算 · 3. 先算 $(A+B)(A-B)$ 与 $A^2-B^2$",
     "tags": [
@@ -3800,7 +3820,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>一般来说：</p>\n<p>$$\n(AB)^T=\\underline{\\qquad},\\qquad\n(A+B)^2=\\underline{\\qquad},\\qquad\n(A+B)(A-B)=\\underline{\\qquad}.\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：</p>\n<p>$$\n(AB)^T=B^TA^T,\\qquad\n(A+B)^2=A^2+AB+BA+B^2,\n$$</p>\n<p>$$\n(A+B)(A-B)=A^2-AB+BA-B^2.\n$$</p>\n<p><strong>为什么</strong>：只有 $AB=BA$ 时，才能把中间两项合并成 $2AB$ 或消掉。→ <a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a></p>\n",
+    "answer": "<p>$$\n(AB)^T=B^TA^T,\\qquad\n(A+B)^2=A^2+AB+BA+B^2,\n$$</p>\n<p>$$\n(A+B)(A-B)=A^2-AB+BA-B^2.\n$$</p>\n<p><strong>为什么</strong>：只有 $AB=BA$ 时，才能把中间两项合并成 $2AB$ 或消掉。→ <a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a></p>\n",
     "explanation": "",
     "excerpt": "一般来说： 公式",
     "source": "2-2 矩阵的乘法与转置 · 1. 乘法公式（一般情形）",
@@ -3820,7 +3840,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n(A^T)^T=\\underline{\\qquad},\\quad\n(A+B)^T=\\underline{\\qquad},\\quad\n(\\lambda A)^T=\\underline{\\qquad},\\quad\n(AB)^T=\\underline{\\qquad}.\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$A$；$A^T+B^T$；$\\lambda A^T$；$B^TA^T$。</p>\n<p><strong>为什么</strong>：转置是「反序」的：乘积转置要把因子顺序倒过来。→ <a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a></p>\n",
+    "answer": "<p>$A$；$A^T+B^T$；$\\lambda A^T$；$B^TA^T$。</p>\n<p><strong>为什么</strong>：转置是「反序」的：乘积转置要把因子顺序倒过来。→ <a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a></p>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "2-2 矩阵的乘法与转置 · 2. 转置运算律",
@@ -3840,7 +3860,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n|A^T|=\\underline{\\qquad},\\qquad\n|\\lambda A|=\\underline{\\qquad},\\qquad\n|AB|=\\underline{\\qquad}.\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$|A|$；$\\lambda^n|A|$；$|A||B|$。</p>\n<p><strong>为什么</strong>：$|\\lambda A|$ 是每一行都提出 $\\lambda$，共 $n$ 次。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n<h2>二、练习题</h2>\n",
+    "answer": "<p>$|A|$；$\\lambda^n|A|$；$|A||B|$。</p>\n<p><strong>为什么</strong>：$|\\lambda A|$ 是每一行都提出 $\\lambda$，共 $n$ 次。→ <a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n",
     "explanation": "",
     "excerpt": "公式",
     "source": "2-2 矩阵的乘法与转置 · 3. 行列式与转置、数乘、乘法",
@@ -3860,7 +3880,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong> 若 $A^2=O$，则 $A=O$。（ ）</p>\n",
-    "answer": "<p><strong>答案</strong>：错。反例 $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$，$A^2=O$ 但 $A\\ne O$。</p>\n<p><strong>(2)</strong> 若 $A^2=A$，则 $A=O$ 或 $A=E$。（ ）</p>\n<p><strong>答案</strong>：错。幂等矩阵很多，例如 $A=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$。</p>\n<p><strong>(3)</strong> 若 $AB=O$，则 $BA=O$。（ ）</p>\n<p><strong>答案</strong>：错。例如 $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$，$B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$：$AB=O$，但 $BA=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}\\ne O$。</p>\n<p><strong>(4)</strong> 设 $A$ 是 $n$ 阶方阵，若存在 $n$ 阶非零方阵 $B$，使 $AB=BA=B$，则 $A=E$。（ ）</p>\n<p><strong>答案</strong>：错。条件只说明 $B(A-E)=O$；$B$ 非零但可以不可逆，推不出 $A=E$。</p>\n<p><strong>(5)</strong> 若 $AX=AY$，则 $X=Y$。（ ）</p>\n<p><strong>答案</strong>：错。只有 $A$ 可逆时才能左乘 $A^{-1}$ 消去；否则由 $A(X-Y)=O$ 只能得 $X-Y$ 的列在 $A$ 的零空间里。→ <a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
+    "answer": "<p>错。反例 $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$，$A^2=O$ 但 $A\\ne O$。</p>\n<p><strong>(2)</strong> 若 $A^2=A$，则 $A=O$ 或 $A=E$。（ ）</p>\n<p><strong>答案</strong>：错。幂等矩阵很多，例如 $A=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$。</p>\n<p><strong>(3)</strong> 若 $AB=O$，则 $BA=O$。（ ）</p>\n<p><strong>答案</strong>：错。例如 $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$，$B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$：$AB=O$，但 $BA=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}\\ne O$。</p>\n<p><strong>(4)</strong> 设 $A$ 是 $n$ 阶方阵，若存在 $n$ 阶非零方阵 $B$，使 $AB=BA=B$，则 $A=E$。（ ）</p>\n<p><strong>答案</strong>：错。条件只说明 $B(A-E)=O$；$B$ 非零但可以不可逆，推不出 $A=E$。</p>\n<p><strong>(5)</strong> 若 $AX=AY$，则 $X=Y$。（ ）</p>\n<p><strong>答案</strong>：错。只有 $A$ 可逆时才能左乘 $A^{-1}$ 消去；否则由 $A(X-Y)=O$ 只能得 $X-Y$ 的列在 $A$ 的零空间里。→ <a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
     "explanation": "",
     "excerpt": "1 若 公式 ，则 公式 。（ ）",
     "source": "2-2 矩阵的乘法与转置 · 1. 判断题",
@@ -3880,8 +3900,8 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>设 $\\alpha$ 为 $3\\times1$ 的列矩阵，$\\alpha^T$ 是 $\\alpha$ 的转置，若</p>\n<p>$$\n\\alpha\\alpha^T=\\begin{pmatrix}\n1&-1&1\\\\\n-1&1&-1\\\\\n1&-1&1\n\\end{pmatrix},\n$$</p>\n<p>则 $\\alpha^T\\alpha=$ ______。</p>\n",
-    "answer": "<p><strong>解</strong>：$\\alpha^T\\alpha$ 是一个数，等于 $\\alpha\\alpha^T$ 的迹：</p>\n<p>$$\n\\alpha^T\\alpha=\\operatorname{tr}(\\alpha\\alpha^T)=1+1+1=3.\n$$</p>\n<p><strong>答案</strong>：$3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
+    "explanation": "<p>$\\alpha^T\\alpha$ 是一个数，等于 $\\alpha\\alpha^T$ 的迹：</p>\n<p>$$\n\\alpha^T\\alpha=\\operatorname{tr}(\\alpha\\alpha^T)=1+1+1=3.\n$$</p>\n",
     "excerpt": "设 公式 为 公式 的列矩阵， 公式 是 公式 的转置，若 公式 则 公式 。",
     "source": "2-2 矩阵的乘法与转置 · 2. 由 $\\alpha\\alpha^T$ 求 $\\alpha^T\\alpha$",
     "tags": [
@@ -3900,8 +3920,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $A,B$ 为 $n$ 阶矩阵，且 $A$ 为对称矩阵，问 $AB$、$B^TAB$ 是否是对称矩阵？并给出理由。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<ul>\n<li>$AB$ <strong>不一定</strong>对称。$(AB)^T=B^TA^T=B^TA$，一般不等于 $AB$。</li>\n<li>$B^TAB$ <strong>一定</strong>对称：</li>\n</ul>\n<p>$$\n(B^TAB)^T=B^TA^T(B^T)^T=B^TAB.\n$$</p>\n<p><strong>答案</strong>：$AB$ 不一定；$B^TAB$ 一定是对称矩阵。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a>（对称矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（合同变换）</p>\n",
-    "explanation": "",
+    "answer": "<p>$AB$ 不一定；$B^TAB$ 一定是对称矩阵。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a>（对称矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（合同变换）</p>\n",
+    "explanation": "<ul>\n<li>$AB$ <strong>不一定</strong>对称。$(AB)^T=B^TA^T=B^TA$，一般不等于 $AB$。</li>\n<li>$B^TAB$ <strong>一定</strong>对称：</li>\n</ul>\n<p>$$\n(B^TAB)^T=B^TA^T(B^T)^T=B^TAB.\n$$</p>\n",
     "excerpt": "设 公式 为 公式 阶矩阵，且 公式 为对称矩阵，问 公式 、 公式 是否是对称矩阵？并给出理由。",
     "source": "2-2 矩阵的乘法与转置 · 3. 对称性判断",
     "tags": [
@@ -3920,8 +3940,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}\\lambda&1&0\\\\0&\\lambda&1\\\\0&0&\\lambda\\end{pmatrix},\\quad\nB=\\begin{pmatrix}2&1\\\\1&-2\\end{pmatrix},\\quad\n\\alpha=(1,2,3),\\ \\beta=(1,1,1),\\ C=\\alpha^T\\beta,\n$$</p>\n<p>分别求 $A^k,B^k,C^k$。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p><strong>(a)</strong> 令 $A=\\lambda E+N$，其中 $N=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\0&0&0\\end{pmatrix}$，$N^3=O$，且 $\\lambda E$ 与 $N$ 可交换。二项式展开：</p>\n<p>$$\nA^k=\\lambda^kE+k\\lambda^{k-1}N+\\frac{k(k-1)}{2}\\lambda^{k-2}N^2\n$$</p>\n<p>$$\n=\\begin{pmatrix}\n\\lambda^k&k\\lambda^{k-1}&\\frac{k(k-1)}{2}\\lambda^{k-2}\\\\\n0&\\lambda^k&k\\lambda^{k-1}\\\\\n0&0&\\lambda^k\n\\end{pmatrix}.\n$$</p>\n<p><strong>(b)</strong> $B^2=5E$，故</p>\n<p>$$\nB^k=\\begin{cases}\n5^{k/2}E,&k\\text{ 为偶数},\\\\[4pt]\n5^{(k-1)/2}B,&k\\text{ 为奇数}.\n\\end{cases}\n$$</p>\n<p><strong>(c)</strong> $C=\\alpha^T\\beta=\\begin{pmatrix}1&1&1\\\\2&2&2\\\\3&3&3\\end{pmatrix}$，且 $\\beta\\alpha^T=1+2+3=6$，故</p>\n<p>$$\nC^k=(\\alpha^T\\beta)^k=\\alpha^T(\\beta\\alpha^T)^{k-1}\\beta\n=6^{k-1}C\n=6^{k-1}\\begin{pmatrix}1&1&1\\\\2&2&2\\\\3&3&3\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：见上。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（二项式展开）、<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A^k$ 的求法）</p>\n<hr>\n<h2>三、思考题</h2>\n<p>由上一题你可以总结出哪些常用的计算 $A^k$ 的方法？</p>\n<p><strong>答</strong>：</p>\n<ol>\n<li><strong>拆成 $A=\\lambda E+N$</strong>，用二项式定理（$N$ 幂零）；</li>\n<li><strong>找规律</strong>：算 $A^2,A^3$，猜 $A^k$ 再归纳；</li>\n<li><strong>秩一矩阵</strong>：$A=\\alpha\\beta^T$，则 $A^k=(\\beta^T\\alpha)^{k-1}A$；</li>\n<li><strong>对角化</strong>：$A=P\\Lambda P^{-1}$，则 $A^k=P\\Lambda^kP^{-1}$（见 <a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>）；</li>\n<li><strong>最小多项式/递推</strong>：由 $A^2=pA+qE$ 降阶。</li>\n</ol>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>易错点</th>\n<th>正确写法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$(AB)^T=A^TB^T$</td>\n<td>$(AB)^T=B^TA^T$</td>\n</tr>\n<tr>\n<td>$(A+B)^2=A^2+2AB+B^2$</td>\n<td>中间是 $AB+BA$</td>\n</tr>\n<tr>\n<td>$AB=O\\Rightarrow A=O$ 或 $B=O$</td>\n<td>有非零零因子</td>\n</tr>\n<tr>\n<td>$AB=BA$</td>\n<td>一般不成立</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-1\" data-wiki=\"2-1 矩阵的基本运算\">2-1 矩阵的基本运算</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-3\" data-wiki=\"2-3 矩阵的可逆性\">2-3 矩阵的可逆性</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>见上。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（二项式展开）、<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A^k$ 的求法）</p>\n<hr>\n",
+    "explanation": "<p><strong>(a)</strong> 令 $A=\\lambda E+N$，其中 $N=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\0&0&0\\end{pmatrix}$，$N^3=O$，且 $\\lambda E$ 与 $N$ 可交换。二项式展开：</p>\n<p>$$\nA^k=\\lambda^kE+k\\lambda^{k-1}N+\\frac{k(k-1)}{2}\\lambda^{k-2}N^2\n$$</p>\n<p>$$\n=\\begin{pmatrix}\n\\lambda^k&k\\lambda^{k-1}&\\frac{k(k-1)}{2}\\lambda^{k-2}\\\\\n0&\\lambda^k&k\\lambda^{k-1}\\\\\n0&0&\\lambda^k\n\\end{pmatrix}.\n$$</p>\n<p><strong>(b)</strong> $B^2=5E$，故</p>\n<p>$$\nB^k=\\begin{cases}\n5^{k/2}E,&k\\text{ 为偶数},\\\\[4pt]\n5^{(k-1)/2}B,&k\\text{ 为奇数}.\n\\end{cases}\n$$</p>\n<p><strong>(c)</strong> $C=\\alpha^T\\beta=\\begin{pmatrix}1&1&1\\\\2&2&2\\\\3&3&3\\end{pmatrix}$，且 $\\beta\\alpha^T=1+2+3=6$，故</p>\n<p>$$\nC^k=(\\alpha^T\\beta)^k=\\alpha^T(\\beta\\alpha^T)^{k-1}\\beta\n=6^{k-1}C\n=6^{k-1}\\begin{pmatrix}1&1&1\\\\2&2&2\\\\3&3&3\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "设 公式 分别求 公式 。",
     "source": "2-2 矩阵的乘法与转置 · 4. 求 $A^k$、$B^k$、$C^k$",
     "tags": [
@@ -3940,8 +3960,8 @@ export const QUESTIONS = [
     "type": "proof",
     "difficulty": 3,
     "question": "<p>设方阵 $A$ 满足 $A^2-A-2E=O$，证明 $A$ 及 $A+2E$ 都可逆，并求 $A^{-1}$ 及 $(A+2E)^{-1}$。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>由 $A^2-A-2E=O$ 得 $A(A-E)=2E$，即</p>\n<p>$$\nA\\cdot\\frac{A-E}{2}=E.\n$$</p>\n<p>故 $A$ 可逆，且</p>\n<p>$$\nA^{-1}=\\frac{1}{2}(A-E).\n$$</p>\n<p>再凑 $A+2E$：设 $(A+2E)(A+kE)=cE$，展开</p>\n<p>$$\nA^2+(k+2)A+2kE=cE.\n$$</p>\n<p>用 $A^2=A+2E$ 替换：</p>\n<p>$$\n(1+k+2)A+(2+2k-c)E=O.\n$$</p>\n<p>取 $k=-3$，则 $A$ 项消掉，$-4E-cE=O$，即 $c=-4$。于是</p>\n<p>$$\n(A+2E)(A-3E)=-4E,\n$$</p>\n<p>$$\n(A+2E)^{-1}=-\\frac{1}{4}(A-3E)=\\frac{1}{4}(3E-A).\n$$</p>\n<p><strong>答案</strong>：$A^{-1}=\\frac12(A-E)$，$(A+2E)^{-1}=\\frac14(3E-A)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（定义法）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（多项式凑因式）</p>\n",
-    "explanation": "",
+    "answer": "<p>$A^{-1}=\\frac12(A-E)$，$(A+2E)^{-1}=\\frac14(3E-A)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（定义法）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（多项式凑因式）</p>\n",
+    "explanation": "<p>由 $A^2-A-2E=O$ 得 $A(A-E)=2E$，即</p>\n<p>$$\nA\\cdot\\frac{A-E}{2}=E.\n$$</p>\n<p>故 $A$ 可逆，且</p>\n<p>$$\nA^{-1}=\\frac{1}{2}(A-E).\n$$</p>\n<p>再凑 $A+2E$：设 $(A+2E)(A+kE)=cE$，展开</p>\n<p>$$\nA^2+(k+2)A+2kE=cE.\n$$</p>\n<p>用 $A^2=A+2E$ 替换：</p>\n<p>$$\n(1+k+2)A+(2+2k-c)E=O.\n$$</p>\n<p>取 $k=-3$，则 $A$ 项消掉，$-4E-cE=O$，即 $c=-4$。于是</p>\n<p>$$\n(A+2E)(A-3E)=-4E,\n$$</p>\n<p>$$\n(A+2E)^{-1}=-\\frac{1}{4}(A-3E)=\\frac{1}{4}(3E-A).\n$$</p>\n",
     "excerpt": "设方阵 公式 满足 公式 ，证明 公式 及 公式 都可逆，并求 公式 及 公式 。",
     "source": "2-3 矩阵的可逆性 · 1. 由多项式方程证明可逆并求逆",
     "tags": [
@@ -3960,8 +3980,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}1&0&1\\\\0&2&0\\\\1&0&1\\end{pmatrix},\n$$</p>\n<p>且 $AB+E=A^2+B$，求 $B$。</p>\n",
-    "answer": "<p><strong>解</strong>：移项：</p>\n<p>$$\nAB-B=A^2-E,\\qquad (A-E)B=(A-E)(A+E).\n$$</p>\n<p>$$\nA-E=\\begin{pmatrix}0&0&1\\\\0&1&0\\\\1&0&0\\end{pmatrix},\n$$</p>\n<p>交换第 1、3 行得 $E$，故 $A-E$ 可逆。左乘 $(A-E)^{-1}$：</p>\n<p>$$\nB=A+E=\\begin{pmatrix}2&0&1\\\\0&3&0\\\\1&0&2\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$B=\\begin{pmatrix}2&0&1\\\\0&3&0\\\\1&0&2\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（矩阵方程）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$B=\\begin{pmatrix}2&0&1\\\\0&3&0\\\\1&0&2\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（矩阵方程）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
+    "explanation": "<p>移项：</p>\n<p>$$\nAB-B=A^2-E,\\qquad (A-E)B=(A-E)(A+E).\n$$</p>\n<p>$$\nA-E=\\begin{pmatrix}0&0&1\\\\0&1&0\\\\1&0&0\\end{pmatrix},\n$$</p>\n<p>交换第 1、3 行得 $E$，故 $A-E$ 可逆。左乘 $(A-E)^{-1}$：</p>\n<p>$$\nB=A+E=\\begin{pmatrix}2&0&1\\\\0&3&0\\\\1&0&2\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "设 公式 且 公式 ，求 公式 。",
     "source": "2-3 矩阵的可逆性 · 2. 解矩阵方程求 $B$",
     "tags": [
@@ -3980,8 +4000,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong></p>\n<p>$$\nA=\\begin{pmatrix}1&2\\\\2&5\\end{pmatrix}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：$|A|=5-4=1\\ne0$，可逆。二阶公式「主对调、副变号」：</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}5&-2\\\\-2&1\\end{pmatrix}.\n$$</p>\n<p><strong>(2)</strong></p>\n<p>$$\nA=\\operatorname{diag}(a_1,a_2,\\dots,a_n)\n$$</p>\n<p><strong>解</strong>：$|A|=\\prod a_i$，故 $A$ 可逆 $\\iff$ 每个 $a_i\\ne0$；此时</p>\n<p>$$\nA^{-1}=\\operatorname{diag}\\left(\\frac1{a_1},\\dots,\\frac1{a_n}\\right).\n$$</p>\n<p><strong>(3)</strong></p>\n<p>$$\nA=\\begin{pmatrix}\n&&&a_1\\\\\n&&\\iddots&\\\\\n&a_{n-1}&&\\\\\na_n&&&\n\\end{pmatrix}\n$$</p>\n<p>（副对角线为 $a_1,\\dots,a_n$，其余为 0）</p>\n<p><strong>解</strong>：$|A|=(-1)^{\\frac{n(n-1)}{2}}\\prod a_i$，故可逆 $\\iff$ 每个 $a_i\\ne0$；逆矩阵仍是副对角，元素取倒数并按相反顺序排列：</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}\n&&&a_n^{-1}\\\\\n&&\\iddots&\\\\\n&a_1^{-1}&&\\\\\na_1^{-1}&&&\n\\end{pmatrix}\n$$</p>\n<p>（按原位置写：$(A^{-1})_{i,n+1-i}=a_i^{-1}$。）</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（对角/副对角）</p>\n",
-    "explanation": "",
+    "answer": "<p>见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（对角/副对角）</p>\n",
+    "explanation": "<p>$|A|=5-4=1\\ne0$，可逆。二阶公式「主对调、副变号」：</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}5&-2\\\\-2&1\\end{pmatrix}.\n$$</p>\n<p><strong>(2)</strong></p>\n<p>$$\nA=\\operatorname{diag}(a_1,a_2,\\dots,a_n)\n$$</p>\n<p><strong>解</strong>：$|A|=\\prod a_i$，故 $A$ 可逆 $\\iff$ 每个 $a_i\\ne0$；此时</p>\n<p>$$\nA^{-1}=\\operatorname{diag}\\left(\\frac1{a_1},\\dots,\\frac1{a_n}\\right).\n$$</p>\n<p><strong>(3)</strong></p>\n<p>$$\nA=\\begin{pmatrix}\n&&&a_1\\\\\n&&\\iddots&\\\\\n&a_{n-1}&&\\\\\na_n&&&\n\\end{pmatrix}\n$$</p>\n<p>（副对角线为 $a_1,\\dots,a_n$，其余为 0）</p>\n<p><strong>解</strong>：$|A|=(-1)^{\\frac{n(n-1)}{2}}\\prod a_i$，故可逆 $\\iff$ 每个 $a_i\\ne0$；逆矩阵仍是副对角，元素取倒数并按相反顺序排列：</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}\n&&&a_n^{-1}\\\\\n&&\\iddots&\\\\\n&a_1^{-1}&&\\\\\na_1^{-1}&&&\n\\end{pmatrix}\n$$</p>\n<p>（按原位置写：$(A^{-1})_{i,n+1-i}=a_i^{-1}$。）</p>\n",
     "excerpt": "1 公式",
     "source": "2-3 矩阵的可逆性 · 3. 分析可逆性并求逆",
     "tags": [
@@ -4000,8 +4020,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $AP=PA$，其中</p>\n<p>$$\nP=\\begin{pmatrix}1&1&1\\\\1&0&-2\\\\1&-1&1\\end{pmatrix},\\qquad\n\\Lambda=\\begin{pmatrix}-1&0&0\\\\0&1&0\\\\0&0&5\\end{pmatrix},\n$$</p>\n<p>求 $\\varphi(A)=A^5(5E-6A+A^2)$。</p>\n",
-    "answer": "<p><strong>解</strong>：由 $AP=PA$ 得 $A=P\\Lambda P^{-1}$（$P$ 可逆），于是</p>\n<p>$$\n\\varphi(A)=P\\varphi(\\Lambda)P^{-1}.\n$$</p>\n<p>$$\n\\varphi(\\lambda)=\\lambda^5(5-6\\lambda+\\lambda^2)=\\lambda^5(\\lambda-1)(\\lambda-5).\n$$</p>\n<p>代入 $\\lambda=-1,1,5$：$\\varphi(-1)=12$，$\\varphi(1)=\\varphi(5)=0$。故</p>\n<p>$$\n\\varphi(\\Lambda)=\\operatorname{diag}(12,0,0).\n$$</p>\n<p>$P$ 的第 1 列为 $(1,1,1)^T$；$P^{-1}$ 的第 1 行为 $\\left(\\frac13,\\frac13,\\frac13\\right)$。于是</p>\n<p>$$\n\\varphi(A)=12\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}\n\\left(\\frac13,\\frac13,\\frac13\\right)\n=4\\begin{pmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$4J$（全 1 矩阵的 4 倍）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（多项式）</p>\n",
-    "explanation": "",
+    "answer": "<p>$4J$（全 1 矩阵的 4 倍）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（多项式）</p>\n",
+    "explanation": "<p>由 $AP=PA$ 得 $A=P\\Lambda P^{-1}$（$P$ 可逆），于是</p>\n<p>$$\n\\varphi(A)=P\\varphi(\\Lambda)P^{-1}.\n$$</p>\n<p>$$\n\\varphi(\\lambda)=\\lambda^5(5-6\\lambda+\\lambda^2)=\\lambda^5(\\lambda-1)(\\lambda-5).\n$$</p>\n<p>代入 $\\lambda=-1,1,5$：$\\varphi(-1)=12$，$\\varphi(1)=\\varphi(5)=0$。故</p>\n<p>$$\n\\varphi(\\Lambda)=\\operatorname{diag}(12,0,0).\n$$</p>\n<p>$P$ 的第 1 列为 $(1,1,1)^T$；$P^{-1}$ 的第 1 行为 $\\left(\\frac13,\\frac13,\\frac13\\right)$。于是</p>\n<p>$$\n\\varphi(A)=12\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}\n\\left(\\frac13,\\frac13,\\frac13\\right)\n=4\\begin{pmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "设 公式 ，其中 公式 求 公式 。",
     "source": "2-3 矩阵的可逆性 · 5. 用相似关系求矩阵多项式",
     "tags": [
@@ -4020,8 +4040,8 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&1&0\\\\1&2&0\\\\0&0&1\\end{pmatrix},\n$$</p>\n<p>矩阵 $B$ 满足 $ABA^*=2BA^*+E$，其中 $A^*$ 为 $A$ 的伴随矩阵，则 $|B|=$ ______。</p>\n",
-    "answer": "<p><strong>解</strong>：移项：</p>\n<p>$$\n(A-2E)BA^*=E.\n$$</p>\n<p>取行列式：</p>\n<p>$$\n|A-2E|\\cdot|B|\\cdot|A^*|=1.\n$$</p>\n<p>$A-2E=\\begin{pmatrix}0&1&0\\\\1&0&0\\\\0&0&-1\\end{pmatrix}$，$|A-2E|=1$；$|A|=3$，$|A^*|=|A|^{2}=9$。故</p>\n<p>$$\n|B|=\\frac1{9}.\n$$</p>\n<p><strong>答案</strong>：$\\frac19$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（$|A^*|=|A|^{n-1}$）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$\\frac19$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（$|A^*|=|A|^{n-1}$）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
+    "explanation": "<p>移项：</p>\n<p>$$\n(A-2E)BA^*=E.\n$$</p>\n<p>取行列式：</p>\n<p>$$\n|A-2E|\\cdot|B|\\cdot|A^*|=1.\n$$</p>\n<p>$A-2E=\\begin{pmatrix}0&1&0\\\\1&0&0\\\\0&0&-1\\end{pmatrix}$，$|A-2E|=1$；$|A|=3$，$|A^*|=|A|^{2}=9$。故</p>\n<p>$$\n|B|=\\frac1{9}.\n$$</p>\n",
     "excerpt": "设矩阵 公式 矩阵 公式 满足 公式 ，其中 公式 为 公式 的伴随矩阵，则 公式 。",
     "source": "2-3 矩阵的可逆性 · 6. 伴随矩阵方程",
     "tags": [
@@ -4040,7 +4060,7 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>设 $A,B$ 均为 $n$ 阶矩阵，且 $A$ 可逆，则下列结论正确的是 ______。</p>\n<p>A. 若 $AB\\ne O$，则 $B$ 可逆\nB. 若 $AB=O$，则 $B=O$\nC. 若 $AB\\ne O$，则 $B$ 不可逆\nD. 若 $AB=BA$，则 $B=E$</p>\n",
-    "answer": "<p><strong>答案</strong>：B</p>\n<p><strong>为什么</strong>：$A$ 可逆时，$AB=O$ 两边左乘 $A^{-1}$ 得 $B=O$。A、C 的反例：取 $B$ 为秩一非零矩阵；D 显然不对。→ <a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
+    "answer": "<p>B</p>\n<p><strong>为什么</strong>：$A$ 可逆时，$AB=O$ 两边左乘 $A^{-1}$ 得 $B=O$。A、C 的反例：取 $B$ 为秩一非零矩阵；D 显然不对。→ <a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
     "explanation": "",
     "excerpt": "设 公式 均为 公式 阶矩阵，且 公式 可逆，则下列结论正确的是 。 A. 若 公式 ，则 公式 可逆 B. 若 公式 ，则 公式 C. 若 公式 ，则 公式 不可逆 D. 若 公式 ，则 公式",
     "source": "2-3 矩阵的可逆性 · 7. 可逆与零因子的选择题",
@@ -4060,8 +4080,8 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>设 $A$ 为 $n$ 阶方阵，且 $|A|=\\frac12$，则 $(2A^*)^*=$ ______。</p>\n",
-    "answer": "<p><strong>解</strong>：用 $(kA)^*=k^{n-1}A^*$ 与 $(A^*)^*=|A|^{n-2}A$：</p>\n<p>$$\n(2A^*)^*=2^{n-1}(A^*)^*=2^{n-1}|A|^{n-2}A\n=2^{n-1}\\left(\\frac12\\right)^{n-2}A=2A.\n$$</p>\n<p><strong>答案</strong>：$2A$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（两条公式）</p>\n",
-    "explanation": "",
+    "answer": "<p>$2A$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（两条公式）</p>\n",
+    "explanation": "<p>用 $(kA)^*=k^{n-1}A^*$ 与 $(A^*)^*=|A|^{n-2}A$：</p>\n<p>$$\n(2A^*)^*=2^{n-1}(A^*)^*=2^{n-1}|A|^{n-2}A\n=2^{n-1}\\left(\\frac12\\right)^{n-2}A=2A.\n$$</p>\n",
     "excerpt": "设 公式 为 公式 阶方阵，且 公式 ，则 公式 。",
     "source": "2-3 矩阵的可逆性 · 8. 伴随的伴随",
     "tags": [
@@ -4080,8 +4100,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $A=\\operatorname{diag}(1,-2,1)$，且 $A^*BA=2BA-8E$，求 $B$。</p>\n",
-    "answer": "<p><strong>解</strong>：$|A|=-2$，$A^*=|A|A^{-1}=-2\\operatorname{diag}(1,-\\frac12,1)=\\operatorname{diag}(-2,1,-2)$。</p>\n<p>移项：</p>\n<p>$$\n(A^*-2E)BA=-8E.\n$$</p>\n<p>$A^*-2E=\\operatorname{diag}(-4,-1,-4)$，故</p>\n<p>$$\nBA=-8\\operatorname{diag}\\left(-\\frac14,-1,-\\frac14\\right)\n=\\operatorname{diag}(2,8,2).\n$$</p>\n<p>右乘 $A^{-1}=\\operatorname{diag}(1,-\\frac12,1)$：</p>\n<p>$$\nB=\\operatorname{diag}(2,-4,2).\n$$</p>\n<p><strong>答案</strong>：$B=\\operatorname{diag}(2,-4,2)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（对角矩阵）</p>\n",
-    "explanation": "",
+    "answer": "<p>$B=\\operatorname{diag}(2,-4,2)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（对角矩阵）</p>\n",
+    "explanation": "<p>$|A|=-2$，$A^*=|A|A^{-1}=-2\\operatorname{diag}(1,-\\frac12,1)=\\operatorname{diag}(-2,1,-2)$。</p>\n<p>移项：</p>\n<p>$$\n(A^*-2E)BA=-8E.\n$$</p>\n<p>$A^*-2E=\\operatorname{diag}(-4,-1,-4)$，故</p>\n<p>$$\nBA=-8\\operatorname{diag}\\left(-\\frac14,-1,-\\frac14\\right)\n=\\operatorname{diag}(2,8,2).\n$$</p>\n<p>右乘 $A^{-1}=\\operatorname{diag}(1,-\\frac12,1)$：</p>\n<p>$$\nB=\\operatorname{diag}(2,-4,2).\n$$</p>\n",
     "excerpt": "设 公式 ，且 公式 ，求 公式 。",
     "source": "2-3 矩阵的可逆性 · 9. 对角矩阵的矩阵方程",
     "tags": [
@@ -4100,8 +4120,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{pmatrix}2&5\\\\1&3\\end{pmatrix}X\n=\\begin{pmatrix}4&-6\\\\2&1\\end{pmatrix}.\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：$\\begin{vmatrix}2&5\\\\1&3\\end{vmatrix}=1$，</p>\n<p>$$\n\\begin{pmatrix}2&5\\\\1&3\\end{pmatrix}^{-1}\n=\\begin{pmatrix}3&-5\\\\-1&2\\end{pmatrix}.\n$$</p>\n<p>$$\nX=\\begin{pmatrix}3&-5\\\\-1&2\\end{pmatrix}\n\\begin{pmatrix}4&-6\\\\2&1\\end{pmatrix}\n=\\begin{pmatrix}2&-23\\\\0&8\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$X=\\begin{pmatrix}2&-23\\\\0&8\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（解矩阵方程）</p>\n",
-    "explanation": "",
+    "answer": "<p>$X=\\begin{pmatrix}2&-23\\\\0&8\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（解矩阵方程）</p>\n",
+    "explanation": "<p>$\\begin{vmatrix}2&5\\\\1&3\\end{vmatrix}=1$，</p>\n<p>$$\n\\begin{pmatrix}2&5\\\\1&3\\end{pmatrix}^{-1}\n=\\begin{pmatrix}3&-5\\\\-1&2\\end{pmatrix}.\n$$</p>\n<p>$$\nX=\\begin{pmatrix}3&-5\\\\-1&2\\end{pmatrix}\n\\begin{pmatrix}4&-6\\\\2&1\\end{pmatrix}\n=\\begin{pmatrix}2&-23\\\\0&8\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "公式",
     "source": "2-3 矩阵的可逆性 · 10. 解矩阵方程",
     "tags": [
@@ -4120,8 +4140,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>问 $\\lambda,\\mu$ 取何值时，齐次线性方程组</p>\n<p>$$\n\\begin{cases}\n\\lambda x_1+x_2+x_3=0,\\\\\nx_1+\\mu x_2+x_3=0,\\\\\n\\lambda x_1+\\mu x_2+x_3=0\n\\end{cases}\n$$</p>\n<p>有非零解？</p>\n",
-    "answer": "<p><strong>解</strong>：有非零解 $\\iff$ 系数行列式为 0：</p>\n<p>$$\n\\begin{vmatrix}\n\\lambda&1&1\\\\\n1&\\mu&1\\\\\n\\lambda&\\mu&1\n\\end{vmatrix}\n$$</p>\n<p>第 3 行减第 1 行：$(0,\\mu-1,0)$，按第 2 列展开：</p>\n<p>$$\n(\\mu-1)\\begin{vmatrix}\\lambda&1\\\\1&1\\end{vmatrix}\n=(\\mu-1)(\\lambda-1).\n$$</p>\n<p>故 $(\\lambda-1)(\\mu-1)=0$。</p>\n<p><strong>答案</strong>：$\\lambda=1$ 或 $\\mu=1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（齐次有非零解）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n<h2>三、思考题</h2>\n<p>方阵 $A$ 的可逆性及逆阵与非零数 $a$ 的倒数之间有何异同？（从定义、判定及性质等方面进行比较）</p>\n<p><strong>答</strong>：</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>数 $a\\ne0$</th>\n<th>矩阵 $A$</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>定义</td>\n<td>$a\\cdot\\frac1a=1$</td>\n<td>$AB=BA=E$</td>\n</tr>\n<tr>\n<td>判定</td>\n<td>$a\\ne0$</td>\n<td>$\\lvert A\\rvert\\ne0$（$R(A)=n$）</td>\n</tr>\n<tr>\n<td>唯一性</td>\n<td>倒数唯一</td>\n<td>逆矩阵唯一</td>\n</tr>\n<tr>\n<td>运算</td>\n<td>$(ab)^{-1}=a^{-1}b^{-1}$</td>\n<td>$(AB)^{-1}=B^{-1}A^{-1}$（<strong>反序</strong>）</td>\n</tr>\n<tr>\n<td>加法</td>\n<td>无「和的倒数」公式</td>\n<td>$(A+B)^{-1}\\ne A^{-1}+B^{-1}$</td>\n</tr>\n<tr>\n<td>特殊情况</td>\n<td>不存在 $a=0$ 的倒数</td>\n<td>不可逆矩阵即「矩阵里的 0」</td>\n</tr>\n</tbody></table>\n<p>→ <a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>题型</th>\n<th>第一步</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>证明可逆</td>\n<td>凑 $AB=E$，或证 $\\lvert A\\rvert\\ne0$</td>\n</tr>\n<tr>\n<td>求逆</td>\n<td>二阶公式 / $(A\\mid E)$ 行变换 / $A^*/\\lvert A\\rvert$</td>\n</tr>\n<tr>\n<td>矩阵方程</td>\n<td>移项成 $AX=B$，再左乘 $A^{-1}$</td>\n</tr>\n<tr>\n<td>含 $A^*$</td>\n<td>先换成 $|A|A^{-1}$ 或取行列式</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-2\" data-wiki=\"2-2 矩阵的乘法与转置\">2-2 矩阵的乘法与转置</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-4\" data-wiki=\"2-4 矩阵的分块表示\">2-4 矩阵的分块表示</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$\\lambda=1$ 或 $\\mu=1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（齐次有非零解）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n",
+    "explanation": "<p>有非零解 $\\iff$ 系数行列式为 0：</p>\n<p>$$\n\\begin{vmatrix}\n\\lambda&1&1\\\\\n1&\\mu&1\\\\\n\\lambda&\\mu&1\n\\end{vmatrix}\n$$</p>\n<p>第 3 行减第 1 行：$(0,\\mu-1,0)$，按第 2 列展开：</p>\n<p>$$\n(\\mu-1)\\begin{vmatrix}\\lambda&1\\\\1&1\\end{vmatrix}\n=(\\mu-1)(\\lambda-1).\n$$</p>\n<p>故 $(\\lambda-1)(\\mu-1)=0$。</p>\n",
     "excerpt": "问 公式 取何值时，齐次线性方程组 公式 有非零解？",
     "source": "2-3 矩阵的可逆性 · 11. 齐次方程组有非零解的参数条件",
     "tags": [
@@ -4140,7 +4160,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>设 $A$ 分块表示为</p>\n<p>$$\nA=\\begin{pmatrix}\nB_{11}&\\cdots&B_{1r}\\\\\n\\vdots&&\\vdots\\\\\nB_{s1}&\\cdots&B_{sr}\n\\end{pmatrix},\n$$</p>\n<p>则 $A^T=$ ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：</p>\n<p>$$\nA^T=\\begin{pmatrix}\nB_{11}^T&\\cdots&B_{s1}^T\\\\\n\\vdots&&\\vdots\\\\\nB_{1r}^T&\\cdots&B_{sr}^T\n\\end{pmatrix}\n$$</p>\n<p><strong>为什么</strong>：分块转置 = <strong>块也转置，块的位置也转置</strong>（双重转置）。→ <a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a></p>\n",
+    "answer": "<p>$$\nA^T=\\begin{pmatrix}\nB_{11}^T&\\cdots&B_{s1}^T\\\\\n\\vdots&&\\vdots\\\\\nB_{1r}^T&\\cdots&B_{sr}^T\n\\end{pmatrix}\n$$</p>\n<p><strong>为什么</strong>：分块转置 = <strong>块也转置，块的位置也转置</strong>（双重转置）。→ <a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a></p>\n",
     "explanation": "",
     "excerpt": "设 公式 分块表示为 公式 则 公式 。",
     "source": "2-4 矩阵的分块表示 · 1. 分块矩阵的转置",
@@ -4160,7 +4180,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>设 $n$ 阶方阵 $A$ 为分块对角矩阵</p>\n<p>$$\nA=\\begin{pmatrix}\nA_1&&&\\\\\n&A_2&&\\\\\n&&\\ddots&\\\\\n&&&A_s\n\\end{pmatrix},\n$$</p>\n<p>则 $|A|=$ ______；$A$ 可逆 $\\iff$ ______；当 $A$ 可逆时，$A^{-1}=$ ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：$|A|=|A_1||A_2|\\cdots|A_s|$；$A$ 可逆 $\\iff$ 每个 $A_i$ 可逆；$A^{-1}=\\operatorname{diag}(A_1^{-1},\\dots,A_s^{-1})$。</p>\n<p><strong>为什么</strong>：分块对角矩阵的乘法、行列式、求逆都可以「逐块进行」。→ <a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a></p>\n<hr>\n<h2>二、练习题</h2>\n",
+    "answer": "<p>$|A|=|A_1||A_2|\\cdots|A_s|$；$A$ 可逆 $\\iff$ 每个 $A_i$ 可逆；$A^{-1}=\\operatorname{diag}(A_1^{-1},\\dots,A_s^{-1})$。</p>\n<p><strong>为什么</strong>：分块对角矩阵的乘法、行列式、求逆都可以「逐块进行」。→ <a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a></p>\n<hr>\n",
     "explanation": "",
     "excerpt": "设 公式 阶方阵 公式 为分块对角矩阵 公式 则 公式 ； 公式 可逆 公式 ；当 公式 可逆时， 公式 。",
     "source": "2-4 矩阵的分块表示 · 2. 分块对角矩阵",
@@ -4180,8 +4200,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}\n1&2&0&0\\\\\n0&2&0&0\\\\\n0&0&2&1\\\\\n0&0&0&3\n\\end{pmatrix}\n\\begin{pmatrix}\n1&0&0&0\\\\\n0&1&0&0\\\\\n0&0&-2&3\\\\\n0&0&0&-3\n\\end{pmatrix}\n\\begin{pmatrix}\n2&0&0&0\\\\\n-2&1&0&0\\\\\n0&0&3&0\\\\\n0&0&0&-3\n\\end{pmatrix},\n$$</p>\n<p>求 $A$ 及 $|A|^5$。</p>\n",
-    "answer": "<p><strong>解</strong>：按 $2\\times2$ 分块，三个矩阵都是分块对角（或分块三角），逐块相乘。</p>\n<p>左上块：</p>\n<p>$$\n\\begin{pmatrix}1&2\\\\0&2\\end{pmatrix}\n\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}\n\\begin{pmatrix}2&0\\\\-2&1\\end{pmatrix}\n=\\begin{pmatrix}-2&2\\\\-4&2\\end{pmatrix}.\n$$</p>\n<p>右下块：</p>\n<p>$$\n\\begin{pmatrix}2&1\\\\0&3\\end{pmatrix}\n\\begin{pmatrix}-2&3\\\\0&-3\\end{pmatrix}\n\\begin{pmatrix}3&0\\\\0&-3\\end{pmatrix}\n=\\begin{pmatrix}-12&-9\\\\0&27\\end{pmatrix}.\n$$</p>\n<p>故</p>\n<p>$$\nA=\\begin{pmatrix}\n-2&2&0&0\\\\\n-4&2&0&0\\\\\n0&0&-12&-9\\\\\n0&0&0&27\n\\end{pmatrix}.\n$$</p>\n<p>行列式：</p>\n<p>$$\n|A|=\\begin{vmatrix}-2&2\\\\-4&2\\end{vmatrix}\\cdot\n\\begin{vmatrix}-12&-9\\\\0&27\\end{vmatrix}\n=4\\cdot(-324)=-1296=-6^4.\n$$</p>\n<p>于是 $|A|^5=(-6^4)^5=-6^{20}$（答案键按绝对值写作 $6^{20}$）。</p>\n<p><strong>答案</strong>：$A$ 如上；$|A|=-6^4$，$|A|^5=-6^{20}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（分块乘法、分块对角行列式）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$A$ 如上；$|A|=-6^4$，$|A|^5=-6^{20}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（分块乘法、分块对角行列式）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
+    "explanation": "<p>按 $2\\times2$ 分块，三个矩阵都是分块对角（或分块三角），逐块相乘。</p>\n<p>左上块：</p>\n<p>$$\n\\begin{pmatrix}1&2\\\\0&2\\end{pmatrix}\n\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}\n\\begin{pmatrix}2&0\\\\-2&1\\end{pmatrix}\n=\\begin{pmatrix}-2&2\\\\-4&2\\end{pmatrix}.\n$$</p>\n<p>右下块：</p>\n<p>$$\n\\begin{pmatrix}2&1\\\\0&3\\end{pmatrix}\n\\begin{pmatrix}-2&3\\\\0&-3\\end{pmatrix}\n\\begin{pmatrix}3&0\\\\0&-3\\end{pmatrix}\n=\\begin{pmatrix}-12&-9\\\\0&27\\end{pmatrix}.\n$$</p>\n<p>故</p>\n<p>$$\nA=\\begin{pmatrix}\n-2&2&0&0\\\\\n-4&2&0&0\\\\\n0&0&-12&-9\\\\\n0&0&0&27\n\\end{pmatrix}.\n$$</p>\n<p>行列式：</p>\n<p>$$\n|A|=\\begin{vmatrix}-2&2\\\\-4&2\\end{vmatrix}\\cdot\n\\begin{vmatrix}-12&-9\\\\0&27\\end{vmatrix}\n=4\\cdot(-324)=-1296=-6^4.\n$$</p>\n<p>于是 $|A|^5=(-6^4)^5=-6^{20}$（答案键按绝对值写作 $6^{20}$）。</p>\n",
     "excerpt": "设 公式 求 公式 及 公式 。",
     "source": "2-4 矩阵的分块表示 · 1. 三个分块矩阵相乘",
     "tags": [
@@ -4200,8 +4220,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $n$ 维向量 $\\alpha=(a,0,\\cdots,0,a)^T$，$a<0$，$E$ 是 $n$ 阶单位矩阵，矩阵</p>\n<p>$$\nA=E-\\alpha\\alpha^T,\\qquad B=E+\\frac1a\\alpha\\alpha^T,\n$$</p>\n<p>其中 $A$ 的逆矩阵为 $B$，求 $a$。</p>\n",
-    "answer": "<p><strong>解</strong>：$\\alpha^T\\alpha=2a^2$，且 $(\\alpha\\alpha^T)^2=(\\alpha^T\\alpha)\\alpha\\alpha^T=2a^2\\alpha\\alpha^T$。</p>\n<p>$$\nAB=E+\\left(\\frac1a-1\\right)\\alpha\\alpha^T-\\frac1a(\\alpha\\alpha^T)^2\n$$</p>\n<p>$$\n=E+\\left(\\frac1a-1-2a\\right)\\alpha\\alpha^T.\n$$</p>\n<p>要使 $AB=E$，需</p>\n<p>$$\n\\frac1a-1-2a=0\\iff 2a^2+a-1=0\\iff a=\\frac12\\ \\text{或}\\ a=-1.\n$$</p>\n<p>由 $a<0$，取 $a=-1$。</p>\n<p><strong>答案</strong>：$a=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$a=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
+    "explanation": "<p>$\\alpha^T\\alpha=2a^2$，且 $(\\alpha\\alpha^T)^2=(\\alpha^T\\alpha)\\alpha\\alpha^T=2a^2\\alpha\\alpha^T$。</p>\n<p>$$\nAB=E+\\left(\\frac1a-1\\right)\\alpha\\alpha^T-\\frac1a(\\alpha\\alpha^T)^2\n$$</p>\n<p>$$\n=E+\\left(\\frac1a-1-2a\\right)\\alpha\\alpha^T.\n$$</p>\n<p>要使 $AB=E$，需</p>\n<p>$$\n\\frac1a-1-2a=0\\iff 2a^2+a-1=0\\iff a=\\frac12\\ \\text{或}\\ a=-1.\n$$</p>\n<p>由 $a<0$，取 $a=-1$。</p>\n",
     "excerpt": "设 公式 维向量 公式 ， 公式 ， 公式 是 公式 阶单位矩阵，矩阵 公式 其中 公式 的逆矩阵为 公式 ，求 公式 。",
     "source": "2-4 矩阵的分块表示 · 2. 秩一扰动求参数",
     "tags": [
@@ -4220,8 +4240,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $A,B$ 均为 $n$ 阶可逆矩阵，求</p>\n<p>$$\n\\begin{pmatrix}O&A\\\\B&O\\end{pmatrix}^{-1}.\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：设逆为 $\\begin{pmatrix}X&Y\\\\Z&W\\end{pmatrix}$，乘开：</p>\n<p>$$\n\\begin{pmatrix}O&A\\\\B&O\\end{pmatrix}\n\\begin{pmatrix}X&Y\\\\Z&W\\end{pmatrix}\n=\\begin{pmatrix}AZ&AW\\\\BX&BY\\end{pmatrix}\n=\\begin{pmatrix}E&O\\\\O&E\\end{pmatrix}.\n$$</p>\n<p>故 $AZ=E\\Rightarrow Z=A^{-1}$，$AW=O\\Rightarrow W=O$，$BX=E\\Rightarrow X=B^{-1}$，$BY=O\\Rightarrow Y=O$。</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}O&B^{-1}\\\\A^{-1}&O\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（副对角分块求逆）</p>\n<hr>\n<h2>三、思考题</h2>\n<p>设 $A_i$ 是 $n_i$ 阶方阵（$i=1,\\cdots,t$），试讨论</p>\n<p>$$\nA=\\begin{pmatrix}\n&&&A_1\\\\\n&&\\iddots&\\\\\n&A_t&&\n\\end{pmatrix}\n$$</p>\n<p>的可逆性；在 $A$ 可逆时，其逆阵是何形式？</p>\n<p><strong>答</strong>：$A$ 是<strong>副对角分块矩阵</strong>。按分块行列式，</p>\n<p>$$\n|A|=(-1)^{\\sigma}|A_1|\\cdots|A_t|,\n$$</p>\n<p>其中 $\\sigma$ 由块的位置决定（把副对角块换到对角所需的对换次数）。因此</p>\n<p>$$\nA\\text{ 可逆}\\iff |A_i|\\ne0\\ (i=1,\\dots,t).\n$$</p>\n<p>可逆时，逆矩阵仍是副对角分块，块取逆并按相反顺序排列：</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}\n&&&A_t^{-1}\\\\\n&&\\iddots&\\\\\n&A_1^{-1}&&\n\\end{pmatrix}.\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（副对角分块）</p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>分块形状</th>\n<th>行列式</th>\n<th>逆</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>对角 $\\operatorname{diag}(A_i)$</td>\n<td>$\\prod\\lvert A_i\\rvert$</td>\n<td>$\\operatorname{diag}(A_i^{-1})$</td>\n</tr>\n<tr>\n<td>副对角</td>\n<td>$(-1)^\\sigma\\prod\\lvert A_i\\rvert$</td>\n<td>副对角，块逆反序</td>\n</tr>\n<tr>\n<td>上/下三角分块</td>\n<td>对角块行列式之积</td>\n<td>逐块回代</td>\n</tr>\n<tr>\n<td>$\\begin{pmatrix}O&A\\\\B&O\\end{pmatrix}$</td>\n<td>$(-1)^{n^2}\\lvert A\\rvert\\lvert B\\rvert$</td>\n<td>$\\begin{pmatrix}O&B^{-1}\\\\A^{-1}&O\\end{pmatrix}$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-3\" data-wiki=\"2-3 矩阵的可逆性\">2-3 矩阵的可逆性</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-5\" data-wiki=\"2-5 矩阵及其运算测验卷\">2-5 矩阵及其运算测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$\\begin{pmatrix}O&B^{-1}\\\\A^{-1}&O\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（副对角分块求逆）</p>\n<hr>\n",
+    "explanation": "<p>设逆为 $\\begin{pmatrix}X&Y\\\\Z&W\\end{pmatrix}$，乘开：</p>\n<p>$$\n\\begin{pmatrix}O&A\\\\B&O\\end{pmatrix}\n\\begin{pmatrix}X&Y\\\\Z&W\\end{pmatrix}\n=\\begin{pmatrix}AZ&AW\\\\BX&BY\\end{pmatrix}\n=\\begin{pmatrix}E&O\\\\O&E\\end{pmatrix}.\n$$</p>\n<p>故 $AZ=E\\Rightarrow Z=A^{-1}$，$AW=O\\Rightarrow W=O$，$BX=E\\Rightarrow X=B^{-1}$，$BY=O\\Rightarrow Y=O$。</p>\n",
     "excerpt": "设 公式 均为 公式 阶可逆矩阵，求 公式",
     "source": "2-4 矩阵的分块表示 · 3. 副对角分块的逆",
     "tags": [
@@ -4240,8 +4260,8 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>设 $n$ 维行向量 $\\alpha=\\left(\\frac12,0,\\cdots,0,\\frac12\\right)$，矩阵 $A=E-\\alpha^T\\alpha$，$B=E+2\\alpha^T\\alpha$，其中 $E$ 为 $n$ 阶单位矩阵，则 $AB=$ ______。</p>\n<p>A. $O$　B. $-E$　C. $E$　D. $E+\\alpha^T\\alpha$</p>\n",
-    "answer": "<p><strong>解</strong>：$\\alpha\\alpha^T=\\frac14+\\frac14=\\frac12$，故 $(\\alpha^T\\alpha)^2=\\frac12\\alpha^T\\alpha$。</p>\n<p>$$\nAB=E+(2-1)\\alpha^T\\alpha-2(\\alpha^T\\alpha)^2\n=E+\\alpha^T\\alpha-\\alpha^T\\alpha=E.\n$$</p>\n<p><strong>答案</strong>：C</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a></p>\n",
-    "explanation": "",
+    "answer": "<p>C</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a></p>\n",
+    "explanation": "<p>$\\alpha\\alpha^T=\\frac14+\\frac14=\\frac12$，故 $(\\alpha^T\\alpha)^2=\\frac12\\alpha^T\\alpha$。</p>\n<p>$$\nAB=E+(2-1)\\alpha^T\\alpha-2(\\alpha^T\\alpha)^2\n=E+\\alpha^T\\alpha-\\alpha^T\\alpha=E.\n$$</p>\n",
     "excerpt": "设 公式 维行向量 公式 ，矩阵 公式 ， 公式 ，其中 公式 为 公式 阶单位矩阵，则 公式 。 A. 公式 B. 公式 C. 公式 D. 公式",
     "source": "2-5 矩阵及其运算测验卷 · 1. 秩一扰动",
     "tags": [
@@ -4260,8 +4280,8 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>设矩阵 $A=(a_{ij})_{3\\times3}$ 满足 $A^*=A^T$，其中 $A^*$ 为 $A$ 的伴随矩阵，$A^T$ 为 $A$ 的转置矩阵。若 $a_{11},a_{12},a_{13}$ 为三个相等的正数，则 $a_{11}$ 为 ______。</p>\n<p>A. $\\frac{\\sqrt3}{3}$　B. $3$　C. $\\frac13$　D. $\\sqrt3$</p>\n",
-    "answer": "<p><strong>解</strong>：$A^*=A^T$ 两边取行列式：</p>\n<p>$$\n|A|^{2}=|A|\\Longrightarrow |A|=0\\text{ 或 }1.\n$$</p>\n<p>若 $|A|=0$，则 $A^*=O$，从而 $A^T=O$，$A=O$，与 $a_{11}>0$ 矛盾。故 $|A|=1$。</p>\n<p>又 $AA^*=AA^T=|A|E=E$，说明 $A$ 的每一行是单位向量。第一行 $(a,a,a)$ 的模为 1：</p>\n<p>$$\n3a^2=1\\Longrightarrow a=\\frac1{\\sqrt3}=\\frac{\\sqrt3}{3}.\n$$</p>\n<p><strong>答案</strong>：A</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（$AA^*=|A|E$）、<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a>（正交性）</p>\n",
-    "explanation": "",
+    "answer": "<p>A</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（$AA^*=|A|E$）、<a class=\"wiki-link\" href=\"#/learn/note/note-013\" data-wiki=\"矩阵的乘法与转置\">矩阵的乘法与转置</a>（正交性）</p>\n",
+    "explanation": "<p>$A^*=A^T$ 两边取行列式：</p>\n<p>$$\n|A|^{2}=|A|\\Longrightarrow |A|=0\\text{ 或 }1.\n$$</p>\n<p>若 $|A|=0$，则 $A^*=O$，从而 $A^T=O$，$A=O$，与 $a_{11}>0$ 矛盾。故 $|A|=1$。</p>\n<p>又 $AA^*=AA^T=|A|E=E$，说明 $A$ 的每一行是单位向量。第一行 $(a,a,a)$ 的模为 1：</p>\n<p>$$\n3a^2=1\\Longrightarrow a=\\frac1{\\sqrt3}=\\frac{\\sqrt3}{3}.\n$$</p>\n",
     "excerpt": "设矩阵 公式 满足 公式 ，其中 公式 为 公式 的伴随矩阵， 公式 为 公式 的转置矩阵。若 公式 为三个相等的正数，则 公式 为 。 A. 公式 B. 公式 C. 公式 D. 公式",
     "source": "2-5 矩阵及其运算测验卷 · 2. 伴随等于转置",
     "tags": [
@@ -4280,8 +4300,8 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>设 $A,B,C$ 均为 $n$ 阶矩阵，$E$ 为 $n$ 阶单位矩阵。若 $B=E+AB$，$C=A+AC$，则下面说法正确的是 ______。</p>\n<p>A. $E-A$ 可逆　B. $E-A$ 不可逆　C. $C$ 可逆　D. $A$ 可逆</p>\n",
-    "answer": "<p><strong>解</strong>：由 $B=E+AB$ 得 $(E-A)B=E$，故 $E-A$ 可逆，且 $B=(E-A)^{-1}$。由 $C=A+AC$ 得 $(E-A)C=A$，只能推出 $C=(E-A)^{-1}A$，不能保证 $C$ 可逆；$A$ 也未必可逆。</p>\n<p><strong>答案</strong>：A</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（定义判定）</p>\n",
-    "explanation": "",
+    "answer": "<p>A</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（定义判定）</p>\n",
+    "explanation": "<p>由 $B=E+AB$ 得 $(E-A)B=E$，故 $E-A$ 可逆，且 $B=(E-A)^{-1}$。由 $C=A+AC$ 得 $(E-A)C=A$，只能推出 $C=(E-A)^{-1}A$，不能保证 $C$ 可逆；$A$ 也未必可逆。</p>\n",
     "excerpt": "设 公式 均为 公式 阶矩阵， 公式 为 公式 阶单位矩阵。若 公式 ， 公式 ，则下面说法正确的是 。 A. 公式 可逆 B. 公式 不可逆 C. 公式 可逆 D. 公式 可逆",
     "source": "2-5 矩阵及其运算测验卷 · 3. 可逆性推理",
     "tags": [
@@ -4300,8 +4320,8 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>已知 3 阶方阵 $A=(\\alpha,\\beta,\\gamma)$，$B=(\\alpha+\\beta+\\gamma,\\ \\alpha+2\\beta+4\\gamma,\\ \\alpha+3\\beta+9\\gamma)$，其中 $\\alpha,\\beta,\\gamma$ 均为 $3\\times1$ 的列矩阵，又 $|A|=m$，则 $|B|=$ ______。</p>\n",
-    "answer": "<p><strong>解</strong>：把 $B$ 写成 $B=AM$，其中</p>\n<p>$$\nM=\\begin{pmatrix}\n1&1&1\\\\\n1&2&3\\\\\n1&4&9\n\\end{pmatrix}.\n$$</p>\n<p>$M$ 是节点 $1,2,3$ 的范德蒙德矩阵，$|M|=(2-1)(3-1)(3-2)=2$。故</p>\n<p>$$\n|B|=|A||M|=2m.\n$$</p>\n<p><strong>答案</strong>：$2m$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（$|AB|=|A||B|$）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德）</p>\n",
-    "explanation": "",
+    "answer": "<p>$2m$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（$|AB|=|A||B|$）、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德）</p>\n",
+    "explanation": "<p>把 $B$ 写成 $B=AM$，其中</p>\n<p>$$\nM=\\begin{pmatrix}\n1&1&1\\\\\n1&2&3\\\\\n1&4&9\n\\end{pmatrix}.\n$$</p>\n<p>$M$ 是节点 $1,2,3$ 的范德蒙德矩阵，$|M|=(2-1)(3-1)(3-2)=2$。故</p>\n<p>$$\n|B|=|A||M|=2m.\n$$</p>\n",
     "excerpt": "已知 3 阶方阵 公式 ， 公式 ，其中 公式 均为 公式 的列矩阵，又 公式 ，则 公式 。",
     "source": "2-5 矩阵及其运算测验卷 · 4. 列变换后的行列式",
     "tags": [
@@ -4320,8 +4340,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}0&-1&0\\\\1&0&0\\\\0&0&-1\\end{pmatrix},\n$$</p>\n<p>$B=P^{-1}AP$，$P$ 为 3 阶可逆矩阵，求 $B^{2008}-2A^2$。</p>\n",
-    "answer": "<p><strong>解</strong>：$A$ 的左上块是 $90^\\circ$ 旋转，满足 $R^4=E$；右下块 $-1$ 满足 $(-1)^2=1$。故 $A^4=E$，$2008=4\\times502$，于是</p>\n<p>$$\nB^{2008}=P^{-1}A^{2008}P=P^{-1}EP=E.\n$$</p>\n<p>又</p>\n<p>$$\nA^2=\\begin{pmatrix}-1&0&0\\\\0&-1&0\\\\0&0&1\\end{pmatrix},\n$$</p>\n<p>故</p>\n<p>$$\nB^{2008}-2A^2=E-2A^2\n=\\operatorname{diag}(3,3,-1).\n$$</p>\n<p><strong>答案</strong>：$\\operatorname{diag}(3,3,-1)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A^k=P\\Lambda^kP^{-1}$）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$\\operatorname{diag}(3,3,-1)$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A^k=P\\Lambda^kP^{-1}$）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
+    "explanation": "<p>$A$ 的左上块是 $90^\\circ$ 旋转，满足 $R^4=E$；右下块 $-1$ 满足 $(-1)^2=1$。故 $A^4=E$，$2008=4\\times502$，于是</p>\n<p>$$\nB^{2008}=P^{-1}A^{2008}P=P^{-1}EP=E.\n$$</p>\n<p>又</p>\n<p>$$\nA^2=\\begin{pmatrix}-1&0&0\\\\0&-1&0\\\\0&0&1\\end{pmatrix},\n$$</p>\n<p>故</p>\n<p>$$\nB^{2008}-2A^2=E-2A^2\n=\\operatorname{diag}(3,3,-1).\n$$</p>\n",
     "excerpt": "设 公式 公式 ， 公式 为 3 阶可逆矩阵，求 公式 。",
     "source": "2-5 矩阵及其运算测验卷 · 5. 周期矩阵的高次幂",
     "tags": [
@@ -4340,8 +4360,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知</p>\n<p>$$\nA=\\begin{pmatrix}1&1&-1\\\\-1&1&1\\\\1&-1&1\\end{pmatrix},\n$$</p>\n<p>矩阵 $X$ 满足 $A^*X=A^{-1}+2X$，其中 $A^*$ 是 $A$ 的伴随矩阵，求矩阵 $X$。</p>\n",
-    "answer": "<p><strong>解</strong>：$|A|=4$，故 $A^*=4A^{-1}$。代入：</p>\n<p>$$\n4A^{-1}X=A^{-1}+2X\n\\Longrightarrow (4A^{-1}-2E)X=A^{-1}.\n$$</p>\n<p>左乘 $A$：</p>\n<p>$$\n(4E-2A)X=E\n\\Longrightarrow X=\\frac12(2E-A)^{-1}.\n$$</p>\n<p>$$\n2E-A=\\begin{pmatrix}1&-1&1\\\\1&1&-1\\\\-1&1&1\\end{pmatrix},\n$$</p>\n<p>其逆为 $\\frac12\\begin{pmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{pmatrix}$。故</p>\n<p>$$\nX=\\frac14\\begin{pmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$\\frac14\\begin{pmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（矩阵方程）</p>\n",
-    "explanation": "",
+    "answer": "<p>$\\frac14\\begin{pmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（矩阵方程）</p>\n",
+    "explanation": "<p>$|A|=4$，故 $A^*=4A^{-1}$。代入：</p>\n<p>$$\n4A^{-1}X=A^{-1}+2X\n\\Longrightarrow (4A^{-1}-2E)X=A^{-1}.\n$$</p>\n<p>左乘 $A$：</p>\n<p>$$\n(4E-2A)X=E\n\\Longrightarrow X=\\frac12(2E-A)^{-1}.\n$$</p>\n<p>$$\n2E-A=\\begin{pmatrix}1&-1&1\\\\1&1&-1\\\\-1&1&1\\end{pmatrix},\n$$</p>\n<p>其逆为 $\\frac12\\begin{pmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{pmatrix}$。故</p>\n<p>$$\nX=\\frac14\\begin{pmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "已知 公式 矩阵 公式 满足 公式 ，其中 公式 是 公式 的伴随矩阵，求矩阵 公式 。",
     "source": "2-5 矩阵及其运算测验卷 · 6. 伴随矩阵方程",
     "tags": [
@@ -4360,8 +4380,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知 $A$ 为 3 阶方阵，矩阵</p>\n<p>$$\nB=\\begin{pmatrix}1&2&0\\\\3&4&0\\\\0&0&1\\end{pmatrix},\n$$</p>\n<p>且 $(A-E)^{-1}=B^*-E$，求 $A^{-1}$。</p>\n",
-    "answer": "<p><strong>解</strong>：$|B|=-2$。对左上块 $\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，逆为 $\\begin{pmatrix}-2&1\\\\3/2&-1/2\\end{pmatrix}$；故</p>\n<p>$$\nB^*=|B|B^{-1}\n=\\begin{pmatrix}4&-2&0\\\\-3&1&0\\\\0&0&-2\\end{pmatrix}.\n$$</p>\n<p>$$\nB^*-E=\\begin{pmatrix}3&-2&0\\\\-3&0&0\\\\0&0&-3\\end{pmatrix}.\n$$</p>\n<p>于是</p>\n<p>$$\nA-E=(B^*-E)^{-1}\n=\\begin{pmatrix}0&-1/3&0\\\\-1/2&-1/2&0\\\\0&0&-1/3\\end{pmatrix},\n$$</p>\n<p>$$\nA=\\begin{pmatrix}1&-1/3&0\\\\-1/2&1/2&0\\\\0&0&2/3\\end{pmatrix}.\n$$</p>\n<p>求逆：</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}3/2&1&0\\\\3/2&3&0\\\\0&0&3/2\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}3/2&1&0\\\\3/2&3&0\\\\0&0&3/2\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a></p>\n<hr>\n<h2>二、证明题</h2>\n",
-    "explanation": "",
+    "answer": "<p>$\\begin{pmatrix}3/2&1&0\\\\3/2&3&0\\\\0&0&3/2\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a></p>\n<hr>\n",
+    "explanation": "<p>$|B|=-2$。对左上块 $\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，逆为 $\\begin{pmatrix}-2&1\\\\3/2&-1/2\\end{pmatrix}$；故</p>\n<p>$$\nB^*=|B|B^{-1}\n=\\begin{pmatrix}4&-2&0\\\\-3&1&0\\\\0&0&-2\\end{pmatrix}.\n$$</p>\n<p>$$\nB^*-E=\\begin{pmatrix}3&-2&0\\\\-3&0&0\\\\0&0&-3\\end{pmatrix}.\n$$</p>\n<p>于是</p>\n<p>$$\nA-E=(B^*-E)^{-1}\n=\\begin{pmatrix}0&-1/3&0\\\\-1/2&-1/2&0\\\\0&0&-1/3\\end{pmatrix},\n$$</p>\n<p>$$\nA=\\begin{pmatrix}1&-1/3&0\\\\-1/2&1/2&0\\\\0&0&2/3\\end{pmatrix}.\n$$</p>\n<p>求逆：</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}3/2&1&0\\\\3/2&3&0\\\\0&0&3/2\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "已知 公式 为 3 阶方阵，矩阵 公式 且 公式 ，求 公式 。",
     "source": "2-5 矩阵及其运算测验卷 · 7. 由 $(A-E)^{-1}$ 反求 $A^{-1}$",
     "tags": [
@@ -4400,10 +4420,30 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $A=(a_{ij})$ 是 3 阶非零实方阵，$|A|$ 为 $A$ 的行列式，$A_{ij}$ 为 $a_{ij}$ 的代数余子式。若 $a_{ij}+A_{ij}=0$（$i,j=1,2,3$），讨论 $A$ 是否可逆，说明理由，并求 $|A|$。</p>\n",
-    "answer": "<p><strong>解</strong>：由条件 $A^*=-A^T$。按行展开：</p>\n<p>$$\n|A|=\\sum_{j=1}^{3}a_{ij}A_{ij}\n=-\\sum_{j=1}^{3}a_{ij}^2\\le0.\n$$</p>\n<p>若 $|A|=0$，则每一行 $a_{i1}=a_{i2}=a_{i3}=0$，$A=O$，与 $A$ 非零矛盾。故 $|A|<0$，特别地 $|A|\\ne0$，$A$ 可逆。</p>\n<p>又 $A^*=-A^T$，取行列式：</p>\n<p>$$\n|A|^{2}=|A^*|=|-A^T|=(-1)^3|A|=-|A|.\n$$</p>\n<p>由 $|A|\\ne0$，得 $|A|=-1$。</p>\n<p><strong>答案</strong>：$A$ 可逆，$|A|=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心手法</th>\n<th>陷阱</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>秩一矩阵平方</td>\n<td>$(\\alpha^T\\alpha)^2=\\alpha^T\\alpha\\cdot\\alpha^T\\alpha$ 要算成 $\\frac12\\alpha^T\\alpha$</td>\n</tr>\n<tr>\n<td>2</td>\n<td>$AA^T=\\lvert A\\rvert E$</td>\n<td>先排除 $\\lvert A\\rvert=0$</td>\n</tr>\n<tr>\n<td>3</td>\n<td>提取公因式 $(E-A)$</td>\n<td>只能推出 $E-A$ 可逆</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$B=AM$</td>\n<td>$M$ 是范德蒙德</td>\n</tr>\n<tr>\n<td>5</td>\n<td>周期 $A^4=E$</td>\n<td>$2008$ 被 4 整除</td>\n</tr>\n<tr>\n<td>6</td>\n<td>$A^*=4A^{-1}$</td>\n<td>先化掉 $A^*$</td>\n</tr>\n<tr>\n<td>7</td>\n<td>$B^*=\\lvert B\\rvert B^{-1}$</td>\n<td>分块求逆</td>\n</tr>\n<tr>\n<td>8</td>\n<td>$AA^*=\\lvert A\\rvert E$</td>\n<td>反证</td>\n</tr>\n<tr>\n<td>9</td>\n<td>分块乘法</td>\n<td>左下块用 $A^*A=\\lvert A\\rvert E$</td>\n</tr>\n<tr>\n<td>10</td>\n<td>$A^*=-A^T$ + 展开</td>\n<td>先证 $\\lvert A\\rvert<0$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-4\" data-wiki=\"2-4 矩阵的分块表示\">2-4 矩阵的分块表示</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-1\" data-wiki=\"3-1 矩阵的初等变换\">3-1 矩阵的初等变换</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$A$ 可逆，$|A|=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n",
+    "explanation": "<p>由条件 $A^*=-A^T$。按行展开：</p>\n<p>$$\n|A|=\\sum_{j=1}^{3}a_{ij}A_{ij}\n=-\\sum_{j=1}^{3}a_{ij}^2\\le0.\n$$</p>\n<p>若 $|A|=0$，则每一行 $a_{i1}=a_{i2}=a_{i3}=0$，$A=O$，与 $A$ 非零矛盾。故 $|A|<0$，特别地 $|A|\\ne0$，$A$ 可逆。</p>\n<p>又 $A^*=-A^T$，取行列式：</p>\n<p>$$\n|A|^{2}=|A^*|=|-A^T|=(-1)^3|A|=-|A|.\n$$</p>\n<p>由 $|A|\\ne0$，得 $|A|=-1$。</p>\n",
     "excerpt": "设 公式 是 3 阶非零实方阵， 公式 为 公式 的行列式， 公式 为 公式 的代数余子式。若 公式 （ 公式 ），讨论 公式 是否可逆，说明理由，并求 公式 。",
     "source": "2-5 矩阵及其运算测验卷 · 10. 元素与代数余子式互为相反数",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0160",
+    "chapter": "ch2",
+    "section": "",
+    "bookSection": "自编-ch2",
+    "sectionTitle": "第2章 自编习题",
+    "kind": "self",
+    "order": 160,
+    "title": "2-1（乘法与维度）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>$A=\\begin{pmatrix}1&2&3\\\\4&5&6\\end{pmatrix}$，$B=\\begin{pmatrix}1&0\\\\0&1\\\\1&1\\end{pmatrix}$，求 $AB$ 与 $BA$。</p>\n",
+    "answer": "<p>见上。两者连阶数都不同，<strong>不能比较是否相等</strong>。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（乘法定义、维度检查）</p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：先看维度——$(2\\times3)(3\\times2)=2\\times2$，$(3\\times2)(2\\times3)=3\\times3$。</p>\n<p><strong>解</strong>：</p>\n<p>$$\nAB=\\begin{pmatrix}1+0+3&0+2+3\\\\4+0+6&0+5+6\\end{pmatrix}=\\begin{pmatrix}4&5\\\\10&11\\end{pmatrix}\n$$</p>\n<p>$$\nBA=\\begin{pmatrix}1&2&3\\\\4&5&6\\\\5&7&9\\end{pmatrix}\n$$</p>\n",
+    "excerpt": "公式 ， 公式 ，求 公式 与 公式 。",
+    "source": "第2章 自编习题 · 2-1（乘法与维度）",
     "tags": [
       "习题"
     ]
@@ -4416,13 +4456,173 @@ export const QUESTIONS = [
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
     "order": 161,
+    "title": "2-2（求 A^n）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>$A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$，求 $A^n$。</p>\n",
+    "answer": "<p>$\\begin{pmatrix}1&n\\\\0&1\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（幂运算、归纳法）</p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：先算 $A^2,A^3$ 找规律，再归纳。</p>\n<p><strong>解</strong>：$A^2=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}$，$A^3=\\begin{pmatrix}1&3\\\\0&1\\end{pmatrix}$。</p>\n<p>猜测 $A^n=\\begin{pmatrix}1&n\\\\0&1\\end{pmatrix}$，归纳：$A^{n+1}=A^nA=\\begin{pmatrix}1&n\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}=\\begin{pmatrix}1&n+1\\\\0&1\\end{pmatrix}$ ✓</p>\n",
+    "excerpt": "公式 ，求 公式 。",
+    "source": "第2章 自编习题 · 2-2（求 $A^n$）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0162",
+    "chapter": "ch2",
+    "section": "",
+    "bookSection": "自编-ch2",
+    "sectionTitle": "第2章 自编习题",
+    "kind": "self",
+    "order": 162,
+    "title": "2-3（由多项式方程求逆）",
+    "type": "proof",
+    "difficulty": 3,
+    "question": "<p>设 $A^2-3A+2E=O$，证明 $A$ 可逆并求 $A^{-1}$。</p>\n",
+    "answer": "<p><strong>思路</strong>：凑 $A\\cdot(\\ )=kE$ 的形式。</p>\n<p><strong>解</strong>：$A^2-3A=-2E\\Rightarrow A(A-3E)=-2E\\Rightarrow A\\cdot\\left[-\\frac{1}{2}(A-3E)\\right]=E$。</p>\n<p>故 $A$ 可逆，且</p>\n<p>$$\nA^{-1}=\\frac{1}{2}(3E-A)\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（多项式代入技巧）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "设 公式 ，证明 公式 可逆并求 公式 。",
+    "source": "第2章 自编习题 · 2-3（由多项式方程求逆）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0163",
+    "chapter": "ch2",
+    "section": "",
+    "bookSection": "自编-ch2",
+    "sectionTitle": "第2章 自编习题",
+    "kind": "self",
+    "order": 163,
+    "title": "2-4（二阶逆矩阵）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求 $A=\\begin{pmatrix}2&1\\\\3&2\\end{pmatrix}$ 的逆矩阵。</p>\n",
+    "answer": "<p><strong>思路</strong>：$2\\times2$ 用「主对角对调、副对角变号、除以行列式」。</p>\n<p><strong>解</strong>：$\\lvert A\\rvert=4-3=1$，</p>\n<p>$$\nA^{-1}=\\frac{1}{1}\\begin{pmatrix}2&-1\\\\-3&2\\end{pmatrix}=\\begin{pmatrix}2&-1\\\\-3&2\\end{pmatrix}\n$$</p>\n<p><strong>验算</strong>：$AA^{-1}=\\begin{pmatrix}2&1\\\\3&2\\end{pmatrix}\\begin{pmatrix}2&-1\\\\-3&2\\end{pmatrix}=\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "求 公式 的逆矩阵。",
+    "source": "第2章 自编习题 · 2-4（二阶逆矩阵）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0164",
+    "chapter": "ch2",
+    "section": "",
+    "bookSection": "自编-ch2",
+    "sectionTitle": "第2章 自编习题",
+    "kind": "self",
+    "order": 164,
+    "title": "2-5（三阶求逆，用行变换）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求 $A=\\begin{pmatrix}1&2&3\\\\2&2&1\\\\3&4&3\\end{pmatrix}$ 的逆矩阵。</p>\n",
+    "answer": "<p><strong>思路</strong>：$(A\\mid E)\\to(E\\mid A^{-1})$，只用行变换。</p>\n<p><strong>解</strong>：$\\lvert A\\rvert=2\\ne0$，可逆。做行变换后得</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}1&3&-2\\\\-\\frac32&-3&\\frac52\\\\1&1&-1\\end{pmatrix}\n$$</p>\n<p><strong>验算</strong>：第 1 行 $(1,2,3)$ 乘第 1 列 $\\left(1,-\\frac32,1\\right)^T$ $=1-3+3=1$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>（行变换求逆的原理）</p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "求 公式 的逆矩阵。",
+    "source": "第2章 自编习题 · 2-5（三阶求逆，用行变换）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0165",
+    "chapter": "ch2",
+    "section": "",
+    "bookSection": "自编-ch2",
+    "sectionTitle": "第2章 自编习题",
+    "kind": "self",
+    "order": 165,
+    "title": "2-6（矩阵方程 AXB=C）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>已知 $A=\\begin{pmatrix}1&2\\\\1&3\\end{pmatrix}$，$B=\\begin{pmatrix}1&0\\\\0&2\\end{pmatrix}$，$C=\\begin{pmatrix}7&20\\\\10&28\\end{pmatrix}$，求满足 $AXB=C$ 的 $X$。</p>\n",
+    "answer": "<p><strong>思路</strong>：两边左乘 $A^{-1}$、右乘 $B^{-1}$，注意顺序。</p>\n<p><strong>解</strong>：</p>\n<p>$$\nX=A^{-1}CB^{-1}\n$$</p>\n<p>$A^{-1}=\\begin{pmatrix}3&-2\\\\-1&1\\end{pmatrix}$，$B^{-1}=\\begin{pmatrix}1&0\\\\0&\\frac12\\end{pmatrix}$。</p>\n<p>$$\nA^{-1}C=\\begin{pmatrix}3&-2\\\\-1&1\\end{pmatrix}\\begin{pmatrix}7&20\\\\10&28\\end{pmatrix}=\\begin{pmatrix}1&4\\\\3&8\\end{pmatrix}\n$$\n$$\nX=\\begin{pmatrix}1&4\\\\3&8\\end{pmatrix}\\begin{pmatrix}1&0\\\\0&\\frac12\\end{pmatrix}=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\n$$</p>\n<p><strong>验算</strong>：$AX=\\begin{pmatrix}1&2\\\\1&3\\end{pmatrix}\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}=\\begin{pmatrix}7&10\\\\10&14\\end{pmatrix}$，再乘 $B$ 得 $\\begin{pmatrix}7&20\\\\10&28\\end{pmatrix}=C$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（矩阵方程）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "已知 公式 ， 公式 ， 公式 ，求满足 公式 的 公式 。",
+    "source": "第2章 自编习题 · 2-6（矩阵方程 $AXB=C$）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0166",
+    "chapter": "ch2",
+    "section": "",
+    "bookSection": "自编-ch2",
+    "sectionTitle": "第2章 自编习题",
+    "kind": "self",
+    "order": 166,
+    "title": "2-7（伴随矩阵的派生公式）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>设 $A$ 为 3 阶方阵，$\\lvert A\\rvert=2$，求 $\\lvert A^*\\rvert$、$(A^*)^*$、$\\lvert(A^*)^*\\rvert$。</p>\n",
+    "answer": "<p>$4$；$2A$；$16$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（性质表 3、4 条）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（$\\lvert kA\\rvert=k^n\\lvert A\\rvert$）</p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：$\\lvert A^*\\rvert=\\lvert A\\rvert^{n-1}$，$(A^*)^*=\\lvert A\\rvert^{n-2}A$。</p>\n<p><strong>解</strong>：</p>\n<p>$$\n\\lvert A^*\\rvert=2^{3-1}=4,\\qquad (A^*)^*=\\lvert A\\rvert^{3-2}A=2A\n$$\n$$\n\\lvert(A^*)^*\\rvert=\\lvert2A\\rvert=2^3\\lvert A\\rvert=8\\times2=16\n$$</p>\n",
+    "excerpt": "设 公式 为 3 阶方阵， 公式 ，求 公式 、 公式 、 公式 。",
+    "source": "第2章 自编习题 · 2-7（伴随矩阵的派生公式）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0167",
+    "chapter": "ch2",
+    "section": "",
+    "bookSection": "自编-ch2",
+    "sectionTitle": "第2章 自编习题",
+    "kind": "self",
+    "order": 167,
+    "title": "2-8（分块对角求逆）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>$M=\\begin{pmatrix}2&0&0\\\\0&1&2\\\\0&3&4\\end{pmatrix}$，求 $M^{-1}$。</p>\n",
+    "answer": "<p><strong>思路</strong>：拆成 $1\\times1$ 和 $2\\times2$ 两块。</p>\n<p><strong>解</strong>：$M=\\mathrm{diag}\\left((2),\\ \\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\\right)$。</p>\n<p>$\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}^{-1}=\\frac{1}{-2}\\begin{pmatrix}4&-2\\\\-3&1\\end{pmatrix}=\\begin{pmatrix}-2&1\\\\ \\frac32&-\\frac12\\end{pmatrix}$。</p>\n<p>$$\nM^{-1}=\\begin{pmatrix}\\frac12&0&0\\\\0&-2&1\\\\0&\\frac32&-\\frac12\\end{pmatrix}\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "公式 ，求 公式 。",
+    "source": "第2章 自编习题 · 2-8（分块对角求逆）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0168",
+    "chapter": "ch2",
+    "section": "",
+    "bookSection": "自编-ch2",
+    "sectionTitle": "第2章 自编习题",
+    "kind": "self",
+    "order": 168,
+    "title": "2-9（分块三角求逆）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>$A=\\begin{pmatrix}1&0&0\\\\2&1&0\\\\3&4&1\\end{pmatrix}$，求 $A^{-1}$。</p>\n",
+    "answer": "<p><strong>思路</strong>：这是<strong>下</strong>三角分块 $\\begin{pmatrix}B&O\\\\D&C\\end{pmatrix}$，公式为 $\\begin{pmatrix}B^{-1}&O\\\\-C^{-1}DB^{-1}&C^{-1}\\end{pmatrix}$。</p>\n<p><strong>解</strong>：$B=(1)$，$B^{-1}=(1)$；$C=\\begin{pmatrix}1&0\\\\4&1\\end{pmatrix}$，$C^{-1}=\\begin{pmatrix}1&0\\\\-4&1\\end{pmatrix}$；$D=\\begin{pmatrix}2\\\\3\\end{pmatrix}$。</p>\n<p>$$\n-C^{-1}DB^{-1}=-\\begin{pmatrix}1&0\\\\-4&1\\end{pmatrix}\\begin{pmatrix}2\\\\3\\end{pmatrix}=-\\begin{pmatrix}2\\\\-5\\end{pmatrix}=\\begin{pmatrix}-2\\\\5\\end{pmatrix}\n$$</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}1&0&0\\\\-2&1&0\\\\5&-4&1\\end{pmatrix}\n$$</p>\n<p><strong>验算</strong>：$A$ 第 3 行 $(3,4,1)$ 乘 $A^{-1}$ 第 1 列 $(1,-2,5)^T$ $=3-8+5=0$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（分块三角求逆）、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<div class=\"callout callout--warn\"><div><strong>别写反</strong><div><p>上三角 $\\begin{pmatrix}B&D\\\\O&C\\end{pmatrix}$ 的非对角块是 $-B^{-1}DC^{-1}$；下三角才是 $-C^{-1}DB^{-1}$。</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "公式 ，求 公式 。",
+    "source": "第2章 自编习题 · 2-9（分块三角求逆）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0169",
+    "chapter": "ch2",
+    "section": "",
+    "bookSection": "自编-ch2",
+    "sectionTitle": "第2章 自编习题",
+    "kind": "self",
+    "order": 169,
     "title": "2-10（证明：对称矩阵之积）",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p><strong>证明</strong>：</p>\n<p>$(\\Rightarrow)$ 若 $AB$ 对称，则 $(AB)^T=AB$。而 $(AB)^T=B^TA^T=BA$（用了 $A,B$ 对称），故 $AB=BA$。</p>\n<p>$(\\Leftarrow)$ 若 $AB=BA$，则 $(AB)^T=B^TA^T=BA=AB$，故 $AB$ 对称。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（转置反序）、<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（对称矩阵的性质）</p>\n<hr>\n",
-    "answer": "<p>见解析。</p>\n",
+    "question": "<p>设 $A,B$ 都是 $n$ 阶对称矩阵，证明 $AB$ 对称的充要条件是 $AB=BA$。</p>\n",
+    "answer": "<p>$(\\Rightarrow)$ 若 $AB$ 对称，则 $(AB)^T=AB$。而 $(AB)^T=B^TA^T=BA$（用了 $A,B$ 对称），故 $AB=BA$。</p>\n<p>$(\\Leftarrow)$ 若 $AB=BA$，则 $(AB)^T=B^TA^T=BA=AB$，故 $AB$ 对称。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a>（转置反序）、<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（对称矩阵的性质）</p>\n<hr>\n",
     "explanation": "",
-    "excerpt": "证明 ： 公式 若 公式 对称，则 公式 。而 公式 （用了 公式 对称），故 公式 。 公式 若 公式 ，则 公式 ，故 公式 对称。 公式 考点 ： 矩阵的运算 （转置反序）、 内积与正交 （对称",
+    "excerpt": "设 公式 都是 公式 阶对称矩阵，证明 公式 对称的充要条件是 公式 。",
     "source": "第2章 自编习题 · 2-10（证明：对称矩阵之积）",
     "tags": [
       "习题"
@@ -4440,8 +4640,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong></p>\n<p>$$\n\\begin{pmatrix}\n0&1&2&-1\\\\\n0&2&3&1\\\\\n0&3&4&3\n\\end{pmatrix}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：第 1 列全 0，从第 2 列开始。$r_2-2r_1$，$r_3-3r_1$：</p>\n<p>$$\n\\begin{pmatrix}\n0&1&2&-1\\\\\n0&0&-1&3\\\\\n0&0&-2&6\n\\end{pmatrix}\n$$</p>\n<p>$r_3-2r_2$ 得全零行；再把第 2 行乘 $-1$，并用它消去第 1 行的第 3 列：</p>\n<p>$$\n\\begin{pmatrix}\n0&1&0&5\\\\\n0&0&1&-3\\\\\n0&0&0&0\n\\end{pmatrix}\n$$</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}0&1&0&5\\\\0&0&1&-3\\\\0&0&0&0\\end{pmatrix}$</p>\n<p><strong>(2)</strong></p>\n<p>$$\n\\begin{pmatrix}\n1&-1&3&-4&3\\\\\n3&-3&5&-4&1\\\\\n2&-2&3&-2&0\\\\\n3&-3&4&-2&-1\n\\end{pmatrix}\n$$</p>\n<p><strong>解</strong>：$r_2-3r_1$，$r_3-2r_1$，$r_4-3r_1$：</p>\n<p>$$\n\\begin{pmatrix}\n1&-1&3&-4&3\\\\\n0&0&-4&8&-8\\\\\n0&0&-3&6&-6\\\\\n0&0&-5&10&-10\n\\end{pmatrix}\n$$</p>\n<p>第 2、3、4 行成比例，化成一行；再用主元消去第 1 行的第 3 列：</p>\n<p>$$\n\\begin{pmatrix}\n1&-1&0&2&-3\\\\\n0&0&1&-2&2\\\\\n0&0&0&0&0\n\\end{pmatrix}\n$$</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}1&-1&0&2&-3\\\\0&0&1&-2&2\\\\0&0&0&0&0\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>（行最简形）、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$\\begin{pmatrix}0&1&0&5\\\\0&0&1&-3\\\\0&0&0&0\\end{pmatrix}$</p>\n<p><strong>(2)</strong></p>\n<p>$$\n\\begin{pmatrix}\n1&-1&3&-4&3\\\\\n3&-3&5&-4&1\\\\\n2&-2&3&-2&0\\\\\n3&-3&4&-2&-1\n\\end{pmatrix}\n$$</p>\n<p><strong>解</strong>：$r_2-3r_1$，$r_3-2r_1$，$r_4-3r_1$：</p>\n<p>$$\n\\begin{pmatrix}\n1&-1&3&-4&3\\\\\n0&0&-4&8&-8\\\\\n0&0&-3&6&-6\\\\\n0&0&-5&10&-10\n\\end{pmatrix}\n$$</p>\n<p>第 2、3、4 行成比例，化成一行；再用主元消去第 1 行的第 3 列：</p>\n<p>$$\n\\begin{pmatrix}\n1&-1&0&2&-3\\\\\n0&0&1&-2&2\\\\\n0&0&0&0&0\n\\end{pmatrix}\n$$</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}1&-1&0&2&-3\\\\0&0&1&-2&2\\\\0&0&0&0&0\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>（行最简形）、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
+    "explanation": "<p>第 1 列全 0，从第 2 列开始。$r_2-2r_1$，$r_3-3r_1$：</p>\n<p>$$\n\\begin{pmatrix}\n0&1&2&-1\\\\\n0&0&-1&3\\\\\n0&0&-2&6\n\\end{pmatrix}\n$$</p>\n<p>$r_3-2r_2$ 得全零行；再把第 2 行乘 $-1$，并用它消去第 1 行的第 3 列：</p>\n<p>$$\n\\begin{pmatrix}\n0&1&0&5\\\\\n0&0&1&-3\\\\\n0&0&0&0\n\\end{pmatrix}\n$$</p>\n",
     "excerpt": "1 公式",
     "source": "3-1 矩阵的初等变换 · 1. 化为行最简形",
     "tags": [
@@ -4460,8 +4660,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}\n1&2&3&4\\\\\n2&3&4&5\\\\\n5&4&3&2\n\\end{pmatrix},\n$$</p>\n<p>求一个可逆矩阵 $P$，使 $PA$ 为行最简形矩阵。</p>\n",
-    "answer": "<p><strong>解</strong>：对 $(A\\mid E_3)$ 做行变换，左边化行最简形时，右边就是 $P$。化简结果为</p>\n<p>$$\nP=\\begin{pmatrix}\n-3&2&0\\\\\n2&-1&0\\\\\n7&-6&1\n\\end{pmatrix},\n\\qquad\nPA=\\begin{pmatrix}\n1&0&-1&-2\\\\\n0&1&2&3\\\\\n0&0&0&0\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$P$ 如上，$PA$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>（行等价）、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$P$ 如上，$PA$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>（行等价）、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
+    "explanation": "<p>对 $(A\\mid E_3)$ 做行变换，左边化行最简形时，右边就是 $P$。化简结果为</p>\n<p>$$\nP=\\begin{pmatrix}\n-3&2&0\\\\\n2&-1&0\\\\\n7&-6&1\n\\end{pmatrix},\n\\qquad\nPA=\\begin{pmatrix}\n1&0&-1&-2\\\\\n0&1&2&3\\\\\n0&0&0&0\n\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "设 公式 求一个可逆矩阵 公式 ，使 公式 为行最简形矩阵。",
     "source": "3-1 矩阵的初等变换 · 2. 求可逆矩阵 $P$ 使 $PA$ 为行最简形",
     "tags": [
@@ -4480,8 +4680,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\n\\begin{pmatrix}0&1&0\\\\1&0&0\\\\0&0&1\\end{pmatrix}\nA\n\\begin{pmatrix}1&0&1\\\\0&1&0\\\\0&0&1\\end{pmatrix}\n=\\begin{pmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{pmatrix},\n$$</p>\n<p>求 $A$。</p>\n",
-    "answer": "<p><strong>解</strong>：左边两个矩阵都是初等矩阵。记 $P=\\begin{pmatrix}0&1&0\\\\1&0&0\\\\0&0&1\\end{pmatrix}$（交换 1、2 行），$Q=\\begin{pmatrix}1&0&1\\\\0&1&0\\\\0&0&1\\end{pmatrix}$（第 3 列加第 1 列）。则</p>\n<p>$$\nA=P^{-1}\\begin{pmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{pmatrix}Q^{-1}.\n$$</p>\n<p>$P^{-1}=P$（交换两次还原）；$Q^{-1}=\\begin{pmatrix}1&0&-1\\\\0&1&0\\\\0&0&1\\end{pmatrix}$。计算得</p>\n<p>$$\nA=\\begin{pmatrix}4&5&2\\\\1&7&2\\\\7&8&2\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}4&5&2\\\\1&7&2\\\\7&8&2\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>（初等矩阵的逆）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$\\begin{pmatrix}4&5&2\\\\1&7&2\\\\7&8&2\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>（初等矩阵的逆）、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
+    "explanation": "<p>左边两个矩阵都是初等矩阵。记 $P=\\begin{pmatrix}0&1&0\\\\1&0&0\\\\0&0&1\\end{pmatrix}$（交换 1、2 行），$Q=\\begin{pmatrix}1&0&1\\\\0&1&0\\\\0&0&1\\end{pmatrix}$（第 3 列加第 1 列）。则</p>\n<p>$$\nA=P^{-1}\\begin{pmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{pmatrix}Q^{-1}.\n$$</p>\n<p>$P^{-1}=P$（交换两次还原）；$Q^{-1}=\\begin{pmatrix}1&0&-1\\\\0&1&0\\\\0&0&1\\end{pmatrix}$。计算得</p>\n<p>$$\nA=\\begin{pmatrix}4&5&2\\\\1&7&2\\\\7&8&2\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "设 公式 求 公式 。",
     "source": "3-1 矩阵的初等变换 · 3. 由初等变换后的等式反求 $A$",
     "tags": [
@@ -4500,8 +4700,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>求方阵</p>\n<p>$$\n\\begin{pmatrix}3&2&1\\\\3&1&5\\\\3&2&3\\end{pmatrix}\n$$</p>\n<p>的逆矩阵。</p>\n",
-    "answer": "<p><strong>解</strong>：对 $(A\\mid E)$ 做行变换：</p>\n<p>$$\n(A\\mid E)\\longrightarrow(E\\mid A^{-1}),\n$$</p>\n<p>得</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}\n\\frac76&\\frac23&-\\frac32\\\\[4pt]\n-1&-1&2\\\\[4pt]\n-\\frac12&0&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（初等变换法）、<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a></p>\n",
-    "explanation": "",
+    "answer": "<p>上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（初等变换法）、<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a></p>\n",
+    "explanation": "<p>对 $(A\\mid E)$ 做行变换：</p>\n<p>$$\n(A\\mid E)\\longrightarrow(E\\mid A^{-1}),\n$$</p>\n<p>得</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}\n\\frac76&\\frac23&-\\frac32\\\\[4pt]\n-1&-1&2\\\\[4pt]\n-\\frac12&0&\\frac12\n\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "求方阵 公式 的逆矩阵。",
     "source": "3-1 矩阵的初等变换 · 4. 用初等变换求逆",
     "tags": [
@@ -4520,8 +4720,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}1&-1&0\\\\0&1&-1\\\\-1&0&1\\end{pmatrix},\n$$</p>\n<p>$AX=2X+A$，求 $X$。</p>\n",
-    "answer": "<p><strong>解</strong>：移项：</p>\n<p>$$\n(A-2E)X=A.\n$$</p>\n<p>$$\nA-2E=\\begin{pmatrix}-1&-1&0\\\\0&-1&-1\\\\-1&0&-1\\end{pmatrix},\n$$</p>\n<p>求逆后左乘 $A$：</p>\n<p>$$\nX=(A-2E)^{-1}A\n=\\begin{pmatrix}0&1&-1\\\\-1&0&1\\\\1&-1&0\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$X=\\begin{pmatrix}0&1&-1\\\\-1&0&1\\\\1&-1&0\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（矩阵方程）、<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a></p>\n<hr>\n<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>目标</th>\n<th>操作</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>化行最简形</td>\n<td>自上而下选主元，再自下而上回代消元</td>\n</tr>\n<tr>\n<td>求 $P$ 使 $PA=$ 最简形</td>\n<td>对 $(A\\mid E)$ 同步行变换</td>\n</tr>\n<tr>\n<td>求 $A^{-1}$</td>\n<td>对 $(A\\mid E)$ 行变换</td>\n</tr>\n<tr>\n<td>解 $AX=B$</td>\n<td>对 $(A\\mid B)$ 行变换，或 $X=A^{-1}B$</td>\n</tr>\n</tbody></table>\n<p><strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-2\" data-wiki=\"3-2 矩阵的秩\">3-2 矩阵的秩</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-019\" data-wiki=\"第3章 矩阵的初等变换与线性方程组\">第3章 矩阵的初等变换与线性方程组</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$X=\\begin{pmatrix}0&1&-1\\\\-1&0&1\\\\1&-1&0\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（矩阵方程）、<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a></p>\n<hr>\n",
+    "explanation": "<p>移项：</p>\n<p>$$\n(A-2E)X=A.\n$$</p>\n<p>$$\nA-2E=\\begin{pmatrix}-1&-1&0\\\\0&-1&-1\\\\-1&0&-1\\end{pmatrix},\n$$</p>\n<p>求逆后左乘 $A$：</p>\n<p>$$\nX=(A-2E)^{-1}A\n=\\begin{pmatrix}0&1&-1\\\\-1&0&1\\\\1&-1&0\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "设 公式 公式 ，求 公式 。",
     "source": "3-1 矩阵的初等变换 · 5. 解矩阵方程",
     "tags": [
@@ -4540,7 +4740,7 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>设 $A,B$ 为 $n$ 阶方阵，且秩相等，即 $R(A)=R(B)$，则有 ______。</p>\n<p>A. $R(A-B)=0$\nB. $R(A+B)=2R(A)$\nC. $R(A,B)=2R(A)$\nD. $R(A,B)\\le R(A)+R(B)$</p>\n",
-    "answer": "<p><strong>答案</strong>：D\n<strong>为什么</strong>：D 是秩的不等式，恒成立；A、B、C 都需要额外条件。→ <a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
+    "answer": "<p>D\n<strong>为什么</strong>：D 是秩的不等式，恒成立；A、B、C 都需要额外条件。→ <a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
     "explanation": "",
     "excerpt": "设 公式 为 公式 阶方阵，且秩相等，即 公式 ，则有 。 A. 公式 B. 公式 C. 公式 D. 公式",
     "source": "3-2 矩阵的秩 · 1. 秩相等的推论",
@@ -4560,8 +4760,8 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>设 $A$ 是 $3\\times4$ 矩阵，其秩 $R(A)=2$，</p>\n<p>$$\nB=\\begin{pmatrix}1&0&1\\\\0&1&0\\\\2&0&-2\\end{pmatrix},\n$$</p>\n<p>则 $R(BA)=$ ______。</p>\n",
-    "answer": "<p><strong>解</strong>：$|B|=-4\\ne0$，$B$ 可逆，故 $R(BA)=R(A)=2$。</p>\n<p><strong>答案</strong>：$2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（可逆不变秩）</p>\n",
-    "explanation": "",
+    "answer": "<p>$2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（可逆不变秩）</p>\n",
+    "explanation": "<p>$|B|=-4\\ne0$，$B$ 可逆，故 $R(BA)=R(A)=2$。</p>\n",
     "excerpt": "设 公式 是 公式 矩阵，其秩 公式 ， 公式 则 公式 。",
     "source": "3-2 矩阵的秩 · 2. 乘可逆矩阵不改变秩",
     "tags": [
@@ -4580,8 +4780,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>求矩阵</p>\n<p>$$\nA=\\begin{pmatrix}\n3&1&0&2\\\\\n1&-1&2&-1\\\\\n1&3&-4&4\n\\end{pmatrix}\n$$</p>\n<p>的秩，并求一个最高阶非零子式。</p>\n",
-    "answer": "<p><strong>解</strong>：做行变换：</p>\n<p>$$\n\\begin{pmatrix}\n3&1&0&2\\\\\n1&-1&2&-1\\\\\n1&3&-4&4\n\\end{pmatrix}\n\\longrightarrow\n\\begin{pmatrix}\n1&-1&2&-1\\\\\n0&4&-6&5\\\\\n0&0&0&0\n\\end{pmatrix}.\n$$</p>\n<p>非零行有 2 行，故 $R(A)=2$。取左上角二阶子式</p>\n<p>$$\n\\begin{vmatrix}3&1\\\\1&-1\\end{vmatrix}=-4\\ne0,\n$$</p>\n<p>即为一个最高阶非零子式。</p>\n<p><strong>答案</strong>：$R(A)=2$；最高阶非零子式可取 $\\begin{vmatrix}3&1\\\\1&-1\\end{vmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（行变换求秩、子式）</p>\n",
-    "explanation": "",
+    "answer": "<p>$R(A)=2$；最高阶非零子式可取 $\\begin{vmatrix}3&1\\\\1&-1\\end{vmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（行变换求秩、子式）</p>\n",
+    "explanation": "<p>做行变换：</p>\n<p>$$\n\\begin{pmatrix}\n3&1&0&2\\\\\n1&-1&2&-1\\\\\n1&3&-4&4\n\\end{pmatrix}\n\\longrightarrow\n\\begin{pmatrix}\n1&-1&2&-1\\\\\n0&4&-6&5\\\\\n0&0&0&0\n\\end{pmatrix}.\n$$</p>\n<p>非零行有 2 行，故 $R(A)=2$。取左上角二阶子式</p>\n<p>$$\n\\begin{vmatrix}3&1\\\\1&-1\\end{vmatrix}=-4\\ne0,\n$$</p>\n<p>即为一个最高阶非零子式。</p>\n",
     "excerpt": "求矩阵 公式 的秩，并求一个最高阶非零子式。",
     "source": "3-2 矩阵的秩 · 3. 求秩并找最高阶非零子式",
     "tags": [
@@ -4600,8 +4800,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}\n1&-2&3k\\\\\n-1&2k&-3\\\\\nk&-2&3\n\\end{pmatrix},\n$$</p>\n<p>问 $k$ 为何值时，可使：</p>\n<p>(1) $R(A)=1$；(2) $R(A)=2$；(3) $R(A)=3$。</p>\n",
-    "answer": "<p><strong>解</strong>：先算行列式：</p>\n<p>$$\n|A|=\\begin{vmatrix}\n1&-2&3k\\\\\n-1&2k&-3\\\\\nk&-2&3\n\\end{vmatrix}.\n$$</p>\n<p>化简可得 $|A|=(k-1)(k+2)^2$（按第 1 行展开或行变换）。于是：</p>\n<ul>\n<li>$R(A)=3\\iff |A|\\ne0\\iff k\\ne1$ 且 $k\\ne-2$；</li>\n<li>$k=1$ 时，三行成比例，$R(A)=1$；</li>\n<li>$k=-2$ 时，$|A|=0$ 但存在二阶非零子式，$R(A)=2$。</li>\n</ul>\n<p><strong>答案</strong>：(1) $k=1$；(2) $k=-2$；(3) $k\\ne1$ 且 $k\\ne-2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（含参数讨论）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
-    "explanation": "",
+    "answer": "<p>(1) $k=1$；(2) $k=-2$；(3) $k\\ne1$ 且 $k\\ne-2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（含参数讨论）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
+    "explanation": "<p>先算行列式：</p>\n<p>$$\n|A|=\\begin{vmatrix}\n1&-2&3k\\\\\n-1&2k&-3\\\\\nk&-2&3\n\\end{vmatrix}.\n$$</p>\n<p>化简可得 $|A|=(k-1)(k+2)^2$（按第 1 行展开或行变换）。于是：</p>\n<ul>\n<li>$R(A)=3\\iff |A|\\ne0\\iff k\\ne1$ 且 $k\\ne-2$；</li>\n<li>$k=1$ 时，三行成比例，$R(A)=1$；</li>\n<li>$k=-2$ 时，$|A|=0$ 但存在二阶非零子式，$R(A)=2$。</li>\n</ul>\n",
     "excerpt": "设 公式 问 公式 为何值时，可使： 1 公式 ； 2 公式 ； 3 公式 。",
     "source": "3-2 矩阵的秩 · 4. 含参数矩阵的秩",
     "tags": [
@@ -4620,7 +4820,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<ul>\n<li>无解 $\\iff$ ______；</li>\n<li>有解 $\\iff$ ______；</li>\n<li>有唯一解 $\\iff$ ______；</li>\n<li>有无穷多解 $\\iff$ ______。</li>\n</ul>\n",
-    "answer": "<p><strong>答案</strong>：</p>\n<ul>\n<li>无解 $\\iff R(A)<R(A,b)$；</li>\n<li>有解 $\\iff R(A)=R(A,b)$；</li>\n<li>唯一解 $\\iff R(A)=R(A,b)=n$；</li>\n<li>无穷多解 $\\iff R(A)=R(A,b)<n$。</li>\n</ul>\n<p><strong>为什么</strong>：把增广矩阵化成行阶梯形，看有没有「$0=d\\ (d\\ne0)$」的矛盾行。→ <a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a></p>\n",
+    "answer": "<ul>\n<li>无解 $\\iff R(A)<R(A,b)$；</li>\n<li>有解 $\\iff R(A)=R(A,b)$；</li>\n<li>唯一解 $\\iff R(A)=R(A,b)=n$；</li>\n<li>无穷多解 $\\iff R(A)=R(A,b)<n$。</li>\n</ul>\n<p><strong>为什么</strong>：把增广矩阵化成行阶梯形，看有没有「$0=d\\ (d\\ne0)$」的矛盾行。→ <a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a></p>\n",
     "explanation": "",
     "excerpt": "- 无解 公式 ； - 有解 公式 ； - 有唯一解 公式 ； - 有无穷多解 公式 。",
     "source": "3-3 线性方程组的求解 · 1. 非齐次方程组 $Ax=b$",
@@ -4640,7 +4840,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<ul>\n<li>只有零解 $\\iff$ ______；</li>\n<li>有非零解 $\\iff$ ______。</li>\n</ul>\n",
-    "answer": "<p><strong>答案</strong>：$R(A)=n$；$R(A)<n$。</p>\n<p><strong>为什么</strong>：$n$ 是未知数个数；自由变量个数 $=n-R(A)$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n<h2>二、练习题</h2>\n",
+    "answer": "<p>$R(A)=n$；$R(A)<n$。</p>\n<p><strong>为什么</strong>：$n$ 是未知数个数；自由变量个数 $=n-R(A)$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n",
     "explanation": "",
     "excerpt": "- 只有零解 公式 ； - 有非零解 公式 。",
     "source": "3-3 线性方程组的求解 · 2. 齐次方程组 $Ax=0$",
@@ -4660,8 +4860,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong></p>\n<p>$$\n\\begin{cases}\nx_1+2x_2+x_3-x_4=0,\\\\\n3x_1+6x_2-x_3-3x_4=0,\\\\\n5x_1+10x_2+x_3-5x_4=0.\n\\end{cases}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：对系数矩阵做行变换：</p>\n<p>$$\n\\begin{pmatrix}\n1&2&1&-1\\\\\n3&6&-1&-3\\\\\n5&10&1&-5\n\\end{pmatrix}\n\\longrightarrow\n\\begin{pmatrix}\n1&2&1&-1\\\\\n0&0&-4&0\\\\\n0&0&-4&0\n\\end{pmatrix}\n\\longrightarrow\n\\begin{pmatrix}\n1&2&0&-1\\\\\n0&0&1&0\\\\\n0&0&0&0\n\\end{pmatrix}.\n$$</p>\n<p>$R(A)=2$，$n=4$，自由变量 $x_2,x_4$。由 $x_3=0$，$x_1=-2x_2+x_4$：</p>\n<p>$$\nx=c_1\\begin{pmatrix}-2\\\\1\\\\0\\\\0\\end{pmatrix}\n+c_2\\begin{pmatrix}1\\\\0\\\\0\\\\1\\end{pmatrix},\\qquad c_1,c_2\\in\\mathbb R.\n$$</p>\n<p><strong>答案</strong>：上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（齐次通解）</p>\n<p><strong>(2)</strong></p>\n<p>$$\n\\begin{cases}\n4x_1+2x_2-x_3=2,\\\\\n3x_1-x_2+2x_3=10,\\\\\n11x_1+3x_2=8.\n\\end{cases}\n$$</p>\n<p><strong>解</strong>：对增广矩阵做行变换：</p>\n<p>$$\n\\left(\\begin{array}{ccc|c}\n4&2&-1&2\\\\\n3&-1&2&10\\\\\n11&3&0&8\n\\end{array}\\right)\n\\longrightarrow\n\\left(\\begin{array}{ccc|c}\n1&0&0&0\\\\\n0&1&0&0\\\\\n0&0&1&1\n\\end{array}\\right)\n$$</p>\n<p>（化简后会出现矛盾行 $0=12$ 或等价形式）。由 $R(A)=2<R(A,b)=3$，方程组无解。</p>\n<p><strong>答案</strong>：无解</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（无解判定）</p>\n",
-    "explanation": "",
+    "answer": "<p>上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（齐次通解）</p>\n<p><strong>(2)</strong></p>\n<p>$$\n\\begin{cases}\n4x_1+2x_2-x_3=2,\\\\\n3x_1-x_2+2x_3=10,\\\\\n11x_1+3x_2=8.\n\\end{cases}\n$$</p>\n<p><strong>解</strong>：对增广矩阵做行变换：</p>\n<p>$$\n\\left(\\begin{array}{ccc|c}\n4&2&-1&2\\\\\n3&-1&2&10\\\\\n11&3&0&8\n\\end{array}\\right)\n\\longrightarrow\n\\left(\\begin{array}{ccc|c}\n1&0&0&0\\\\\n0&1&0&0\\\\\n0&0&1&1\n\\end{array}\\right)\n$$</p>\n<p>（化简后会出现矛盾行 $0=12$ 或等价形式）。由 $R(A)=2<R(A,b)=3$，方程组无解。</p>\n<p><strong>答案</strong>：无解</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（无解判定）</p>\n",
+    "explanation": "<p>对系数矩阵做行变换：</p>\n<p>$$\n\\begin{pmatrix}\n1&2&1&-1\\\\\n3&6&-1&-3\\\\\n5&10&1&-5\n\\end{pmatrix}\n\\longrightarrow\n\\begin{pmatrix}\n1&2&1&-1\\\\\n0&0&-4&0\\\\\n0&0&-4&0\n\\end{pmatrix}\n\\longrightarrow\n\\begin{pmatrix}\n1&2&0&-1\\\\\n0&0&1&0\\\\\n0&0&0&0\n\\end{pmatrix}.\n$$</p>\n<p>$R(A)=2$，$n=4$，自由变量 $x_2,x_4$。由 $x_3=0$，$x_1=-2x_2+x_4$：</p>\n<p>$$\nx=c_1\\begin{pmatrix}-2\\\\1\\\\0\\\\0\\end{pmatrix}\n+c_2\\begin{pmatrix}1\\\\0\\\\0\\\\1\\end{pmatrix},\\qquad c_1,c_2\\in\\mathbb R.\n$$</p>\n",
     "excerpt": "1 公式",
     "source": "3-3 线性方程组的求解 · 1. 求解下列线性方程组",
     "tags": [
@@ -4680,8 +4880,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知线性方程组</p>\n<p>$$\n\\begin{cases}\nx_1+x_2+x_3+x_4+x_5=1,\\\\\n3x_1+2x_2+x_3+x_4-3x_5=a,\\\\\nx_2+2x_3+2x_4+6x_5=3,\\\\\n5x_1+4x_2+3x_3+3x_4-x_5=b.\n\\end{cases}\n$$</p>\n<p>(1) 确定参数 $a,b$ 的值，使得方程组无解；\n(2) 确定参数 $a,b$ 的值，使得方程组有无穷多解，并求出其通解。</p>\n",
-    "answer": "<p><strong>解</strong>：对增广矩阵做行变换。用第 1 行消去第 1 列：</p>\n<p>$$\nr_2-3r_1:\\ -x_2-2x_3-2x_4-6x_5=a-3,\n$$</p>\n<p>$$\nr_4-5r_1:\\ -x_2-2x_3-2x_4-6x_5=b-5.\n$$</p>\n<p>而第 3 行是 $x_2+2x_3+2x_4+6x_5=3$，即左端为 $-3$。因此：</p>\n<ul>\n<li>若 $a-3\\ne-3$ 或 $b-5\\ne-3$，即 $a\\ne0$ 或 $b\\ne2$，出现矛盾行，无解；</li>\n<li>若 $a=0$ 且 $b=2$，第 2、4 行与第 3 行一致，$R(A)=R(A,b)=2<5$，有无穷多解。</li>\n</ul>\n<p>当 $a=0,b=2$ 时，$x_2=3-2x_3-2x_4-6x_5$，$x_1=1-x_2-x_3-x_4-x_5=-2+x_3+x_4+5x_5$。取 $x_3,x_4,x_5$ 为自由变量：</p>\n<p>$$\nx=\\begin{pmatrix}-2\\\\3\\\\0\\\\0\\\\0\\end{pmatrix}\n+c_1\\begin{pmatrix}1\\\\-2\\\\1\\\\0\\\\0\\end{pmatrix}\n+c_2\\begin{pmatrix}1\\\\-2\\\\0\\\\1\\\\0\\end{pmatrix}\n+c_3\\begin{pmatrix}5\\\\-6\\\\0\\\\0\\\\1\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：(1) $a\\ne0$ 或 $b\\ne2$；(2) $a=0$ 且 $b=2$，通解如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（含参数讨论）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>秩的关系</th>\n<th>解的情况</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$R(A)<R(A,b)$</td>\n<td>无解</td>\n</tr>\n<tr>\n<td>$R(A)=R(A,b)=n$</td>\n<td>唯一解</td>\n</tr>\n<tr>\n<td>$R(A)=R(A,b)<n$</td>\n<td>无穷多解，自由变量 $n-R(A)$ 个</td>\n</tr>\n<tr>\n<td>齐次 $R(A)=n$</td>\n<td>只有零解</td>\n</tr>\n<tr>\n<td>齐次 $R(A)<n$</td>\n<td>有非零解，基础解系 $n-R(A)$ 个</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-2\" data-wiki=\"3-2 矩阵的秩\">3-2 矩阵的秩</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-4\" data-wiki=\"3-4 初等变换与方程组测验卷\">3-4 初等变换与方程组测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-019\" data-wiki=\"第3章 矩阵的初等变换与线性方程组\">第3章 矩阵的初等变换与线性方程组</a></p>\n",
-    "explanation": "",
+    "answer": "<p>(1) $a\\ne0$ 或 $b\\ne2$；(2) $a=0$ 且 $b=2$，通解如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（含参数讨论）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n",
+    "explanation": "<p>对增广矩阵做行变换。用第 1 行消去第 1 列：</p>\n<p>$$\nr_2-3r_1:\\ -x_2-2x_3-2x_4-6x_5=a-3,\n$$</p>\n<p>$$\nr_4-5r_1:\\ -x_2-2x_3-2x_4-6x_5=b-5.\n$$</p>\n<p>而第 3 行是 $x_2+2x_3+2x_4+6x_5=3$，即左端为 $-3$。因此：</p>\n<ul>\n<li>若 $a-3\\ne-3$ 或 $b-5\\ne-3$，即 $a\\ne0$ 或 $b\\ne2$，出现矛盾行，无解；</li>\n<li>若 $a=0$ 且 $b=2$，第 2、4 行与第 3 行一致，$R(A)=R(A,b)=2<5$，有无穷多解。</li>\n</ul>\n<p>当 $a=0,b=2$ 时，$x_2=3-2x_3-2x_4-6x_5$，$x_1=1-x_2-x_3-x_4-x_5=-2+x_3+x_4+5x_5$。取 $x_3,x_4,x_5$ 为自由变量：</p>\n<p>$$\nx=\\begin{pmatrix}-2\\\\3\\\\0\\\\0\\\\0\\end{pmatrix}\n+c_1\\begin{pmatrix}1\\\\-2\\\\1\\\\0\\\\0\\end{pmatrix}\n+c_2\\begin{pmatrix}1\\\\-2\\\\0\\\\1\\\\0\\end{pmatrix}\n+c_3\\begin{pmatrix}5\\\\-6\\\\0\\\\0\\\\1\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "已知线性方程组 公式 1 确定参数 公式 的值，使得方程组无解； 2 确定参数 公式 的值，使得方程组有无穷多解，并求出其通解。",
     "source": "3-3 线性方程组的求解 · 2. 含参数方程组",
     "tags": [
@@ -4700,8 +4900,8 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}a_{11}&a_{12}&a_{13}\\\\a_{21}&a_{22}&a_{23}\\\\a_{31}&a_{32}&a_{33}\\end{pmatrix},\\quad\nB=\\begin{pmatrix}a_{21}&a_{22}&a_{23}\\\\a_{11}&a_{12}&a_{13}\\\\a_{31}+a_{11}&a_{32}+a_{12}&a_{33}+a_{13}\\end{pmatrix},\n$$</p>\n<p>$$\nP_1=\\begin{pmatrix}0&1&0\\\\1&0&0\\\\0&0&1\\end{pmatrix},\\qquad\nP_2=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\1&0&1\\end{pmatrix},\n$$</p>\n<p>则必有 ______。</p>\n<p>A. $AP_1P_2=B$　B. $AP_2P_1=B$　C. $P_1P_2A=B$　D. $P_2P_1A=B$</p>\n",
-    "answer": "<p><strong>解</strong>：$P_2A$ 把第 1 行加到第 3 行；再左乘 $P_1$ 交换第 1、2 行，正好得到 $B$。故 $B=P_1P_2A$。</p>\n<p><strong>答案</strong>：C</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>（左行右列）</p>\n",
-    "explanation": "",
+    "answer": "<p>C</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>（左行右列）</p>\n",
+    "explanation": "<p>$P_2A$ 把第 1 行加到第 3 行；再左乘 $P_1$ 交换第 1、2 行，正好得到 $B$。故 $B=P_1P_2A$。</p>\n",
     "excerpt": "设 公式 公式 则必有 。 A. 公式 B. 公式 C. 公式 D. 公式",
     "source": "3-4 初等变换与方程组测验卷 · 1. 初等矩阵的左右作用",
     "tags": [
@@ -4720,8 +4920,8 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>设 $A$ 为 $n$ 阶矩阵，$\\alpha$ 为 $n$ 维列向量，若</p>\n<p>$$\nR(A)=R\\begin{pmatrix}A&\\alpha\\\\\\alpha^T&0\\end{pmatrix},\n$$</p>\n<p>则 ______。</p>\n<p>A. $Ax=\\alpha$ 必有无穷多解\nB. $Ax=\\alpha$ 必有唯一解\nC. $\\begin{pmatrix}A&\\alpha\\\\\\alpha^T&0\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}=0$ 只有零解\nD. $\\begin{pmatrix}A&\\alpha\\\\\\alpha^T&0\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}=0$ 必有非零解</p>\n",
-    "answer": "<p><strong>解</strong>：分块矩阵是 $(n+1)\\times(n+1)$，其秩等于 $R(A)\\le n<n+1$，故齐次方程组必有非零解。</p>\n<p><strong>答案</strong>：D</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（齐次有非零解）</p>\n",
-    "explanation": "",
+    "answer": "<p>D</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（齐次有非零解）</p>\n",
+    "explanation": "<p>分块矩阵是 $(n+1)\\times(n+1)$，其秩等于 $R(A)\\le n<n+1$，故齐次方程组必有非零解。</p>\n",
     "excerpt": "设 公式 为 公式 阶矩阵， 公式 为 公式 维列向量，若 公式 则 。 A. 公式 必有无穷多解 B. 公式 必有唯一解 C. 公式 只有零解 D. 公式 必有非零解",
     "source": "3-4 初等变换与方程组测验卷 · 2. 分块矩阵的秩",
     "tags": [
@@ -4740,8 +4940,8 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>设 $A$ 是 $m\\times n$ 矩阵，$B$ 是 $n\\times m$ 矩阵，则 ______。</p>\n<p>A. $m>n$ 时，必有 $|AB|\\ne0$\nB. $m>n$ 时，必有 $|AB|=0$\nC. $n>m$ 时，必有 $|AB|\\ne0$\nD. $n>m$ 时，必有 $|AB|=0$</p>\n",
-    "answer": "<p><strong>解</strong>：$AB$ 是 $m$ 阶方阵，$R(AB)\\le\\min\\{R(A),R(B)\\}\\le n$。当 $m>n$ 时 $R(AB)<m$，故 $|AB|=0$。</p>\n<p><strong>答案</strong>：B</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（$R(AB)\\le\\min$）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
-    "explanation": "",
+    "answer": "<p>B</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（$R(AB)\\le\\min$）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
+    "explanation": "<p>$AB$ 是 $m$ 阶方阵，$R(AB)\\le\\min\\{R(A),R(B)\\}\\le n$。当 $m>n$ 时 $R(AB)<m$，故 $|AB|=0$。</p>\n",
     "excerpt": "设 公式 是 公式 矩阵， 公式 是 公式 矩阵，则 。 A. 公式 时，必有 公式 B. 公式 时，必有 公式 C. 公式 时，必有 公式 D. 公式 时，必有 公式",
     "source": "3-4 初等变换与方程组测验卷 · 3. 乘积的行列式",
     "tags": [
@@ -4760,7 +4960,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>设 $A,B$ 为 4 阶方阵，$R(A)=4$，$R(B)=3$，则 $R(AB)=$ ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：$3$\n<strong>为什么</strong>：$A$ 可逆，左乘可逆矩阵不改变秩。→ <a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
+    "answer": "<p>$3$\n<strong>为什么</strong>：$A$ 可逆，左乘可逆矩阵不改变秩。→ <a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
     "explanation": "",
     "excerpt": "设 公式 为 4 阶方阵， 公式 ， 公式 ，则 公式 。",
     "source": "3-4 初等变换与方程组测验卷 · 4. 可逆矩阵乘不改变秩",
@@ -4780,7 +4980,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>判断正误：若 $A$ 可逆，则 $A$ 一定可以表示成一些初等阵的乘积。此命题 ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：正确。\n<strong>为什么</strong>：$A$ 可逆 $\\iff A$ 可经初等行变换化为 $E$，即存在初等矩阵 $P_1,\\dots,P_s$ 使 $P_s\\cdots P_1A=E$，故 $A=P_1^{-1}\\cdots P_s^{-1}$，而初等矩阵的逆仍是初等矩阵。→ <a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a></p>\n<hr>\n<h2>二、证明题</h2>\n",
+    "answer": "<p>正确。\n<strong>为什么</strong>：$A$ 可逆 $\\iff A$ 可经初等行变换化为 $E$，即存在初等矩阵 $P_1,\\dots,P_s$ 使 $P_s\\cdots P_1A=E$，故 $A=P_1^{-1}\\cdots P_s^{-1}$，而初等矩阵的逆仍是初等矩阵。→ <a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a></p>\n<hr>\n",
     "explanation": "",
     "excerpt": "判断正误：若 公式 可逆，则 公式 一定可以表示成一些初等阵的乘积。此命题 。",
     "source": "3-4 初等变换与方程组测验卷 · 5. 初等矩阵的分解",
@@ -4800,8 +5000,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong></p>\n<p>$$\n\\begin{cases}\n2x_1+3x_2-x_3+5x_4=0,\\\\\n3x_1+x_2+2x_3-7x_4=0,\\\\\n4x_1+x_2-3x_3+6x_4=0,\\\\\nx_1-2x_2+4x_3-7x_4=0.\n\\end{cases}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：对系数矩阵做行变换，可化为</p>\n<p>$$\n\\begin{pmatrix}\n1&0&0&0\\\\\n0&1&0&0\\\\\n0&0&1&0\\\\\n0&0&0&1\n\\end{pmatrix},\n$$</p>\n<p>故只有零解。</p>\n<p><strong>答案</strong>：$x=(0,0,0,0)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（齐次唯一零解）</p>\n<p><strong>(2)</strong></p>\n<p>$$\n\\begin{cases}\n2x+3y+z=4,\\\\\nx-2y+4z=-5,\\\\\n3x+8y-2z=13,\\\\\n4x-y+9z=-6.\n\\end{cases}\n$$</p>\n<p><strong>解</strong>：对增广矩阵做行变换，得 $R(A)=R(A,b)=2<3$，有无穷多解。取 $z$ 为自由变量，回代得</p>\n<p>$$\n\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix}\n=c\\begin{pmatrix}-2\\\\1\\\\1\\end{pmatrix}\n+\\begin{pmatrix}-1\\\\2\\\\0\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：上式，$c\\in\\mathbb R$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（非齐次通解 = 特解 + 齐次通解）</p>\n",
-    "explanation": "",
+    "answer": "<p>$x=(0,0,0,0)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（齐次唯一零解）</p>\n<p><strong>(2)</strong></p>\n<p>$$\n\\begin{cases}\n2x+3y+z=4,\\\\\nx-2y+4z=-5,\\\\\n3x+8y-2z=13,\\\\\n4x-y+9z=-6.\n\\end{cases}\n$$</p>\n<p><strong>解</strong>：对增广矩阵做行变换，得 $R(A)=R(A,b)=2<3$，有无穷多解。取 $z$ 为自由变量，回代得</p>\n<p>$$\n\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix}\n=c\\begin{pmatrix}-2\\\\1\\\\1\\end{pmatrix}\n+\\begin{pmatrix}-1\\\\2\\\\0\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：上式，$c\\in\\mathbb R$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（非齐次通解 = 特解 + 齐次通解）</p>\n",
+    "explanation": "<p>对系数矩阵做行变换，可化为</p>\n<p>$$\n\\begin{pmatrix}\n1&0&0&0\\\\\n0&1&0&0\\\\\n0&0&1&0\\\\\n0&0&0&1\n\\end{pmatrix},\n$$</p>\n<p>故只有零解。</p>\n",
     "excerpt": "1 公式",
     "source": "3-4 初等变换与方程组测验卷 · 7. 求解下列线性方程组",
     "tags": [
@@ -4820,8 +5020,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\nA=\\begin{pmatrix}0&2&1\\\\2&-1&3\\\\-3&3&-4\\end{pmatrix},\\qquad\nB=\\begin{pmatrix}1&2&3\\\\2&-3&1\\end{pmatrix},\n$$</p>\n<p>求 $X$ 使得 $XA=B$。</p>\n",
-    "answer": "<p><strong>解</strong>：$X=BA^{-1}$。先求 $A^{-1}$（$(A\\mid E)$ 行变换），再右乘 $B$：</p>\n<p>$$\nX=\\begin{pmatrix}2&-1&-1\\\\-4&7&4\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}2&-1&-1\\\\-4&7&4\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（矩阵方程）、<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$\\begin{pmatrix}2&-1&-1\\\\-4&7&4\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>（矩阵方程）、<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a></p>\n",
+    "explanation": "<p>$X=BA^{-1}$。先求 $A^{-1}$（$(A\\mid E)$ 行变换），再右乘 $B$：</p>\n<p>$$\nX=\\begin{pmatrix}2&-1&-1\\\\-4&7&4\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "设 公式 求 公式 使得 公式 。",
     "source": "3-4 初等变换与方程组测验卷 · 8. 解矩阵方程 $XA=B$",
     "tags": [
@@ -4840,8 +5040,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>当 $\\lambda$ 为何值时，非齐次线性方程组</p>\n<p>$$\n\\begin{cases}\n(2-\\lambda)x_1+2x_2-2x_3=1,\\\\\n2x_1+(5-\\lambda)x_2-4x_3=2,\\\\\n-2x_1-4x_2+(5-\\lambda)x_3=-\\lambda-1\n\\end{cases}\n$$</p>\n<p>(1) 有唯一解；(2) 无解；(3) 有无穷多解，并在有无穷多解时求其通解。</p>\n",
-    "answer": "<p><strong>解</strong>：系数行列式</p>\n<p>$$\n|A|=\\begin{vmatrix}\n2-\\lambda&2&-2\\\\\n2&5-\\lambda&-4\\\\\n-2&-4&5-\\lambda\n\\end{vmatrix}\n=(1-\\lambda)(10-\\lambda).\n$$</p>\n<ul>\n<li>(1) $|A|\\ne0$，即 $\\lambda\\ne1$ 且 $\\lambda\\ne10$，唯一解；</li>\n<li>(2) $\\lambda=10$ 时，$R(A)<R(A,b)$，无解；</li>\n<li>(3) $\\lambda=1$ 时，$R(A)=R(A,b)=1<3$，无穷多解。通解为</li>\n</ul>\n<p>$$\nx=c_1\\begin{pmatrix}-2\\\\1\\\\0\\end{pmatrix}\n+c_2\\begin{pmatrix}2\\\\0\\\\1\\end{pmatrix}\n+\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
-    "explanation": "",
+    "answer": "<p>见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
+    "explanation": "<p>系数行列式</p>\n<p>$$\n|A|=\\begin{vmatrix}\n2-\\lambda&2&-2\\\\\n2&5-\\lambda&-4\\\\\n-2&-4&5-\\lambda\n\\end{vmatrix}\n=(1-\\lambda)(10-\\lambda).\n$$</p>\n<ul>\n<li>(1) $|A|\\ne0$，即 $\\lambda\\ne1$ 且 $\\lambda\\ne10$，唯一解；</li>\n<li>(2) $\\lambda=10$ 时，$R(A)<R(A,b)$，无解；</li>\n<li>(3) $\\lambda=1$ 时，$R(A)=R(A,b)=1<3$，无穷多解。通解为</li>\n</ul>\n<p>$$\nx=c_1\\begin{pmatrix}-2\\\\1\\\\0\\end{pmatrix}\n+c_2\\begin{pmatrix}2\\\\0\\\\1\\end{pmatrix}\n+\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "当 公式 为何值时，非齐次线性方程组 公式 1 有唯一解； 2 无解； 3 有无穷多解，并在有无穷多解时求其通解。",
     "source": "3-4 初等变换与方程组测验卷 · 9. 含参数非齐次方程组",
     "tags": [
@@ -4860,8 +5060,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知</p>\n<p>$$\n\\begin{pmatrix}a&1&1\\\\1&a&1\\\\1&1&a\\end{pmatrix}\n\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}\n=\\begin{pmatrix}1\\\\1\\\\-2\\end{pmatrix}\n$$</p>\n<p>有无穷多解，求 $a$ 的值。</p>\n",
-    "answer": "<p><strong>解</strong>：系数行列式 $|A|=(a+2)(a-1)^2$。无穷多解需 $|A|=0$ 且 $R(A)=R(A,b)<3$。</p>\n<ul>\n<li>$a=1$：方程为 $x_1+x_2+x_3=1$ 与 $=-2$ 矛盾，无解；</li>\n<li>$a=-2$：$R(A)=R(A,b)=2<3$，无穷多解。</li>\n</ul>\n<p><strong>答案</strong>：$a=-2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（含参数）</p>\n",
-    "explanation": "",
+    "answer": "<p>$a=-2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（含参数）</p>\n",
+    "explanation": "<p>系数行列式 $|A|=(a+2)(a-1)^2$。无穷多解需 $|A|=0$ 且 $R(A)=R(A,b)<3$。</p>\n<ul>\n<li>$a=1$：方程为 $x_1+x_2+x_3=1$ 与 $=-2$ 矛盾，无解；</li>\n<li>$a=-2$：$R(A)=R(A,b)=2<3$，无穷多解。</li>\n</ul>\n",
     "excerpt": "已知 公式 有无穷多解，求 公式 的值。",
     "source": "3-4 初等变换与方程组测验卷 · 10. 有无穷多解求参数",
     "tags": [
@@ -4880,8 +5080,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知 $A,B$ 为 3 阶方阵，将 $A$ 中第 3 行的 $-2$ 倍加到第 2 行得到 $A_1$，将 $B$ 的第 2 列与第 1 列互换得到 $B_1$。若</p>\n<p>$$\nA_1B_1=\\begin{pmatrix}1&1&1\\\\0&2&2\\\\0&0&3\\end{pmatrix},\n$$</p>\n<p>求 $AB$。</p>\n",
-    "answer": "<p><strong>解</strong>：$A_1=P A$，其中 $P$ 是「第 2 行加第 3 行的 $-2$ 倍」的初等矩阵；$B_1=BQ$，$Q$ 交换第 1、2 列。故</p>\n<p>$$\nAB=P^{-1}(A_1B_1)Q^{-1}.\n$$</p>\n<p>$P^{-1}$ 是「第 2 行加第 3 行的 $2$ 倍」，$Q^{-1}=Q$。先右乘 $Q$（交换第 1、2 列），再左乘 $P^{-1}$：</p>\n<p>$$\nAB=\\begin{pmatrix}1&1&1\\\\2&0&8\\\\0&0&3\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$\\begin{pmatrix}1&1&1\\\\2&0&8\\\\0&0&3\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n<hr>\n<h2>四、附加题（证明）</h2>\n",
-    "explanation": "",
+    "answer": "<p>$\\begin{pmatrix}1&1&1\\\\2&0&8\\\\0&0&3\\end{pmatrix}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n<hr>\n",
+    "explanation": "<p>$A_1=P A$，其中 $P$ 是「第 2 行加第 3 行的 $-2$ 倍」的初等矩阵；$B_1=BQ$，$Q$ 交换第 1、2 列。故</p>\n<p>$$\nAB=P^{-1}(A_1B_1)Q^{-1}.\n$$</p>\n<p>$P^{-1}$ 是「第 2 行加第 3 行的 $2$ 倍」，$Q^{-1}=Q$。先右乘 $Q$（交换第 1、2 列），再左乘 $P^{-1}$：</p>\n<p>$$\nAB=\\begin{pmatrix}1&1&1\\\\2&0&8\\\\0&0&3\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "已知 公式 为 3 阶方阵，将 公式 中第 3 行的 公式 倍加到第 2 行得到 公式 ，将 公式 的第 2 列与第 1 列互换得到 公式 。若 公式 求 公式 。",
     "source": "3-4 初等变换与方程组测验卷 · 11. 初等变换与乘积",
     "tags": [
@@ -4900,8 +5100,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>写出一个以</p>\n<p>$$\nx=c_1\\begin{pmatrix}-2\\\\-3\\\\1\\\\0\\end{pmatrix}\n+c_2\\begin{pmatrix}-2\\\\4\\\\0\\\\1\\end{pmatrix}\n\\quad(c_1,c_2\\in\\mathbb R)\n$$</p>\n<p>为通解的齐次线性方程组。</p>\n",
-    "answer": "<p><strong>解</strong>：通解说明 $x_3,x_4$ 是自由变量，且</p>\n<p>$$\nx_1=-2x_3-2x_4,\\qquad x_2=-3x_3+4x_4.\n$$</p>\n<p>移项得</p>\n<p>$$\n\\begin{cases}\nx_1+2x_3+2x_4=0,\\\\\nx_2+3x_3-4x_4=0.\n\\end{cases}\n$$</p>\n<p><strong>答案</strong>：$\\begin{cases}x_1+2x_3+2x_4=0\\\\x_2+3x_3-4x_4=0\\end{cases}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（由通解反写方程）</p>\n",
-    "explanation": "",
+    "answer": "<p>$\\begin{cases}x_1+2x_3+2x_4=0\\\\x_2+3x_3-4x_4=0\\end{cases}$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（由通解反写方程）</p>\n",
+    "explanation": "<p>通解说明 $x_3,x_4$ 是自由变量，且</p>\n<p>$$\nx_1=-2x_3-2x_4,\\qquad x_2=-3x_3+4x_4.\n$$</p>\n<p>移项得</p>\n<p>$$\n\\begin{cases}\nx_1+2x_3+2x_4=0,\\\\\nx_2+3x_3-4x_4=0.\n\\end{cases}\n$$</p>\n",
     "excerpt": "写出一个以 公式 为通解的齐次线性方程组。",
     "source": "3-4 初等变换与方程组测验卷 · 16. 由通解反写方程组",
     "tags": [
@@ -4909,80 +5109,200 @@ export const QUESTIONS = [
     ]
   },
   {
-    "id": "q-0162",
+    "id": "q-0170",
     "chapter": "ch3",
     "section": "",
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
-    "order": 162,
+    "order": 170,
+    "title": "3-1（用行变换求秩）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求 $A=\\begin{pmatrix}1&2&-1&3\\\\2&4&-2&6\\\\3&6&-3&9\\\\1&1&1&1\\end{pmatrix}$ 的秩。</p>\n",
+    "answer": "<p>$R(A)=2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a></p>\n<div class=\"callout callout--green\"><div><strong>一眼看秩的技巧</strong><div><p>先找「成比例的行」。有 $k$ 行是同一行的倍数，就能直接砍掉 $k-1$ 行。</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：先看行之间的关系——第 2、3 行明显是第 1 行的倍数。</p>\n<p><strong>解</strong>：$r_2-2r_1=O$，$r_3-3r_1=O$，剩下</p>\n<p>$$\n\\begin{pmatrix}1&2&-1&3\\\\1&1&1&1\\end{pmatrix}\n$$</p>\n<p>第 2 行减第 1 行得 $(0,-1,2,-2)$，非零，故两行线性无关。</p>\n",
+    "excerpt": "求 公式 的秩。",
+    "source": "第3章 自编习题 · 3-1（用行变换求秩）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0171",
+    "chapter": "ch3",
+    "section": "",
+    "bookSection": "自编-ch3",
+    "sectionTitle": "第3章 自编习题",
+    "kind": "self",
+    "order": 171,
+    "title": "3-2（含参数求秩）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>设 $A=\\begin{pmatrix}1&1&1\\\\1&2&3\\\\1&4&a\\end{pmatrix}$，求 $a$ 使 $R(A)=2$。</p>\n",
+    "answer": "<p>$a=7$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：方阵先算行列式，找出「掉秩」的临界值。</p>\n<p><strong>解</strong>：</p>\n<p>$$\n\\lvert A\\rvert=1(2a-12)-1(a-3)+1(4-2)=2a-12-a+3+2=a-7\n$$</p>\n<ul>\n<li>$a\\ne7$：$\\lvert A\\rvert\\ne0$，$R(A)=3$；</li>\n<li>$a=7$：前两行 $(1,1,1)$、$(1,2,3)$ 已线性无关，故 $R(A)=2$。</li>\n</ul>\n",
+    "excerpt": "设 公式 ，求 公式 使 公式 。",
+    "source": "第3章 自编习题 · 3-2（含参数求秩）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0172",
+    "chapter": "ch3",
+    "section": "",
+    "bookSection": "自编-ch3",
+    "sectionTitle": "第3章 自编习题",
+    "kind": "self",
+    "order": 172,
+    "title": "3-3（判断无解）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>判断方程组 $\\begin{cases}x_1+2x_2-x_3=1\\\\ 2x_1+4x_2-2x_3=3\\end{cases}$ 是否有解。</p>\n",
+    "answer": "<p><strong>无解</strong></p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（判定定理）</p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：写增广矩阵，比两个秩。</p>\n<p><strong>解</strong>：</p>\n<p>$$\n\\bar A=\\begin{pmatrix}1&2&-1&1\\\\2&4&-2&3\\end{pmatrix}\\to\\begin{pmatrix}1&2&-1&1\\\\0&0&0&1\\end{pmatrix}\n$$</p>\n<p>$R(A)=1$，$R(\\bar A)=2$，不相等。</p>\n",
+    "excerpt": "判断方程组 公式 是否有解。",
+    "source": "第3章 自编习题 · 3-3（判断无解）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0173",
+    "chapter": "ch3",
+    "section": "",
+    "bookSection": "自编-ch3",
+    "sectionTitle": "第3章 自编习题",
+    "kind": "self",
+    "order": 173,
+    "title": "3-4（齐次方程组求基础解系）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>解 $\\begin{cases}x_1+x_2-x_3=0\\\\ 2x_1-x_2+x_3=0\\end{cases}$。</p>\n",
+    "answer": "<p>$x=t(0,1,1)^T$</p>\n<p><strong>验算</strong>：第 2 式 $0-1+1=0$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a></p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：$r=2$，$n=3$，基础解系含 $n-r=1$ 个向量。</p>\n<p><strong>解</strong>：对系数矩阵行变换：</p>\n<p>$$\n\\begin{pmatrix}1&1&-1\\\\2&-1&1\\end{pmatrix}\\to\\begin{pmatrix}1&1&-1\\\\0&-3&3\\end{pmatrix}\n$$</p>\n<p>即 $x_1+x_2-x_3=0$，$-3x_2+3x_3=0\\Rightarrow x_2=x_3$，回代得 $x_1=0$。</p>\n<p>取 $x_3=1$：$\\xi=(0,1,1)^T$。</p>\n",
+    "excerpt": "解 公式 。",
+    "source": "第3章 自编习题 · 3-4（齐次方程组求基础解系）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0174",
+    "chapter": "ch3",
+    "section": "",
+    "bookSection": "自编-ch3",
+    "sectionTitle": "第3章 自编习题",
+    "kind": "self",
+    "order": 174,
+    "title": "3-5（非齐次方程组求通解）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>解 $\\begin{cases}x_1+x_2-x_3=1\\\\ 2x_1-x_2+x_3=2\\end{cases}$。</p>\n",
+    "answer": "<p><strong>思路</strong>：先判断有解，再写「特解 + 齐次通解」。</p>\n<p><strong>解</strong>：</p>\n<p>$$\n\\bar A=\\begin{pmatrix}1&1&-1&1\\\\2&-1&1&2\\end{pmatrix}\\to\\begin{pmatrix}1&1&-1&1\\\\0&-3&3&0\\end{pmatrix}\n$$</p>\n<p>$R(A)=R(\\bar A)=2<3$，无穷多解，自由未知量 1 个。</p>\n<p>由 $-3x_2+3x_3=0$ 得 $x_2=x_3$；代回第 1 式 $x_1=1$。</p>\n<p><strong>通解</strong>：</p>\n<p>$$\nx=\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}+t\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix}\n$$</p>\n<p><strong>验算</strong>（$t=2$）：第 2 式 $2-2+2=2$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "解 公式 。",
+    "source": "第3章 自编习题 · 3-5（非齐次方程组求通解）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0175",
+    "chapter": "ch3",
+    "section": "",
+    "bookSection": "自编-ch3",
+    "sectionTitle": "第3章 自编习题",
+    "kind": "self",
+    "order": 175,
     "title": "3-6（含参数方程组讨论）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>$$\n\\begin{cases}x_1+x_2+x_3=1\\\\ x_1+2x_2+3x_3=2\\\\ x_1+4x_2+ax_3=b\\end{cases}\n$$</p>\n<p>有唯一解、无解、无穷多解。</p>\n",
-    "answer": "<p><strong>思路</strong>：先算系数行列式，再对临界值回代看秩。</p>\n<p><strong>解</strong>：$\\lvert A\\rvert=a-7$。</p>\n<p><strong>情形 1：$a\\ne7$</strong> —— $\\lvert A\\rvert\\ne0$，由<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a>，<strong>唯一解</strong>。</p>\n<p><strong>情形 2：$a=7$</strong> —— 化增广矩阵：</p>\n<p>$$\n\\bar A=\\begin{pmatrix}1&1&1&1\\\\1&2&3&2\\\\1&4&7&b\\end{pmatrix}\\to\\begin{pmatrix}1&1&1&1\\\\0&1&2&1\\\\0&3&6&b-1\\end{pmatrix}\\to\\begin{pmatrix}1&1&1&1\\\\0&1&2&1\\\\0&0&0&b-4\\end{pmatrix}\n$$</p>\n<ul>\n<li>若 $b=4$：$R(A)=R(\\bar A)=2<3$，<strong>无穷多解</strong>；</li>\n<li>若 $b\\ne4$：$R(A)=2<R(\\bar A)=3$，<strong>无解</strong>。</li>\n</ul>\n<p><strong>答案</strong>：</p>\n<table>\n<thead>\n<tr>\n<th>条件</th>\n<th>结论</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$a\\ne7$</td>\n<td>唯一解</td>\n</tr>\n<tr>\n<td>$a=7,\\ b=4$</td>\n<td>无穷多解</td>\n</tr>\n<tr>\n<td>$a=7,\\ b\\ne4$</td>\n<td>无解</td>\n</tr>\n</tbody></table>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a></p>\n<hr>\n",
-    "explanation": "",
-    "excerpt": "公式 有唯一解、无解、无穷多解。",
+    "question": "<p>讨论 $a,b$ 取何值时方程组</p>\n<p>$$\n\\begin{cases}x_1+x_2+x_3=1\\\\ x_1+2x_2+3x_3=2\\\\ x_1+4x_2+ax_3=b\\end{cases}\n$$</p>\n<p>有唯一解、无解、无穷多解。</p>\n",
+    "answer": "<table>\n<thead>\n<tr>\n<th>条件</th>\n<th>结论</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$a\\ne7$</td>\n<td>唯一解</td>\n</tr>\n<tr>\n<td>$a=7,\\ b=4$</td>\n<td>无穷多解</td>\n</tr>\n<tr>\n<td>$a=7,\\ b\\ne4$</td>\n<td>无解</td>\n</tr>\n</tbody></table>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a></p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：先算系数行列式，再对临界值回代看秩。</p>\n<p><strong>解</strong>：$\\lvert A\\rvert=a-7$。</p>\n<p><strong>情形 1：$a\\ne7$</strong> —— $\\lvert A\\rvert\\ne0$，由<a class=\"wiki-link\" href=\"#/learn/note/note-004\" data-wiki=\"克拉默法则\">克拉默法则</a>，<strong>唯一解</strong>。</p>\n<p><strong>情形 2：$a=7$</strong> —— 化增广矩阵：</p>\n<p>$$\n\\bar A=\\begin{pmatrix}1&1&1&1\\\\1&2&3&2\\\\1&4&7&b\\end{pmatrix}\\to\\begin{pmatrix}1&1&1&1\\\\0&1&2&1\\\\0&3&6&b-1\\end{pmatrix}\\to\\begin{pmatrix}1&1&1&1\\\\0&1&2&1\\\\0&0&0&b-4\\end{pmatrix}\n$$</p>\n<ul>\n<li>若 $b=4$：$R(A)=R(\\bar A)=2<3$，<strong>无穷多解</strong>；</li>\n<li>若 $b\\ne4$：$R(A)=2<R(\\bar A)=3$，<strong>无解</strong>。</li>\n</ul>\n",
+    "excerpt": "讨论 公式 取何值时方程组 公式 有唯一解、无解、无穷多解。",
     "source": "第3章 自编习题 · 3-6（含参数方程组讨论）",
     "tags": [
       "习题"
     ]
   },
   {
-    "id": "q-0163",
+    "id": "q-0176",
     "chapter": "ch3",
     "section": "",
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
-    "order": 163,
+    "order": 176,
     "title": "3-7（秩的不等式）",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p><strong>证明</strong>：</p>\n<p><strong>第一步</strong>：$AB$ 的每一列都是 $A$ 的列向量的线性组合（$AB$ 的第 $j$ 列 $=A\\cdot(B$ 的第 $j$ 列$)$）。\n故 $AB$ 的列空间含于 $A$ 的列空间，维数不超过 $R(A)$，即 $R(AB)\\le R(A)$。</p>\n<p><strong>第二步</strong>：同理，$AB$ 的每一行都是 $B$ 的行的线性组合，故 $R(AB)\\le R(B)$。</p>\n<p>两者合起来：$R(AB)\\le\\min\\{R(A),R(B)\\}$。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（性质 7）、<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（列空间）</p>\n<hr>\n",
-    "answer": "<p>见解析。</p>\n",
+    "question": "<p>证明 $R(AB)\\le\\min\\{R(A),R(B)\\}$。</p>\n",
+    "answer": "<p><strong>第一步</strong>：$AB$ 的每一列都是 $A$ 的列向量的线性组合（$AB$ 的第 $j$ 列 $=A\\cdot(B$ 的第 $j$ 列$)$）。\n故 $AB$ 的列空间含于 $A$ 的列空间，维数不超过 $R(A)$，即 $R(AB)\\le R(A)$。</p>\n<p><strong>第二步</strong>：同理，$AB$ 的每一行都是 $B$ 的行的线性组合，故 $R(AB)\\le R(B)$。</p>\n<p>两者合起来：$R(AB)\\le\\min\\{R(A),R(B)\\}$。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（性质 7）、<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（列空间）</p>\n<hr>\n",
     "explanation": "",
-    "excerpt": "证明 ： 第一步 ： 公式 的每一列都是 公式 的列向量的线性组合（ 公式 的第 公式 列 公式 的第 公式 列 公式 ）。 故 公式 的列空间含于 公式 的列空间，维数不超过 公式 ，即 公式 。 ",
+    "excerpt": "证明 公式 。",
     "source": "第3章 自编习题 · 3-7（秩的不等式）",
     "tags": [
       "习题"
     ]
   },
   {
-    "id": "q-0164",
+    "id": "q-0177",
     "chapter": "ch3",
     "section": "",
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
-    "order": 164,
+    "order": 177,
     "title": "3-8（AB=O 的秩不等式）",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p><strong>证明</strong>：设 $B=(b_1,\\dots,b_t)$，由 $AB=O$ 得 $Ab_j=0$，即 $B$ 的每一列都是 $Ax=0$ 的解。</p>\n<p>由「解向量组的秩 $=n-R(A)$」（<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>），得</p>\n<p>$$\nR(B)=R(b_1,\\dots,b_t)\\le n-R(A)\n$$</p>\n<p>移项即得 $R(A)+R(B)\\le n$。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（性质 8）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n",
-    "answer": "<p>见解析。</p>\n",
+    "question": "<p>设 $A$ 为 $m\\times n$，$B$ 为 $n\\times t$，且 $AB=O$，证明 $R(A)+R(B)\\le n$。</p>\n",
+    "answer": "<p>设 $B=(b_1,\\dots,b_t)$，由 $AB=O$ 得 $Ab_j=0$，即 $B$ 的每一列都是 $Ax=0$ 的解。</p>\n<p>由「解向量组的秩 $=n-R(A)$」（<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>），得</p>\n<p>$$\nR(B)=R(b_1,\\dots,b_t)\\le n-R(A)\n$$</p>\n<p>移项即得 $R(A)+R(B)\\le n$。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（性质 8）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n",
     "explanation": "",
-    "excerpt": "证明 ：设 公式 ，由 公式 得 公式 ，即 公式 的每一列都是 公式 的解。 由「解向量组的秩 公式 」（ 基础解系与解的结构 ），得 公式 移项即得 公式 。 公式 考点 ： 矩阵的秩 （性质 8",
+    "excerpt": "设 公式 为 公式 ， 公式 为 公式 ，且 公式 ，证明 公式 。",
     "source": "第3章 自编习题 · 3-8（$AB=O$ 的秩不等式）",
     "tags": [
       "习题"
     ]
   },
   {
-    "id": "q-0165",
+    "id": "q-0178",
     "chapter": "ch3",
     "section": "",
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
-    "order": 165,
+    "order": 178,
+    "title": "3-9（用行变换求逆）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求 $A=\\begin{pmatrix}1&1&1\\\\1&2&3\\\\1&4&9\\end{pmatrix}$ 的逆矩阵。</p>\n",
+    "answer": "<p><strong>思路</strong>：$(A\\mid E)\\to(E\\mid A^{-1})$，只用行变换。</p>\n<p><strong>解</strong>：$\\lvert A\\rvert=(2-1)(3-1)(3-2)=2\\ne0$（范德蒙德，节点 $1,2,3$）。</p>\n<p>行变换后得</p>\n<p>$$\nA^{-1}=\\frac12\\begin{pmatrix}6&-5&1\\\\-6&8&-2\\\\2&-3&1\\end{pmatrix}\n=\\begin{pmatrix}3&-\\frac52&\\frac12\\\\-3&4&-1\\\\1&-\\frac32&\\frac12\\end{pmatrix}\n$$</p>\n<p><strong>验算</strong>：$A$ 的第 1 行 $(1,1,1)$ 乘 $A^{-1}$ 的第 1 列 $\\left(3,-3,1\\right)^T$ $=3-3+1=1$ ✓；\n乘第 2 列 $\\left(-\\frac52,4,-\\frac32\\right)^T$ $=-\\frac52+4-\\frac32=0$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-017\" data-wiki=\"初等变换与初等矩阵\">初等变换与初等矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a>（范德蒙德）</p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "求 公式 的逆矩阵。",
+    "source": "第3章 自编习题 · 3-9（用行变换求逆）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0179",
+    "chapter": "ch3",
+    "section": "",
+    "bookSection": "自编-ch3",
+    "sectionTitle": "第3章 自编习题",
+    "kind": "self",
+    "order": 179,
     "title": "3-10（幂等矩阵的秩）",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p><strong>证明</strong>：</p>\n<p><strong>上界</strong>：由 $A^2=A$ 得 $A(A-E)=O$，用 3-8 的结论：</p>\n<p>$$\nR(A)+R(A-E)\\le n\n$$</p>\n<p><strong>下界</strong>：由 $A-(A-E)=E$，用 $R(X+Y)\\le R(X)+R(Y)$ 得</p>\n<p>$$\nR(E)=R\\big(A-(A-E)\\big)\\le R(A)+R(A-E)\n$$</p>\n<p>即 $n\\le R(A)+R(A-E)$。</p>\n<p>上下界合起来：$R(A)+R(A-E)=n$。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（性质 6、8）、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（幂等矩阵的特征值只有 0、1）</p>\n<div class=\"callout callout--green\"><div><strong>这类题的固定套路</strong><div><p>「等式证明」拆成<strong>上界 + 下界</strong>两个不等式，各用一个秩的性质。见 <span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：题型与解法模板\">题型与解法模板</span> 题型 10。</p>\n</div></div></div>\n<hr>\n",
-    "answer": "<p>见解析。</p>\n",
+    "question": "<p>设 $A$ 为 $n$ 阶方阵，$A^2=A$，证明 $R(A)+R(A-E)=n$。</p>\n",
+    "answer": "<p><strong>上界</strong>：由 $A^2=A$ 得 $A(A-E)=O$，用 3-8 的结论：</p>\n<p>$$\nR(A)+R(A-E)\\le n\n$$</p>\n<p><strong>下界</strong>：由 $A-(A-E)=E$，用 $R(X+Y)\\le R(X)+R(Y)$ 得</p>\n<p>$$\nR(E)=R\\big(A-(A-E)\\big)\\le R(A)+R(A-E)\n$$</p>\n<p>即 $n\\le R(A)+R(A-E)$。</p>\n<p>上下界合起来：$R(A)+R(A-E)=n$。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（性质 6、8）、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（幂等矩阵的特征值只有 0、1）</p>\n<div class=\"callout callout--green\"><div><strong>这类题的固定套路</strong><div><p>「等式证明」拆成<strong>上界 + 下界</strong>两个不等式，各用一个秩的性质。见 <span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：题型与解法模板\">题型与解法模板</span> 题型 10。</p>\n</div></div></div>\n<hr>\n",
     "explanation": "",
-    "excerpt": "证明 ： 上界 ：由 公式 得 公式 ，用 3-8 的结论： 公式 下界 ：由 公式 ，用 公式 得 公式 即 公式 。 上下界合起来： 公式 。 公式 考点 ： 矩阵的秩 （性质 6、8）、 相似矩",
+    "excerpt": "设 公式 为 公式 阶方阵， 公式 ，证明 公式 。",
     "source": "第3章 自编习题 · 3-10（幂等矩阵的秩）",
     "tags": [
       "习题"
@@ -5000,8 +5320,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\3\\\\-2\\end{pmatrix},\\quad\n\\alpha_2=\\begin{pmatrix}-4\\\\2\\\\3\\end{pmatrix},\\quad\n\\alpha_3=\\begin{pmatrix}2\\\\1\\\\4\\end{pmatrix},\n$$</p>\n<p>且 $\\alpha_1+3\\alpha_2+2\\alpha=\\alpha_2+\\alpha_3+\\alpha$，求向量 $\\alpha$。</p>\n",
-    "answer": "<p><strong>解</strong>：移项：</p>\n<p>$$\n\\alpha=\\alpha_3-\\alpha_1-2\\alpha_2\n=\\begin{pmatrix}2\\\\1\\\\4\\end{pmatrix}\n-\\begin{pmatrix}1\\\\3\\\\-2\\end{pmatrix}\n-2\\begin{pmatrix}-4\\\\2\\\\3\\end{pmatrix}\n=\\begin{pmatrix}9\\\\-6\\\\0\\end{pmatrix}.\n$$</p>\n<div class=\"callout \"><div><strong>与答案键的符号差异</strong><div><p>按题面代入得 $(9,-6,0)^T$；答案键印作 $(-9,-6,0)^T$。以题面运算为准，抄答案时注意核对原书符号。</p>\n</div></div></div>\n<p><strong>答案</strong>：$(9,-6,0)^T$（按题面）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$(9,-6,0)^T$（按题面）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
+    "explanation": "<p>移项：</p>\n<p>$$\n\\alpha=\\alpha_3-\\alpha_1-2\\alpha_2\n=\\begin{pmatrix}2\\\\1\\\\4\\end{pmatrix}\n-\\begin{pmatrix}1\\\\3\\\\-2\\end{pmatrix}\n-2\\begin{pmatrix}-4\\\\2\\\\3\\end{pmatrix}\n=\\begin{pmatrix}9\\\\-6\\\\0\\end{pmatrix}.\n$$</p>\n<div class=\"callout \"><div><strong>与答案键的符号差异</strong><div><p>按题面代入得 $(9,-6,0)^T$；答案键印作 $(-9,-6,0)^T$。以题面运算为准，抄答案时注意核对原书符号。</p>\n</div></div></div>\n",
     "excerpt": "设 公式 且 公式 ，求向量 公式 。",
     "source": "4-1 向量的线性组合与线性表示 · 1. 解向量方程",
     "tags": [
@@ -5020,8 +5340,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设向量组 $A:\\alpha_1=(a,2,10)^T,\\ \\alpha_2=(-2,1,5)^T,\\ \\alpha_3=(-1,1,4)^T$ 及向量 $\\beta=(1,b,-1)^T$。问参数 $a,b$ 取何值时：</p>\n<p>(1) 向量 $\\beta$ 不能由向量组 $A$ 线性表示；\n(2) 向量 $\\beta$ 能由 $A$ 线性表示，且表示式唯一；\n(3) 向量 $\\beta$ 能由 $A$ 线性表示，且表示式不唯一，并求一般表示式。</p>\n",
-    "answer": "<p><strong>解</strong>：对增广矩阵 $(A\\mid\\beta)$ 做行变换，讨论 $R(A)$ 与 $R(A,\\beta)$。</p>\n<ul>\n<li>(1) 当 $a=-4$ 且 $b\\ne0$ 时，$R(A)<R(A,\\beta)$，不能表示。</li>\n<li>(2) 当 $a\\ne-4$ 时，$R(A)=R(A,\\beta)=3$，表示唯一。</li>\n<li>(3) 当 $a=-4$ 且 $b=0$ 时，$R(A)=R(A,\\beta)=2<3$，表示不唯一。通式：</li>\n</ul>\n<p>$$\n\\beta=c\\alpha_1-(2c+1)\\alpha_2+\\alpha_3\n$$</p>\n<p>或写成</p>\n<p>$$\n\\beta=\\left(-\\frac12c-\\frac12\\right)\\alpha_1+c\\alpha_2+\\alpha_3,\\qquad c\\in\\mathbb R.\n$$</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（解的判定）</p>\n<hr>\n<h2>三、思考题</h2>\n<p>如何从线性方程组的角度来看待「向量组 $B:\\beta_1,\\cdots,\\beta_s$ 可由向量组 $A:\\alpha_1,\\cdots,\\alpha_n$ 线性表示」？</p>\n<p><strong>答</strong>：把 $A$ 的向量作列组成矩阵 $A$，把每个 $\\beta_j$ 作列。$\\beta_j$ 可由 $A$ 表示 $\\iff$ 方程组 $Ax=\\beta_j$ 有解。于是「$B$ 可由 $A$ 表示」$\\iff$ 矩阵方程 $AX=B$ 有解 $\\iff R(A)=R(A,B)$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-012\" data-wiki=\"矩阵方程\">矩阵方程</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>说法</th>\n<th>等价条件</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$\\beta$ 可由 $A$ 表示</td>\n<td>$R(A)=R(A,\\beta)$</td>\n</tr>\n<tr>\n<td>表示唯一</td>\n<td>$R(A)=R(A,\\beta)=n$（$A$ 的列数）</td>\n</tr>\n<tr>\n<td>表示不唯一</td>\n<td>$R(A)=R(A,\\beta)<n$</td>\n</tr>\n<tr>\n<td>$B$ 可由 $A$ 表示</td>\n<td>$R(A)=R(A,B)$，即 $R(B)\\le R(A)$</td>\n</tr>\n<tr>\n<td>$A$ 与 $B$ 等价</td>\n<td>$R(A)=R(B)=R(A,B)$</td>\n</tr>\n</tbody></table>\n<p><strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-2\" data-wiki=\"4-2 向量的线性相关性\">4-2 向量的线性相关性</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
-    "explanation": "",
+    "answer": "<p>见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（解的判定）</p>\n<hr>\n",
+    "explanation": "<p>对增广矩阵 $(A\\mid\\beta)$ 做行变换，讨论 $R(A)$ 与 $R(A,\\beta)$。</p>\n<ul>\n<li>(1) 当 $a=-4$ 且 $b\\ne0$ 时，$R(A)<R(A,\\beta)$，不能表示。</li>\n<li>(2) 当 $a\\ne-4$ 时，$R(A)=R(A,\\beta)=3$，表示唯一。</li>\n<li>(3) 当 $a=-4$ 且 $b=0$ 时，$R(A)=R(A,\\beta)=2<3$，表示不唯一。通式：</li>\n</ul>\n<p>$$\n\\beta=c\\alpha_1-(2c+1)\\alpha_2+\\alpha_3\n$$</p>\n<p>或写成</p>\n<p>$$\n\\beta=\\left(-\\frac12c-\\frac12\\right)\\alpha_1+c\\alpha_2+\\alpha_3,\\qquad c\\in\\mathbb R.\n$$</p>\n",
     "excerpt": "设向量组 公式 及向量 公式 。问参数 公式 取何值时： 1 向量 公式 不能由向量组 公式 线性表示； 2 向量 公式 能由 公式 线性表示，且表示式唯一； 3 向量 公式 能由 公式 线性表示，且",
     "source": "4-1 向量的线性组合与线性表示 · 3. 含参数的表示问题",
     "tags": [
@@ -5040,8 +5360,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong> $(-1,3,1)^T,\\ (2,1,0)^T,\\ (1,4,1)^T$</p>\n",
-    "answer": "<p><strong>解</strong>：以三向量为列作行列式：</p>\n<p>$$\n\\begin{vmatrix}\n-1&2&1\\\\\n3&1&4\\\\\n1&0&1\n\\end{vmatrix}\n=-1(1-0)-2(3-4)+1(0-1)\n=-1+2-1=0.\n$$</p>\n<p>行列式为 0，三向量线性相关。</p>\n<p><strong>答案</strong>：线性相关</p>\n<p><strong>(2)</strong> $(2,3,0)^T,\\ (1,4,0)^T,\\ (0,0,2)^T$</p>\n<p><strong>解</strong>：</p>\n<p>$$\n\\begin{vmatrix}\n2&1&0\\\\\n3&4&0\\\\\n0&0&2\n\\end{vmatrix}\n=2(8-3)=10\\ne0.\n$$</p>\n<p><strong>答案</strong>：线性无关</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>（行列式判定）</p>\n",
-    "explanation": "",
+    "answer": "<p>线性相关</p>\n<p><strong>(2)</strong> $(2,3,0)^T,\\ (1,4,0)^T,\\ (0,0,2)^T$</p>\n<p><strong>解</strong>：</p>\n<p>$$\n\\begin{vmatrix}\n2&1&0\\\\\n3&4&0\\\\\n0&0&2\n\\end{vmatrix}\n=2(8-3)=10\\ne0.\n$$</p>\n<p><strong>答案</strong>：线性无关</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>（行列式判定）</p>\n",
+    "explanation": "<p>以三向量为列作行列式：</p>\n<p>$$\n\\begin{vmatrix}\n-1&2&1\\\\\n3&1&4\\\\\n1&0&1\n\\end{vmatrix}\n=-1(1-0)-2(3-4)+1(0-1)\n=-1+2-1=0.\n$$</p>\n<p>行列式为 0，三向量线性相关。</p>\n",
     "excerpt": "1 公式",
     "source": "4-2 向量的线性相关性 · 1. 判定线性相关还是无关",
     "tags": [
@@ -5060,7 +5380,7 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>$n$ 维（$n>3$）向量组 $\\alpha_1,\\alpha_2,\\alpha_3$ 线性无关的充要条件是 ______。</p>\n<p>A. $\\alpha_1,\\alpha_2,\\alpha_3$ 中任意两个向量线性无关\nB. $\\alpha_1,\\alpha_2,\\alpha_3$ 全是非零向量\nC. 存在 $n$ 维向量 $\\beta$，使得 $\\alpha_1,\\alpha_2,\\alpha_3,\\beta$ 线性相关\nD. $\\alpha_1,\\alpha_2,\\alpha_3$ 中任何一个向量都不能由其余两个向量线性表示</p>\n",
-    "answer": "<p><strong>答案</strong>：D\n<strong>为什么</strong>：D 正是「线性无关」的定义式表述；A、B 只是必要条件，C 对任何三个向量都可能成立（取 $\\beta=0$）。→ <a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a></p>\n",
+    "answer": "<p>D\n<strong>为什么</strong>：D 正是「线性无关」的定义式表述；A、B 只是必要条件，C 对任何三个向量都可能成立（取 $\\beta=0$）。→ <a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a></p>\n",
     "explanation": "",
     "excerpt": "公式 维（ 公式 ）向量组 公式 线性无关的充要条件是 。 A. 公式 中任意两个向量线性无关 B. 公式 全是非零向量 C. 存在 公式 维向量 公式 ，使得 公式 线性相关 D. 公式 中任何一个",
     "source": "4-2 向量的线性相关性 · 2. 三个向量无关的充要条件",
@@ -5080,8 +5400,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>问 $a$ 取什么值时，向量组</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}a\\\\1\\\\1\\end{pmatrix},\\quad\n\\alpha_2=\\begin{pmatrix}1\\\\a\\\\-1\\end{pmatrix},\\quad\n\\alpha_3=\\begin{pmatrix}1\\\\-1\\\\a\\end{pmatrix}\n$$</p>\n<p>线性相关？</p>\n",
-    "answer": "<p><strong>解</strong>：三向量相关 $\\iff$ 行列式为 0：</p>\n<p>$$\n\\begin{vmatrix}\na&1&1\\\\\n1&a&-1\\\\\n1&-1&a\n\\end{vmatrix}\n=a(a^2-1)-(a+1)-(1+a)\n=a^3-3a-2\n=(a-2)(a+1)^2.\n$$</p>\n<p>故 $a=2$ 或 $a=-1$。</p>\n<p><strong>答案</strong>：$a=2$ 或 $a=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$a=2$ 或 $a=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n",
+    "explanation": "<p>三向量相关 $\\iff$ 行列式为 0：</p>\n<p>$$\n\\begin{vmatrix}\na&1&1\\\\\n1&a&-1\\\\\n1&-1&a\n\\end{vmatrix}\n=a(a^2-1)-(a+1)-(1+a)\n=a^3-3a-2\n=(a-2)(a+1)^2.\n$$</p>\n<p>故 $a=2$ 或 $a=-1$。</p>\n",
     "excerpt": "问 公式 取什么值时，向量组 公式 线性相关？",
     "source": "4-2 向量的线性相关性 · 3. 含参数的相关性",
     "tags": [
@@ -5100,8 +5420,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>求向量组</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\0\\\\2\\\\1\\end{pmatrix},\\quad\n\\alpha_2=\\begin{pmatrix}1\\\\2\\\\0\\\\1\\end{pmatrix},\\quad\n\\alpha_3=\\begin{pmatrix}2\\\\1\\\\3\\\\0\\end{pmatrix},\\quad\n\\alpha_4=\\begin{pmatrix}2\\\\5\\\\-1\\\\4\\end{pmatrix},\\quad\n\\alpha_5=\\begin{pmatrix}1\\\\-1\\\\3\\\\-1\\end{pmatrix}\n$$</p>\n<p>的秩和一个最大线性无关组，并把其余向量用最大线性无关组表示。</p>\n",
-    "answer": "<p><strong>解</strong>：以 $\\alpha_1,\\dots,\\alpha_5$ 为列作矩阵，做行变换化行最简形。主元落在第 1、2、3 列，故</p>\n<p>$$\nR=3,\\qquad \\alpha_1,\\alpha_2,\\alpha_3\n$$</p>\n<p>是一个最大无关组。继续回代得</p>\n<p>$$\n\\alpha_4=\\alpha_1+3\\alpha_2-\\alpha_3,\\qquad\n\\alpha_5=-\\alpha_2+\\alpha_3.\n$$</p>\n<p><strong>答案</strong>：$R=3$；最大无关组 $\\alpha_1,\\alpha_2,\\alpha_3$；表示式如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a>（行最简形读系数）、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$R=3$；最大无关组 $\\alpha_1,\\alpha_2,\\alpha_3$；表示式如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a>（行最简形读系数）、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
+    "explanation": "<p>以 $\\alpha_1,\\dots,\\alpha_5$ 为列作矩阵，做行变换化行最简形。主元落在第 1、2、3 列，故</p>\n<p>$$\nR=3,\\qquad \\alpha_1,\\alpha_2,\\alpha_3\n$$</p>\n<p>是一个最大无关组。继续回代得</p>\n<p>$$\n\\alpha_4=\\alpha_1+3\\alpha_2-\\alpha_3,\\qquad\n\\alpha_5=-\\alpha_2+\\alpha_3.\n$$</p>\n",
     "excerpt": "求向量组 公式 的秩和一个最大线性无关组，并把其余向量用最大线性无关组表示。",
     "source": "4-3 向量组的秩 · 1. 求秩、最大无关组并表示其余向量",
     "tags": [
@@ -5120,8 +5440,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设向量组</p>\n<p>$$\n(a,3,1)^T,\\quad(1,2,1)^T,\\quad(2,3,1)^T,\\quad(2,b,3)^T\n$$</p>\n<p>的秩为 2，求 $a,b$。</p>\n",
-    "answer": "<p><strong>解</strong>：把四个向量作列，做行变换。秩为 2 说明：</p>\n<ul>\n<li>前三个向量必须线性相关（否则秩至少 3），算得 $a=2$（此时第 1、3 个向量相同）；</li>\n<li>第 4 个向量必须落在前两个向量的张成空间里，解得 $b=5$。</li>\n</ul>\n<p>验证：$a=2$ 时 $\\alpha_1=\\alpha_3=(2,3,1)^T$；$b=5$ 时</p>\n<p>$$\n(2,5,3)^T=-\\alpha_1+4\\alpha_2.\n$$</p>\n<p><strong>答案</strong>：$a=2,\\ b=5$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a></p>\n<hr>\n<h2>三、思考题</h2>\n<p>全体 $n$ 维向量所构成的向量组记为 $\\mathbb R^n$，求 $\\mathbb R^n$ 的一个最大线性无关组及 $\\mathbb R^n$ 的秩。</p>\n<p><strong>答</strong>：取标准单位向量</p>\n<p>$$\ne_1=(1,0,\\dots,0)^T,\\ \\dots,\\ e_n=(0,\\dots,0,1)^T.\n$$</p>\n<p>它们线性无关，且任意 $n$ 维向量 $x=(x_1,\\dots,x_n)^T=x_1e_1+\\cdots+x_ne_n$ 都可由它们表示，故 $\\{e_1,\\dots,e_n\\}$ 是一个最大无关组，$\\mathbb R^n$ 的秩为 $n$（即维数）。→ <a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>目标</th>\n<th>操作</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>求向量组的秩</td>\n<td>以向量为列作矩阵，行变换数非零行</td>\n</tr>\n<tr>\n<td>找最大无关组</td>\n<td>主元所在的列</td>\n</tr>\n<tr>\n<td>表示其余向量</td>\n<td>行最简形中主元列之外的分量就是系数</td>\n</tr>\n<tr>\n<td>含参数</td>\n<td>先让秩「掉下来」，再回代验证</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-2\" data-wiki=\"4-2 向量的线性相关性\">4-2 向量的线性相关性</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-4\" data-wiki=\"4-4 向量空间与线性方程组解的结构\">4-4 向量空间与线性方程组解的结构</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$a=2,\\ b=5$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a></p>\n<hr>\n",
+    "explanation": "<p>把四个向量作列，做行变换。秩为 2 说明：</p>\n<ul>\n<li>前三个向量必须线性相关（否则秩至少 3），算得 $a=2$（此时第 1、3 个向量相同）；</li>\n<li>第 4 个向量必须落在前两个向量的张成空间里，解得 $b=5$。</li>\n</ul>\n<p>验证：$a=2$ 时 $\\alpha_1=\\alpha_3=(2,3,1)^T$；$b=5$ 时</p>\n<p>$$\n(2,5,3)^T=-\\alpha_1+4\\alpha_2.\n$$</p>\n",
     "excerpt": "设向量组 公式 的秩为 2，求 公式 。",
     "source": "4-3 向量组的秩 · 2. 由秩反求参数",
     "tags": [
@@ -5140,8 +5460,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设四元非齐次线性方程组的系数矩阵的秩为 3，已知 $\\eta_1,\\eta_2,\\eta_3$ 是它的三个解向量，且</p>\n<p>$$\n\\eta_1=(2,3,4,5)^T,\\qquad\n\\eta_2+\\eta_3=(1,2,3,4)^T,\n$$</p>\n<p>求该方程组的通解。</p>\n",
-    "answer": "<p><strong>解</strong>：$n=4$，$R(A)=3$，故齐次解空间维数为 $1$。</p>\n<p>由 $A(\\eta_2+\\eta_3)=2b$，得 $\\eta_0=\\frac12(\\eta_2+\\eta_3)=\\left(\\frac12,1,\\frac32,2\\right)^T$ 也是一个特解。</p>\n<p>齐次解向量：</p>\n<p>$$\n\\eta_1-\\eta_0=\\left(\\frac32,2,\\frac52,3\\right)^T\n\\sim(3,4,5,6)^T.\n$$</p>\n<p>故通解</p>\n<p>$$\nx=\\begin{pmatrix}2\\\\3\\\\4\\\\5\\end{pmatrix}\n+c\\begin{pmatrix}3\\\\4\\\\5\\\\6\\end{pmatrix},\\qquad c\\in\\mathbb R.\n$$</p>\n<p><strong>答案</strong>：上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（非齐次通解）</p>\n",
-    "explanation": "",
+    "answer": "<p>上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（非齐次通解）</p>\n",
+    "explanation": "<p>$n=4$，$R(A)=3$，故齐次解空间维数为 $1$。</p>\n<p>由 $A(\\eta_2+\\eta_3)=2b$，得 $\\eta_0=\\frac12(\\eta_2+\\eta_3)=\\left(\\frac12,1,\\frac32,2\\right)^T$ 也是一个特解。</p>\n<p>齐次解向量：</p>\n<p>$$\n\\eta_1-\\eta_0=\\left(\\frac32,2,\\frac52,3\\right)^T\n\\sim(3,4,5,6)^T.\n$$</p>\n<p>故通解</p>\n<p>$$\nx=\\begin{pmatrix}2\\\\3\\\\4\\\\5\\end{pmatrix}\n+c\\begin{pmatrix}3\\\\4\\\\5\\\\6\\end{pmatrix},\\qquad c\\in\\mathbb R.\n$$</p>\n",
     "excerpt": "设四元非齐次线性方程组的系数矩阵的秩为 3，已知 公式 是它的三个解向量，且 公式 求该方程组的通解。",
     "source": "4-4 向量空间与线性方程组解的结构 · 2. 由几个解求通解",
     "tags": [
@@ -5160,8 +5480,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{cases}\nx_1-8x_2+10x_3+2x_4=0,\\\\\n2x_1+4x_2+5x_3-x_4=0,\\\\\n3x_1+8x_2+6x_3-2x_4=0.\n\\end{cases}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：对系数矩阵做行变换：</p>\n<p>$$\n\\begin{pmatrix}\n1&-8&10&2\\\\\n2&4&5&-1\\\\\n3&8&6&-2\n\\end{pmatrix}\n\\longrightarrow\n\\begin{pmatrix}\n1&0&4&0\\\\\n0&1&-\\frac34&-\\frac14\\\\\n0&0&0&0\n\\end{pmatrix}.\n$$</p>\n<p>$R(A)=2$，$n=4$，自由变量 $x_3,x_4$。由</p>\n<p>$$\nx_1=-4x_3,\\qquad x_2=\\frac34x_3+\\frac14x_4,\n$$</p>\n<p>取 $(x_3,x_4)=(1,0)$ 与 $(0,1)$：</p>\n<p>$$\n\\xi_1=\\begin{pmatrix}-4\\\\3/4\\\\1\\\\0\\end{pmatrix},\\qquad\n\\xi_2=\\begin{pmatrix}0\\\\1/4\\\\0\\\\1\\end{pmatrix}.\n$$</p>\n<p>为避免分数，可取</p>\n<p>$$\n\\xi_1=\\begin{pmatrix}-16\\\\3\\\\4\\\\0\\end{pmatrix},\\qquad\n\\xi_2=\\begin{pmatrix}0\\\\1\\\\0\\\\4\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$\\xi_1=(-16,3,4,0)^T$，$\\xi_2=(0,1,0,4)^T$（或等价的分数形式）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（基础解系）</p>\n",
-    "explanation": "",
+    "answer": "<p>$\\xi_1=(-16,3,4,0)^T$，$\\xi_2=(0,1,0,4)^T$（或等价的分数形式）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（基础解系）</p>\n",
+    "explanation": "<p>对系数矩阵做行变换：</p>\n<p>$$\n\\begin{pmatrix}\n1&-8&10&2\\\\\n2&4&5&-1\\\\\n3&8&6&-2\n\\end{pmatrix}\n\\longrightarrow\n\\begin{pmatrix}\n1&0&4&0\\\\\n0&1&-\\frac34&-\\frac14\\\\\n0&0&0&0\n\\end{pmatrix}.\n$$</p>\n<p>$R(A)=2$，$n=4$，自由变量 $x_3,x_4$。由</p>\n<p>$$\nx_1=-4x_3,\\qquad x_2=\\frac34x_3+\\frac14x_4,\n$$</p>\n<p>取 $(x_3,x_4)=(1,0)$ 与 $(0,1)$：</p>\n<p>$$\n\\xi_1=\\begin{pmatrix}-4\\\\3/4\\\\1\\\\0\\end{pmatrix},\\qquad\n\\xi_2=\\begin{pmatrix}0\\\\1/4\\\\0\\\\1\\end{pmatrix}.\n$$</p>\n<p>为避免分数，可取</p>\n<p>$$\n\\xi_1=\\begin{pmatrix}-16\\\\3\\\\4\\\\0\\end{pmatrix},\\qquad\n\\xi_2=\\begin{pmatrix}0\\\\1\\\\0\\\\4\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "公式",
     "source": "4-4 向量空间与线性方程组解的结构 · 4. 求齐次方程组的基础解系",
     "tags": [
@@ -5180,8 +5500,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$$\n\\begin{cases}\nx_1-5x_2+2x_3-3x_4=11,\\\\\n5x_1+3x_2+6x_3-x_4=-1,\\\\\n2x_1+4x_2+2x_3+x_4=-6.\n\\end{cases}\n$$</p>\n",
-    "answer": "<p><strong>解</strong>：对增广矩阵做行变换，得 $R(A)=R(A,b)=2$，$n=4$，故通解含 2 个自由参数。取 $x_3,x_4$ 为自由变量，回代得</p>\n<p>$$\nx=c_1\\begin{pmatrix}-9\\\\1\\\\7\\\\0\\end{pmatrix}\n+c_2\\begin{pmatrix}-1\\\\-1\\\\0\\\\2\\end{pmatrix}\n+\\begin{pmatrix}-2\\\\0\\\\0\\\\0\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（非齐次通解）</p>\n",
-    "explanation": "",
+    "answer": "<p>上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>（非齐次通解）</p>\n",
+    "explanation": "<p>对增广矩阵做行变换，得 $R(A)=R(A,b)=2$，$n=4$，故通解含 2 个自由参数。取 $x_3,x_4$ 为自由变量，回代得</p>\n<p>$$\nx=c_1\\begin{pmatrix}-9\\\\1\\\\7\\\\0\\end{pmatrix}\n+c_2\\begin{pmatrix}-1\\\\-1\\\\0\\\\2\\end{pmatrix}\n+\\begin{pmatrix}-2\\\\0\\\\0\\\\0\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "公式",
     "source": "4-4 向量空间与线性方程组解的结构 · 5. 求非齐次方程组的通解",
     "tags": [
@@ -5200,8 +5520,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知 $\\mathbb R^3$ 空间的两组基为</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}1\\\\0\\\\-1\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}1\\\\-1\\\\1\\end{pmatrix};\n$$</p>\n<p>$$\n\\beta_1=\\begin{pmatrix}1\\\\2\\\\1\\end{pmatrix},\\\n\\beta_2=\\begin{pmatrix}2\\\\3\\\\4\\end{pmatrix},\\\n\\beta_3=\\begin{pmatrix}3\\\\4\\\\3\\end{pmatrix},\n$$</p>\n<p>求由基 $\\alpha_1,\\alpha_2,\\alpha_3$ 到 $\\beta_1,\\beta_2,\\beta_3$ 的过渡矩阵。</p>\n",
-    "answer": "<p><strong>解</strong>：设 $(\\beta_1,\\beta_2,\\beta_3)=(\\alpha_1,\\alpha_2,\\alpha_3)P$，则 $P=A^{-1}B$，其中 $A,B$ 分别以 $\\alpha,\\beta$ 为列。计算得</p>\n<p>$$\nP=\\begin{pmatrix}\n2&3&4\\\\\n0&-1&0\\\\\n-1&0&-1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（过渡矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n<h2>三、思考题</h2>\n<p>设 $n$ 元非齐次线性方程组 $Ax=b$ 的全体解所构成的解集为 $S$，问向量组 $S$ 的秩是多少？</p>\n<p><strong>答</strong>：$S$ 不是向量空间，但 $S=\\eta^*+N(A)$。其中 $N(A)$ 的维数为 $n-R(A)$。$S$ 中线性无关向量的最大个数为 $n-R(A)+1$（特解加上基础解系），故「解集的秩」为 $n-R(A)+1$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>对象</th>\n<th>维数/结构</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$Ax=0$ 的解空间</td>\n<td>$n-R(A)$</td>\n</tr>\n<tr>\n<td>$Ax=0$ 的基础解系</td>\n<td>含 $n-R(A)$ 个向量</td>\n</tr>\n<tr>\n<td>$Ax=b$ 的通解</td>\n<td>特解 + 齐次通解</td>\n</tr>\n<tr>\n<td>解集的秩</td>\n<td>$n-R(A)+1$</td>\n</tr>\n<tr>\n<td>过渡矩阵</td>\n<td>$(\\beta)=(\\alpha)P$，$P=A^{-1}B$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-3\" data-wiki=\"4-3 向量组的秩\">4-3 向量组的秩</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-5\" data-wiki=\"4-5 向量组测验卷\">4-5 向量组测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
-    "explanation": "",
+    "answer": "<p>上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（过渡矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n",
+    "explanation": "<p>设 $(\\beta_1,\\beta_2,\\beta_3)=(\\alpha_1,\\alpha_2,\\alpha_3)P$，则 $P=A^{-1}B$，其中 $A,B$ 分别以 $\\alpha,\\beta$ 为列。计算得</p>\n<p>$$\nP=\\begin{pmatrix}\n2&3&4\\\\\n0&-1&0\\\\\n-1&0&-1\n\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "已知 公式 空间的两组基为 公式 公式 求由基 公式 到 公式 的过渡矩阵。",
     "source": "4-4 向量空间与线性方程组解的结构 · 6. 求过渡矩阵",
     "tags": [
@@ -5220,8 +5540,8 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>已知 $A_{m\\times n}B_{n\\times m}=E_m$，则下列说法正确的是 ______。</p>\n<p>A. 矩阵 $A$ 的行向量组必定线性相关\nB. 矩阵 $A$ 的行向量组必定线性无关\nC. 矩阵 $A$ 的列向量组必定线性相关\nD. 矩阵 $A$ 的列向量组必定线性无关</p>\n",
-    "answer": "<p><strong>解</strong>：$m=R(E_m)=R(AB)\\le R(A)\\le m$，故 $R(A)=m$。$A$ 有 $m$ 行，行秩为 $m$，故行向量组线性无关。</p>\n<p><strong>答案</strong>：B</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（$R(AB)\\le R(A)$）、<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a></p>\n",
-    "explanation": "",
+    "answer": "<p>B</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（$R(AB)\\le R(A)$）、<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a></p>\n",
+    "explanation": "<p>$m=R(E_m)=R(AB)\\le R(A)\\le m$，故 $R(A)=m$。$A$ 有 $m$ 行，行秩为 $m$，故行向量组线性无关。</p>\n",
     "excerpt": "已知 公式 ，则下列说法正确的是 。 A. 矩阵 公式 的行向量组必定线性相关 B. 矩阵 公式 的行向量组必定线性无关 C. 矩阵 公式 的列向量组必定线性相关 D. 矩阵 公式 的列向量组必定线性",
     "source": "4-5 向量组测验卷 · 1. $AB=E_m$ 的秩含义",
     "tags": [
@@ -5240,8 +5560,8 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>给定两个 $n$ 维向量组 $A:\\alpha_1,\\cdots,\\alpha_n$ 和 $B:\\beta_1,\\cdots,\\beta_n$。若存在两组不全为零的数 $\\lambda_1,\\cdots,\\lambda_n$ 和 $k_1,\\cdots,k_n$，使得</p>\n<p>$$\n(\\lambda_1+k_1)\\alpha_1+\\cdots+(\\lambda_n+k_n)\\alpha_n\n+(\\lambda_1-k_1)\\beta_1+\\cdots+(\\lambda_n-k_n)\\beta_n=0,\n$$</p>\n<p>则下面说法正确的是 ______。</p>\n<p>A. 向量组 $A$ 与向量组 $B$ 都线性相关\nB. 向量组 $A$ 与向量组 $B$ 都线性无关\nC. $\\alpha_1+\\beta_1,\\cdots,\\alpha_n+\\beta_n,\\alpha_1-\\beta_1,\\cdots,\\alpha_n-\\beta_n$ 线性相关\nD. $\\alpha_1+\\beta_1,\\cdots,\\alpha_n+\\beta_n,\\alpha_1-\\beta_1,\\cdots,\\alpha_n-\\beta_n$ 线性无关</p>\n",
-    "answer": "<p><strong>解</strong>：把已知等式按 $\\alpha_i+\\beta_i$ 与 $\\alpha_i-\\beta_i$ 重新分组：</p>\n<p>$$\n\\lambda_1(\\alpha_1+\\beta_1)+\\cdots+\\lambda_n(\\alpha_n+\\beta_n)\n+k_1(\\alpha_1-\\beta_1)+\\cdots+k_n(\\alpha_n-\\beta_n)=0.\n$$</p>\n<p>$\\lambda,k$ 不全为零，故这 $2n$ 个向量线性相关。</p>\n<p><strong>答案</strong>：C</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>（重新分组）</p>\n",
-    "explanation": "",
+    "answer": "<p>C</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>（重新分组）</p>\n",
+    "explanation": "<p>把已知等式按 $\\alpha_i+\\beta_i$ 与 $\\alpha_i-\\beta_i$ 重新分组：</p>\n<p>$$\n\\lambda_1(\\alpha_1+\\beta_1)+\\cdots+\\lambda_n(\\alpha_n+\\beta_n)\n+k_1(\\alpha_1-\\beta_1)+\\cdots+k_n(\\alpha_n-\\beta_n)=0.\n$$</p>\n<p>$\\lambda,k$ 不全为零，故这 $2n$ 个向量线性相关。</p>\n",
     "excerpt": "给定两个 公式 维向量组 公式 和 公式 。若存在两组不全为零的数 公式 和 公式 ，使得 公式 则下面说法正确的是 。 A. 向量组 公式 与向量组 公式 都线性相关 B. 向量组 公式 与向量组 ",
     "source": "4-5 向量组测验卷 · 2. 组合系数的对称构造",
     "tags": [
@@ -5260,8 +5580,8 @@ export const QUESTIONS = [
     "type": "choice",
     "difficulty": 1,
     "question": "<p>设向量组Ⅰ$:\\alpha_1,\\cdots,\\alpha_r$ 可由向量组Ⅱ$:\\beta_1,\\cdots,\\beta_s$ 线性表示，则 ______。</p>\n<p>A. 当 $r<s$ 时，必有向量组Ⅱ线性相关\nB. 当 $r>s$ 时，必有向量组Ⅱ线性相关\nC. 当 $r<s$ 时，必有向量组Ⅰ线性相关\nD. 当 $r>s$ 时，必有向量组Ⅰ线性相关</p>\n",
-    "answer": "<p><strong>解</strong>：Ⅰ 可由 Ⅱ 表示，则 $R(Ⅰ)\\le R(Ⅱ)\\le s$。若 $r>s$，则 $R(Ⅰ)\\le s<r$，故Ⅰ线性相关。</p>\n<p><strong>答案</strong>：D</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a>（表示与秩）</p>\n",
-    "explanation": "",
+    "answer": "<p>D</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a>（表示与秩）</p>\n",
+    "explanation": "<p>Ⅰ 可由 Ⅱ 表示，则 $R(Ⅰ)\\le R(Ⅱ)\\le s$。若 $r>s$，则 $R(Ⅰ)\\le s<r$，故Ⅰ线性相关。</p>\n",
     "excerpt": "设向量组Ⅰ 公式 可由向量组Ⅱ 公式 线性表示，则 。 A. 当 公式 时，必有向量组Ⅱ线性相关 B. 当 公式 时，必有向量组Ⅱ线性相关 C. 当 公式 时，必有向量组Ⅰ线性相关 D. 当 公式 时",
     "source": "4-5 向量组测验卷 · 3. 表示与个数",
     "tags": [
@@ -5280,7 +5600,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>设 $A$ 是秩为 $r$ 的 $m\\times n$ 矩阵，$B$ 是 $n\\times p$ 矩阵，且 $AB=O$，则 $B$ 的秩的取值范围是 ______。</p>\n",
-    "answer": "<p><strong>答案</strong>：$0\\le R(B)\\le n-r$\n<strong>为什么</strong>：$B$ 的每一列都是 $Ax=0$ 的解，解空间维数为 $n-r$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
+    "answer": "<p>$0\\le R(B)\\le n-r$\n<strong>为什么</strong>：$B$ 的每一列都是 $Ax=0$ 的解，解空间维数为 $n-r$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
     "explanation": "",
     "excerpt": "设 公式 是秩为 公式 的 公式 矩阵， 公式 是 公式 矩阵，且 公式 ，则 公式 的秩的取值范围是 。",
     "source": "4-5 向量组测验卷 · 4. $AB=O$ 时 $B$ 的秩",
@@ -5300,7 +5620,7 @@ export const QUESTIONS = [
     "type": "fill",
     "difficulty": 1,
     "question": "<p>已知 $R(A)=r$，则 $n$ 元非齐次线性方程组 $Ax=b$ 最多有 ______ 个线性无关的解。</p>\n",
-    "answer": "<p><strong>答案</strong>：$n-r+1$。</p>\n",
+    "answer": "<p>$n-r+1$。</p>\n",
     "explanation": "",
     "excerpt": "已知 公式 ，则 公式 元非齐次线性方程组 公式 最多有 个线性无关的解。",
     "source": "4-5 向量组测验卷 · 5. 非齐次解的最大无关组",
@@ -5320,7 +5640,7 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p><strong>(1)</strong> 六元线性方程组 $Ax=b$ 有解，且对应的齐次线性方程组 $Ax=0$ 的基础解系由四个解向量组成，则 $R(A)=4$。（ ）</p>\n",
-    "answer": "<p><strong>答案</strong>：错。$n-r=4$，$n=6$，故 $R(A)=2$。</p>\n<p><strong>(2)</strong> 若向量组 $\\alpha_1,\\cdots,\\alpha_s$ 线性无关，则对任一组不全为零的数 $k_1,\\cdots,k_s$，都有 $k_1\\alpha_1+\\cdots+k_s\\alpha_s\\ne0$。（ ）</p>\n<p><strong>答案</strong>：对。这正是线性无关的定义。</p>\n<hr>\n<h2>二、解答与证明</h2>\n",
+    "answer": "<p>错。$n-r=4$，$n=6$，故 $R(A)=2$。</p>\n<p><strong>(2)</strong> 若向量组 $\\alpha_1,\\cdots,\\alpha_s$ 线性无关，则对任一组不全为零的数 $k_1,\\cdots,k_s$，都有 $k_1\\alpha_1+\\cdots+k_s\\alpha_s\\ne0$。（ ）</p>\n<p><strong>答案</strong>：对。这正是线性无关的定义。</p>\n<hr>\n",
     "explanation": "",
     "excerpt": "1 六元线性方程组 公式 有解，且对应的齐次线性方程组 公式 的基础解系由四个解向量组成，则 公式 。（ ）",
     "source": "4-5 向量组测验卷 · 6. 判断题",
@@ -5340,8 +5660,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $A$ 为 $4\\times5$ 矩阵，$B$ 为 $5\\times5$ 矩阵，$R(A)=2$，$B$ 的列向量为 $Ax=0$ 的解，求 $R(B)$ 的最大值。</p>\n",
-    "answer": "<p><strong>解</strong>：$Ax=0$ 的解空间维数为 $5-2=3$。$B$ 的 5 个列都在这个 3 维空间里，故 $R(B)\\le3$；取 $B$ 的列为该空间的基（其余列补 0），可达到 3。</p>\n<p><strong>答案</strong>：$3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
+    "explanation": "<p>$Ax=0$ 的解空间维数为 $5-2=3$。$B$ 的 5 个列都在这个 3 维空间里，故 $R(B)\\le3$；取 $B$ 的列为该空间的基（其余列补 0），可达到 3。</p>\n",
     "excerpt": "设 公式 为 公式 矩阵， 公式 为 公式 矩阵， 公式 ， 公式 的列向量为 公式 的解，求 公式 的最大值。",
     "source": "4-5 向量组测验卷 · 8. 解空间里的向量组",
     "tags": [
@@ -5360,8 +5680,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>问 $k$ 为何值时，线性方程组</p>\n<p>$$\n\\begin{cases}\nx_1+2x_2+kx_3=1,\\\\\n2x_1+kx_2+8x_3=3\n\\end{cases}\n$$</p>\n<p>有解？并求出通解。</p>\n",
-    "answer": "<p><strong>解</strong>：对增广矩阵做行变换：</p>\n<p>$$\n\\left(\\begin{array}{ccc|c}\n1&2&k&1\\\\\n2&k&8&3\n\\end{array}\\right)\n\\longrightarrow\n\\left(\\begin{array}{ccc|c}\n1&2&k&1\\\\\n0&k-4&8-2k&1\n\\end{array}\\right).\n$$</p>\n<p>当 $k\\ne4$ 时，$R(A)=R(A,b)=2<3$，有无穷多解。取 $x_3=t$：</p>\n<p>$$\nx_2=\\frac{1-(8-2k)t}{k-4}=\\frac1{k-4}+2t,\n$$</p>\n<p>$$\nx_1=1-2x_2-kt=\\frac{k-6}{k-4}-(k+4)t.\n$$</p>\n<p>故</p>\n<p>$$\nx=\\begin{pmatrix}\\frac{k-6}{k-4}\\\\[2pt]\\frac1{k-4}\\\\[2pt]0\\end{pmatrix}\n+t\\begin{pmatrix}-(k+4)\\\\2\\\\1\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$k\\ne4$；通解如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$k\\ne4$；通解如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a>（含参数）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
+    "explanation": "<p>对增广矩阵做行变换：</p>\n<p>$$\n\\left(\\begin{array}{ccc|c}\n1&2&k&1\\\\\n2&k&8&3\n\\end{array}\\right)\n\\longrightarrow\n\\left(\\begin{array}{ccc|c}\n1&2&k&1\\\\\n0&k-4&8-2k&1\n\\end{array}\\right).\n$$</p>\n<p>当 $k\\ne4$ 时，$R(A)=R(A,b)=2<3$，有无穷多解。取 $x_3=t$：</p>\n<p>$$\nx_2=\\frac{1-(8-2k)t}{k-4}=\\frac1{k-4}+2t,\n$$</p>\n<p>$$\nx_1=1-2x_2-kt=\\frac{k-6}{k-4}-(k+4)t.\n$$</p>\n<p>故</p>\n<p>$$\nx=\\begin{pmatrix}\\frac{k-6}{k-4}\\\\[2pt]\\frac1{k-4}\\\\[2pt]0\\end{pmatrix}\n+t\\begin{pmatrix}-(k+4)\\\\2\\\\1\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "问 公式 为何值时，线性方程组 公式 有解？并求出通解。",
     "source": "4-5 向量组测验卷 · 9. 含参数方程组的解",
     "tags": [
@@ -5380,8 +5700,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $\\alpha_1,\\alpha_2,\\cdots,\\alpha_s$ 为齐次线性方程组 $Ax=0$ 的一个基础解系，且</p>\n<p>$$\n\\beta_1=k\\alpha_1+l\\alpha_2,\\quad\n\\beta_2=k\\alpha_2+l\\alpha_3,\\quad\\cdots,\\quad\n\\beta_s=k\\alpha_s+l\\alpha_1,\n$$</p>\n<p>其中 $k,l$ 为实数。问 $k,l$ 满足什么关系时，$\\beta_1,\\beta_2,\\cdots,\\beta_s$ 也是 $Ax=0$ 的一个基础解系。</p>\n",
-    "answer": "<p><strong>解</strong>：$\\beta$ 组是 $\\alpha$ 组的循环线性组合，矩阵为</p>\n<p>$$\nC=\\begin{pmatrix}\nk&0&\\cdots&0&l\\\\\nl&k&\\cdots&0&0\\\\\n0&l&\\cdots&0&0\\\\\n\\vdots&&\\ddots&&\\vdots\\\\\n0&0&\\cdots&l&k\n\\end{pmatrix}.\n$$</p>\n<p>$\\beta$ 仍是基础解系 $\\iff C$ 可逆。$C$ 是循环矩阵，特征值为 $k+l\\omega^j$（$\\omega=e^{2\\pi i/s}$），故</p>\n<p>$$\n|C|=k^s+(-1)^{s+1}l^s.\n$$</p>\n<p><strong>答案</strong>：$k^s+(-1)^{s+1}l^s\\ne0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（循环行列式）</p>\n",
-    "explanation": "",
+    "answer": "<p>$k^s+(-1)^{s+1}l^s\\ne0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（循环行列式）</p>\n",
+    "explanation": "<p>$\\beta$ 组是 $\\alpha$ 组的循环线性组合，矩阵为</p>\n<p>$$\nC=\\begin{pmatrix}\nk&0&\\cdots&0&l\\\\\nl&k&\\cdots&0&0\\\\\n0&l&\\cdots&0&0\\\\\n\\vdots&&\\ddots&&\\vdots\\\\\n0&0&\\cdots&l&k\n\\end{pmatrix}.\n$$</p>\n<p>$\\beta$ 仍是基础解系 $\\iff C$ 可逆。$C$ 是循环矩阵，特征值为 $k+l\\omega^j$（$\\omega=e^{2\\pi i/s}$），故</p>\n<p>$$\n|C|=k^s+(-1)^{s+1}l^s.\n$$</p>\n",
     "excerpt": "设 公式 为齐次线性方程组 公式 的一个基础解系，且 公式 其中 公式 为实数。问 公式 满足什么关系时， 公式 也是 公式 的一个基础解系。",
     "source": "4-5 向量组测验卷 · 10. 循环组合仍是基的条件",
     "tags": [
@@ -5400,8 +5720,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>已知 3 阶矩阵 $A$ 与 3 维列向量 $x$ 满足 $A^3x=3Ax-A^2x$，且向量组 $x,Ax,A^2x$ 线性无关。</p>\n<p>(1) 记 $P=(x,Ax,A^2x)$，求 3 阶矩阵 $B$，使得 $AP=PB$；</p>\n<p>(2) 求 $|A|$。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 由 $A^3x=3Ax-A^2x$，把 $AP$ 的每一列用 $P$ 的列表示：</p>\n<p>$$\nAx=0\\cdot x+1\\cdot Ax+0\\cdot A^2x,\n$$</p>\n<p>$$\nA^2x=0\\cdot x+0\\cdot Ax+1\\cdot A^2x,\n$$</p>\n<p>$$\nA^3x=0\\cdot x+3\\cdot Ax-1\\cdot A^2x.\n$$</p>\n<p>故</p>\n<p>$$\nB=\\begin{pmatrix}0&0&0\\\\1&0&3\\\\0&1&-1\\end{pmatrix}.\n$$</p>\n<p>(2) $A$ 与 $B$ 相似（$P$ 可逆），$|A|=|B|=0$（第一列全零）。</p>\n<p><strong>答案</strong>：$B$ 如上；$|A|=0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$B$ 如上；$|A|=0$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n",
+    "explanation": "<p>(1) 由 $A^3x=3Ax-A^2x$，把 $AP$ 的每一列用 $P$ 的列表示：</p>\n<p>$$\nAx=0\\cdot x+1\\cdot Ax+0\\cdot A^2x,\n$$</p>\n<p>$$\nA^2x=0\\cdot x+0\\cdot Ax+1\\cdot A^2x,\n$$</p>\n<p>$$\nA^3x=0\\cdot x+3\\cdot Ax-1\\cdot A^2x.\n$$</p>\n<p>故</p>\n<p>$$\nB=\\begin{pmatrix}0&0&0\\\\1&0&3\\\\0&1&-1\\end{pmatrix}.\n$$</p>\n<p>(2) $A$ 与 $B$ 相似（$P$ 可逆），$|A|=|B|=0$（第一列全零）。</p>\n",
     "excerpt": "已知 3 阶矩阵 公式 与 3 维列向量 公式 满足 公式 ，且向量组 公式 线性无关。 1 记 公式 ，求 3 阶矩阵 公式 ，使得 公式 ； 2 求 公式 。",
     "source": "4-5 向量组测验卷 · 12. 由 $A^3x$ 的关系求矩阵与行列式",
     "tags": [
@@ -5420,8 +5740,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>$n$ 阶矩阵 $A$ 的各行元素之和均为零，且 $R(A)=n-1$，求线性方程组 $Ax=0$ 的通解。</p>\n",
-    "answer": "<p><strong>解</strong>：行和为零说明 $A(1,1,\\dots,1)^T=0$，故 $(1,\\dots,1)^T$ 是解。$R(A)=n-1$，解空间维数为 1，故通解</p>\n<p>$$\nx=c(1,1,\\dots,1)^T.\n$$</p>\n<p><strong>答案</strong>：$x=c(1,\\dots,1)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$x=c(1,\\dots,1)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
+    "explanation": "<p>行和为零说明 $A(1,1,\\dots,1)^T=0$，故 $(1,\\dots,1)^T$ 是解。$R(A)=n-1$，解空间维数为 1，故通解</p>\n<p>$$\nx=c(1,1,\\dots,1)^T.\n$$</p>\n",
     "excerpt": "公式 阶矩阵 公式 的各行元素之和均为零，且 公式 ，求线性方程组 公式 的通解。",
     "source": "4-5 向量组测验卷 · 16. 行和为 0 的矩阵的零空间",
     "tags": [
@@ -5440,8 +5760,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $A$ 为 $n$ 阶不可逆方阵，已知伴随矩阵 $A^*\\ne O$，求 $Ax=0$ 的通解。</p>\n",
-    "answer": "<p><strong>解</strong>：$A$ 不可逆 $\\Rightarrow |A|=0\\Rightarrow AA^*=|A|E=O$。$A^*\\ne O$，取 $A^*$ 的一个非零列 $\\alpha$，则 $A\\alpha=0$，即 $\\alpha$ 是 $Ax=0$ 的非零解。又 $R(A)\\ge n-1$（否则 $A^*=O$），故解空间维数为 1，通解</p>\n<p>$$\nx=c\\alpha.\n$$</p>\n<p><strong>答案</strong>：$x=c\\alpha$，$\\alpha$ 为 $A^*$ 的任一非零列</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$x=c\\alpha$，$\\alpha$ 为 $A^*$ 的任一非零列</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
+    "explanation": "<p>$A$ 不可逆 $\\Rightarrow |A|=0\\Rightarrow AA^*=|A|E=O$。$A^*\\ne O$，取 $A^*$ 的一个非零列 $\\alpha$，则 $A\\alpha=0$，即 $\\alpha$ 是 $Ax=0$ 的非零解。又 $R(A)\\ge n-1$（否则 $A^*=O$），故解空间维数为 1，通解</p>\n<p>$$\nx=c\\alpha.\n$$</p>\n",
     "excerpt": "设 公式 为 公式 阶不可逆方阵，已知伴随矩阵 公式 ，求 公式 的通解。",
     "source": "4-5 向量组测验卷 · 17. 不可逆矩阵的零空间",
     "tags": [
@@ -5460,8 +5780,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设 $A$ 为 $n$ 阶方阵（$n\\ge2$），$A^*\\ne O$ 是 $A$ 的伴随矩阵。如果非齐次线性方程组 $Ax=b$ 与齐次线性方程组 $A^*x=0$ 都有非零解，求非齐次线性方程组 $Ax=b$ 的解向量组的秩。</p>\n",
-    "answer": "<p><strong>解</strong>：$A^*\\ne O$ 且 $A^*x=0$ 有非零解 $\\Rightarrow R(A^*)=1\\Rightarrow R(A)=n-1$。故 $Ax=0$ 的解空间维数为 1，$Ax=b$ 的解集秩为</p>\n<p>$$\nn-R(A)+1=1+1=2.\n$$</p>\n<p><strong>答案</strong>：$2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（秩的三种情形）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n<h2>四、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>$R(AB)\\le R(A)$，$AB=E$ 逼出满行秩</td>\n</tr>\n<tr>\n<td>2</td>\n<td>按 $\\alpha\\pm\\beta$ 重新分组</td>\n</tr>\n<tr>\n<td>3</td>\n<td>表示的秩不等式</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$B$ 的列在 $N(A)$ 中</td>\n</tr>\n<tr>\n<td>5</td>\n<td>特解 + 基础解系</td>\n</tr>\n<tr>\n<td>6</td>\n<td>$n-r=4$ 不是 $r=4$</td>\n</tr>\n<tr>\n<td>7</td>\n<td>秩夹逼 + 反证</td>\n</tr>\n<tr>\n<td>8</td>\n<td>解空间维数 3</td>\n</tr>\n<tr>\n<td>9</td>\n<td>先看 $k-4$ 是否为零</td>\n</tr>\n<tr>\n<td>10</td>\n<td>循环矩阵行列式</td>\n</tr>\n<tr>\n<td>11</td>\n<td>差向量构成 $N(A)$ 的基</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-4\" data-wiki=\"4-4 向量空间与线性方程组解的结构\">4-4 向量空间与线性方程组解的结构</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-1\" data-wiki=\"5-1 向量的内积与正交\">5-1 向量的内积与正交</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
-    "explanation": "",
+    "answer": "<p>$2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（秩的三种情形）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n",
+    "explanation": "<p>$A^*\\ne O$ 且 $A^*x=0$ 有非零解 $\\Rightarrow R(A^*)=1\\Rightarrow R(A)=n-1$。故 $Ax=0$ 的解空间维数为 1，$Ax=b$ 的解集秩为</p>\n<p>$$\nn-R(A)+1=1+1=2.\n$$</p>\n",
     "excerpt": "设 公式 为 公式 阶方阵（ 公式 ）， 公式 是 公式 的伴随矩阵。如果非齐次线性方程组 公式 与齐次线性方程组 公式 都有非零解，求非齐次线性方程组 公式 的解向量组的秩。",
     "source": "4-5 向量组测验卷 · 18. 解向量组的秩",
     "tags": [
@@ -5469,60 +5789,160 @@ export const QUESTIONS = [
     ]
   },
   {
-    "id": "q-0166",
+    "id": "q-0180",
     "chapter": "ch4",
     "section": "",
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
-    "order": 166,
+    "order": 180,
+    "title": "4-1（判断线性相关）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>判断 $\\alpha_1=(1,2,3)^T$，$\\alpha_2=(2,4,6)^T$，$\\alpha_3=(1,0,1)^T$ 的线性相关性。</p>\n",
+    "answer": "<p><strong>思路</strong>：先看有没有成比例的向量。</p>\n<p><strong>解</strong>：$\\alpha_2=2\\alpha_1$，故向量组线性<strong>相关</strong>。</p>\n<p>严格写：存在不全为零的系数 $(-2,1,0)$ 使 $-2\\alpha_1+\\alpha_2+0\\cdot\\alpha_3=0$。</p>\n<p>又 $\\alpha_1,\\alpha_3$ 不成比例（无关），故 $R=2<3$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>（判据 ③：秩小于个数）</p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "判断 公式 ， 公式 ， 公式 的线性相关性。",
+    "source": "第4章 自编习题 · 4-1（判断线性相关）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0181",
+    "chapter": "ch4",
+    "section": "",
+    "bookSection": "自编-ch4",
+    "sectionTitle": "第4章 自编习题",
+    "kind": "self",
+    "order": 181,
+    "title": "4-2（求极大无关组并表示其余向量）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求 $\\alpha_1=(1,0,1)^T$，$\\alpha_2=(0,1,1)^T$，$\\alpha_3=(1,1,2)^T$，$\\alpha_4=(1,2,3)^T$ 的一个极大无关组，并把其余向量用它表示。</p>\n",
+    "answer": "<p><strong>思路</strong>：竖排成矩阵，行变换到行最简形，看主元列。</p>\n<p><strong>解</strong>：</p>\n<p>$$\nA=\\begin{pmatrix}1&0&1&1\\\\0&1&1&2\\\\1&1&2&3\\end{pmatrix}\\to\\begin{pmatrix}1&0&1&1\\\\0&1&1&2\\\\0&0&0&0\\end{pmatrix}\n$$</p>\n<p>$R(A)=2$，主元在第 1、2 列，故 $\\{\\alpha_1,\\alpha_2\\}$ 是极大无关组。</p>\n<p>从行最简形读：第 3 列 $=(1,1,0)^T$，第 4 列 $=(1,2,0)^T$，故</p>\n<p>$$\n\\alpha_3=\\alpha_1+\\alpha_2,\\qquad \\alpha_4=\\alpha_1+2\\alpha_2\n$$</p>\n<p><strong>验算</strong>：$(1,0,1)+(0,1,1)=(1,1,2)$ ✓；$(1,0,1)+2(0,1,1)=(1,2,3)$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "求 公式 ， 公式 ， 公式 ， 公式 的一个极大无关组，并把其余向量用它表示。",
+    "source": "第4章 自编习题 · 4-2（求极大无关组并表示其余向量）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0182",
+    "chapter": "ch4",
+    "section": "",
+    "bookSection": "自编-ch4",
+    "sectionTitle": "第4章 自编习题",
+    "kind": "self",
+    "order": 182,
+    "title": "4-3（含参数判断相关）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>$\\alpha_1=(1,0,1)^T$，$\\alpha_2=(2,1,3)^T$，$\\alpha_3=(1,1,a)^T$，问 $a$ 为何值时线性相关。</p>\n",
+    "answer": "<p><strong>思路</strong>：三个三维向量，用行列式。</p>\n<p><strong>解</strong>：</p>\n<p>$$\n\\begin{vmatrix}1&0&1\\\\2&1&3\\\\1&1&a\\end{vmatrix}=1(a-3)-0+1(2-1)=a-2\n$$</p>\n<p>相关 $\\iff a=2$。</p>\n<p><strong>验算</strong>：$a=2$ 时 $\\alpha_3=(1,1,2)=\\alpha_2-\\alpha_1$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-007\" data-wiki=\"行列式按行列展开\">行列式按行列展开</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "公式 ， 公式 ， 公式 ，问 公式 为何值时线性相关。",
+    "source": "第4章 自编习题 · 4-3（含参数判断相关）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0183",
+    "chapter": "ch4",
+    "section": "",
+    "bookSection": "自编-ch4",
+    "sectionTitle": "第4章 自编习题",
+    "kind": "self",
+    "order": 183,
     "title": "4-4（证明无关）",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p><strong>证明</strong>：设 $k_1(\\alpha_1+\\alpha_2)+k_2(\\alpha_1-\\alpha_2)=0$，整理：</p>\n<p>$$\n(k_1+k_2)\\alpha_1+(k_1-k_2)\\alpha_2=0\n$$</p>\n<p>由 $\\alpha_1,\\alpha_2$ 无关，得</p>\n<p>$$\n\\begin{cases}k_1+k_2=0\\\\ k_1-k_2=0\\end{cases}\n$$</p>\n<p>系数行列式 $\\begin{vmatrix}1&1\\\\1&-1\\end{vmatrix}=-2\\ne0$，只有零解 $k_1=k_2=0$。故两向量线性无关。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>（证明套路：设组合为零）</p>\n<hr>\n",
-    "answer": "<p>见解析。</p>\n",
+    "question": "<p>设 $\\alpha_1,\\alpha_2$ 线性无关，证明 $\\alpha_1+\\alpha_2$ 与 $\\alpha_1-\\alpha_2$ 线性无关。</p>\n",
+    "answer": "<p>设 $k_1(\\alpha_1+\\alpha_2)+k_2(\\alpha_1-\\alpha_2)=0$，整理：</p>\n<p>$$\n(k_1+k_2)\\alpha_1+(k_1-k_2)\\alpha_2=0\n$$</p>\n<p>由 $\\alpha_1,\\alpha_2$ 无关，得</p>\n<p>$$\n\\begin{cases}k_1+k_2=0\\\\ k_1-k_2=0\\end{cases}\n$$</p>\n<p>系数行列式 $\\begin{vmatrix}1&1\\\\1&-1\\end{vmatrix}=-2\\ne0$，只有零解 $k_1=k_2=0$。故两向量线性无关。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a>（证明套路：设组合为零）</p>\n<hr>\n",
     "explanation": "",
-    "excerpt": "证明 ：设 公式 ，整理： 公式 由 公式 无关，得 公式 系数行列式 公式 ，只有零解 公式 。故两向量线性无关。 公式 考点 ： 线性相关与线性无关 （证明套路：设组合为零） ---",
+    "excerpt": "设 公式 线性无关，证明 公式 与 公式 线性无关。",
     "source": "第4章 自编习题 · 4-4（证明无关）",
     "tags": [
       "习题"
     ]
   },
   {
-    "id": "q-0167",
+    "id": "q-0184",
     "chapter": "ch4",
     "section": "",
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
-    "order": 167,
+    "order": 184,
+    "title": "4-5（解的结构：用已知解写通解）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>设 $A$ 为 $3\\times4$ 矩阵，$R(A)=2$，$\\eta_1=(1,0,0,0)^T$、$\\eta_2=(2,1,0,0)^T$、$\\eta_3=(1,0,1,0)^T$ 都是 $Ax=b$ 的解，求 $Ax=b$ 的通解。</p>\n",
+    "answer": "<p><strong>思路</strong>：非齐次解之差是齐次解；再数个数（$n-r=4-2=2$）。</p>\n<p><strong>解</strong>：取齐次解</p>\n<p>$$\n\\xi_1=\\eta_2-\\eta_1=(1,1,0,0)^T,\\qquad \\xi_2=\\eta_3-\\eta_1=(0,0,1,0)^T\n$$</p>\n<p>两者不成比例，线性无关，个数恰为 $n-R(A)=2$，故构成基础解系。</p>\n<p><strong>通解</strong>：</p>\n<p>$$\nx=\\begin{pmatrix}1\\\\0\\\\0\\\\0\\end{pmatrix}+c_1\\begin{pmatrix}1\\\\1\\\\0\\\\0\\end{pmatrix}+c_2\\begin{pmatrix}0\\\\0\\\\1\\\\0\\end{pmatrix}\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-020\" data-wiki=\"线性方程组的解\">线性方程组的解</a></p>\n<div class=\"callout callout--green\"><div><strong>这类题的关键</strong><div><p><strong>不用解方程</strong>，只要「凑出 $n-r$ 个无关的齐次解」，再配一个特解。</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "设 公式 为 公式 矩阵， 公式 ， 公式 、 公式 、 公式 都是 公式 的解，求 公式 的通解。",
+    "source": "第4章 自编习题 · 4-5（解的结构：用已知解写通解）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0185",
+    "chapter": "ch4",
+    "section": "",
+    "bookSection": "自编-ch4",
+    "sectionTitle": "第4章 自编习题",
+    "kind": "self",
+    "order": 185,
     "title": "4-6（等价向量组的秩）",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p><strong>证明</strong>：由等价定义，$B$ 能由 $A$ 线性表示，由定理 1 得 $R(B)\\le R(A)$；\n同理 $A$ 能由 $B$ 表示，得 $R(A)\\le R(B)$。</p>\n<p>两式合起来 $R(A)=R(B)$。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a>（定理 1、2）、<a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a></p>\n<hr>\n",
-    "answer": "<p>见解析。</p>\n",
+    "question": "<p>证明：若向量组 $A$ 与 $B$ 等价，则 $R(A)=R(B)$。</p>\n",
+    "answer": "<p>由等价定义，$B$ 能由 $A$ 线性表示，由定理 1 得 $R(B)\\le R(A)$；\n同理 $A$ 能由 $B$ 表示，得 $R(A)\\le R(B)$。</p>\n<p>两式合起来 $R(A)=R(B)$。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a>（定理 1、2）、<a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a></p>\n<hr>\n",
     "explanation": "",
-    "excerpt": "证明 ：由等价定义， 公式 能由 公式 线性表示，由定理 1 得 公式 ； 同理 公式 能由 公式 表示，得 公式 。 两式合起来 公式 。 公式 考点 ： 极大无关组与向量组的秩 （定理 1、2）、",
+    "excerpt": "证明：若向量组 公式 与 公式 等价，则 公式 。",
     "source": "第4章 自编习题 · 4-6（等价向量组的秩）",
     "tags": [
       "习题"
     ]
   },
   {
-    "id": "q-0168",
+    "id": "q-0186",
     "chapter": "ch4",
     "section": "",
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
-    "order": 168,
+    "order": 186,
+    "title": "4-7（生成空间的基与维数）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求 $L(\\alpha_1,\\alpha_2,\\alpha_3)$ 的一组基与维数，其中 $\\alpha_1=(1,1,0)^T$，$\\alpha_2=(0,1,1)^T$，$\\alpha_3=(1,2,1)^T$。</p>\n",
+    "answer": "<p>基可取 $\\{\\alpha_1,\\alpha_2\\}$，$\\dim L=2$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n<hr>\n",
+    "explanation": "<p><strong>思路</strong>：生成空间的维数 = 向量组的秩。</p>\n<p><strong>解</strong>：$\\alpha_3=\\alpha_1+\\alpha_2$，故 $R(\\alpha_1,\\alpha_2,\\alpha_3)=2$。</p>\n",
+    "excerpt": "求 公式 的一组基与维数，其中 公式 ， 公式 ， 公式 。",
+    "source": "第4章 自编习题 · 4-7（生成空间的基与维数）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0187",
+    "chapter": "ch4",
+    "section": "",
+    "bookSection": "自编-ch4",
+    "sectionTitle": "第4章 自编习题",
+    "kind": "self",
+    "order": 187,
     "title": "4-8（表示唯一 ⇒ 无关）",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p><strong>证明（反证）</strong>：若 $\\alpha_1,\\dots,\\alpha_s$ 线性相关，则存在不全为零的 $l_1,\\dots,l_s$ 使</p>\n<p>$$\nl_1\\alpha_1+\\cdots+l_s\\alpha_s=0\n$$</p>\n<p>设 $\\beta=k_1\\alpha_1+\\cdots+k_s\\alpha_s$，则</p>\n<p>$$\n\\beta=(k_1+l_1)\\alpha_1+\\cdots+(k_s+l_s)\\alpha_s\n$$</p>\n<p>由于 $l_i$ 不全为零，这组系数与 $(k_1,\\dots,k_s)$ <strong>不同</strong>，得到两种不同的表示法，与「唯一」矛盾。</p>\n<p>故 $\\alpha_1,\\dots,\\alpha_s$ 线性无关。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a></p>\n<hr>\n",
-    "answer": "<p>见解析。</p>\n",
+    "question": "<p>设 $\\beta$ 可由 $\\alpha_1,\\dots,\\alpha_s$ 线性表示，且<strong>表示法唯一</strong>，证明 $\\alpha_1,\\dots,\\alpha_s$ 线性无关。</p>\n",
+    "answer": "<p>（反证）：若 $\\alpha_1,\\dots,\\alpha_s$ 线性相关，则存在不全为零的 $l_1,\\dots,l_s$ 使</p>\n<p>$$\nl_1\\alpha_1+\\cdots+l_s\\alpha_s=0\n$$</p>\n<p>设 $\\beta=k_1\\alpha_1+\\cdots+k_s\\alpha_s$，则</p>\n<p>$$\n\\beta=(k_1+l_1)\\alpha_1+\\cdots+(k_s+l_s)\\alpha_s\n$$</p>\n<p>由于 $l_i$ 不全为零，这组系数与 $(k_1,\\dots,k_s)$ <strong>不同</strong>，得到两种不同的表示法，与「唯一」矛盾。</p>\n<p>故 $\\alpha_1,\\dots,\\alpha_s$ 线性无关。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-025\" data-wiki=\"线性相关与线性无关\">线性相关与线性无关</a></p>\n<hr>\n",
     "explanation": "",
-    "excerpt": "证明（反证） ：若 公式 线性相关，则存在不全为零的 公式 使 公式 设 公式 ，则 公式 由于 公式 不全为零，这组系数与 公式 不同 ，得到两种不同的表示法，与「唯一」矛盾。 故 公式 线性无关。",
+    "excerpt": "设 公式 可由 公式 线性表示，且 表示法唯一 ，证明 公式 线性无关。",
     "source": "第4章 自编习题 · 4-8（表示唯一 ⇒ 无关）",
     "tags": [
       "习题"
@@ -5540,8 +5960,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>设</p>\n<p>$$\n\\alpha=\\begin{pmatrix}1\\\\0\\\\-2\\end{pmatrix},\\qquad\n\\beta=\\begin{pmatrix}-4\\\\2\\\\3\\end{pmatrix},\n$$</p>\n<p>$\\gamma$ 与 $\\alpha$ 正交，且 $\\beta=\\lambda\\alpha+\\gamma$，求 $\\lambda$ 和 $\\gamma$。</p>\n",
-    "answer": "<p><strong>解</strong>：由 $\\gamma=\\beta-\\lambda\\alpha$ 与 $\\alpha$ 正交：</p>\n<p>$$\n(\\beta-\\lambda\\alpha,\\alpha)=0\n\\Longrightarrow \\lambda=\\frac{(\\beta,\\alpha)}{(\\alpha,\\alpha)}.\n$$</p>\n<p>$$\n(\\beta,\\alpha)=-4+0-6=-10,\\qquad\n(\\alpha,\\alpha)=1+0+4=5,\n$$</p>\n<p>故 $\\lambda=-2$。于是</p>\n<p>$$\n\\gamma=\\beta+2\\alpha\n=\\begin{pmatrix}-4\\\\2\\\\3\\end{pmatrix}\n+\\begin{pmatrix}2\\\\0\\\\-4\\end{pmatrix}\n=\\begin{pmatrix}-2\\\\2\\\\-1\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$\\lambda=-2$，$\\gamma=(-2,2,-1)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（正交分解/投影）</p>\n",
-    "explanation": "",
+    "answer": "<p>$\\lambda=-2$，$\\gamma=(-2,2,-1)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（正交分解/投影）</p>\n",
+    "explanation": "<p>由 $\\gamma=\\beta-\\lambda\\alpha$ 与 $\\alpha$ 正交：</p>\n<p>$$\n(\\beta-\\lambda\\alpha,\\alpha)=0\n\\Longrightarrow \\lambda=\\frac{(\\beta,\\alpha)}{(\\alpha,\\alpha)}.\n$$</p>\n<p>$$\n(\\beta,\\alpha)=-4+0-6=-10,\\qquad\n(\\alpha,\\alpha)=1+0+4=5,\n$$</p>\n<p>故 $\\lambda=-2$。于是</p>\n<p>$$\n\\gamma=\\beta+2\\alpha\n=\\begin{pmatrix}-4\\\\2\\\\3\\end{pmatrix}\n+\\begin{pmatrix}2\\\\0\\\\-4\\end{pmatrix}\n=\\begin{pmatrix}-2\\\\2\\\\-1\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "设 公式 公式 与 公式 正交，且 公式 ，求 公式 和 公式 。",
     "source": "5-1 向量的内积与正交 · 1. 正交分解求参数",
     "tags": [
@@ -5560,8 +5980,8 @@ export const QUESTIONS = [
     "type": "calc",
     "difficulty": 2,
     "question": "<p>判断矩阵</p>\n<p>$$\n\\begin{pmatrix}\n1&-\\frac12&\\frac13\\\\[3pt]\n-\\frac12&1&\\frac12\\\\[3pt]\n\\frac13&\\frac12&-1\n\\end{pmatrix}\n$$</p>\n<p>是否为正交阵，并说明理由。</p>\n",
-    "answer": "<p><strong>解</strong>：看第一行长度：</p>\n<p>$$\n1^2+\\left(-\\frac12\\right)^2+\\left(\\frac13\\right)^2\n=1+\\frac14+\\frac19=\\frac{49}{36}\\ne1.\n$$</p>\n<p>行向量不是单位向量，故不是正交阵。</p>\n<p><strong>答案</strong>：不是</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（正交矩阵的判定）</p>\n",
-    "explanation": "",
+    "answer": "<p>不是</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（正交矩阵的判定）</p>\n",
+    "explanation": "<p>看第一行长度：</p>\n<p>$$\n1^2+\\left(-\\frac12\\right)^2+\\left(\\frac13\\right)^2\n=1+\\frac14+\\frac19=\\frac{49}{36}\\ne1.\n$$</p>\n<p>行向量不是单位向量，故不是正交阵。</p>\n",
     "excerpt": "判断矩阵 公式 是否为正交阵，并说明理由。",
     "source": "5-1 向量的内积与正交 · 2. 判断正交矩阵",
     "tags": [
@@ -5571,19 +5991,19 @@ export const QUESTIONS = [
   {
     "id": "q-0112",
     "chapter": "ch5",
-    "section": "5.1",
-    "bookSection": "5-1",
-    "sectionTitle": "5-1 向量的内积与正交",
+    "section": "5.2",
+    "bookSection": "5-2",
+    "sectionTitle": "5-2 矩阵的特征值与特征向量",
     "kind": "exercise",
     "order": 112,
-    "title": "正交基的线性组合",
-    "type": "proof",
-    "difficulty": 3,
-    "question": "<p>设 $\\alpha_1,\\alpha_2,\\alpha_3$ 是规范正交向量组，</p>\n<p>$$\n\\beta_1=-\\frac13\\alpha_1+\\frac23\\alpha_2+\\frac23\\alpha_3,\n$$</p>\n<p>$$\n\\beta_2=\\frac23\\alpha_1+\\frac23\\alpha_2-\\frac13\\alpha_3,\n$$</p>\n<p>$$\n\\beta_3=-\\frac23\\alpha_1+\\frac13\\alpha_2-\\frac23\\alpha_3.\n$$</p>\n<p>证明：$\\beta_1,\\beta_2,\\beta_3$ 也是规范正交向量组。</p>\n<p><strong>证明</strong>：把系数写成矩阵</p>\n<p>$$\nC=\\begin{pmatrix}\n-\\frac13&\\frac23&\\frac23\\\\[3pt]\n\\frac23&\\frac23&-\\frac13\\\\[3pt]\n-\\frac23&\\frac13&-\\frac23\n\\end{pmatrix}.\n$$</p>\n<p>直接验算 $C^TC=E$（每行、每列都是单位向量且两两正交）。于是</p>\n<p>$$\n(\\beta_i,\\beta_j)=(C_{i*},C_{j*})=\n\\begin{cases}1,&i=j,\\\\0,&i\\ne j.\\end{cases}\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（规范正交基的过渡矩阵是正交阵）</p>\n<hr>\n<h2>三、思考题</h2>\n<p>用施密特正交化将向量组 $\\alpha_1,\\alpha_2,\\alpha_3$ 标准正交化的过程的几何意义是什么？</p>\n",
-    "answer": "<p><strong>答</strong>：先取 $\\beta_1=\\alpha_1$；再把 $\\alpha_2$ 投影到 $\\beta_1$ 上并减掉，得到与 $\\beta_1$ 垂直的分量；再把 $\\alpha_3$ 投影到 $\\beta_1,\\beta_2$ 张成的平面上并减掉，得到与平面垂直的分量。最后各自单位化。几何上就是<strong>逐次减去已有方向上的投影，只保留新方向</strong>。→ <a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>概念</th>\n<th>公式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>长度</td>\n<td>$\\lVert x\\rVert=\\sqrt{x^Tx}$</td>\n</tr>\n<tr>\n<td>正交</td>\n<td>$x^Ty=0$</td>\n</tr>\n<tr>\n<td>正交矩阵</td>\n<td>$A^TA=E$，$\\lvert A\\rvert=\\pm1$</td>\n</tr>\n<tr>\n<td>正交变换</td>\n<td>保持长度与夹角</td>\n</tr>\n<tr>\n<td>Householder</td>\n<td>$H=E-2xx^T$（$x^Tx=1$）</td>\n</tr>\n</tbody></table>\n<p><strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-2\" data-wiki=\"5-2 矩阵的特征值与特征向量\">5-2 矩阵的特征值与特征向量</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
-    "explanation": "",
-    "excerpt": "设 公式 是规范正交向量组， 公式 公式 公式 证明： 公式 也是规范正交向量组。 证明 ：把系数写成矩阵 公式 直接验算 公式 （每行、每列都是单位向量且两两正交）。于是 公式 考点 ： 内积与正交",
-    "source": "5-1 向量的内积与正交 · 4. 正交基的线性组合",
+    "title": "用特征值算行列式",
+    "type": "fill",
+    "difficulty": 1,
+    "question": "<p>已知 3 阶方阵 $A$ 的特征值为 $1,2,-3$，则 $|A^*+3A+2E|=$ ______。</p>\n",
+    "answer": "<p>$25$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（特征值的多项式）、<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（$A^*$ 的特征值）</p>\n",
+    "explanation": "<p>$|A|=1\\cdot2\\cdot(-3)=-6$。$A^*$ 的特征值为 $|A|/\\lambda$。设</p>\n<p>$$\n\\varphi(\\lambda)=\\frac{|A|}{\\lambda}+3\\lambda+2\n=-\\frac6\\lambda+3\\lambda+2.\n$$</p>\n<p>分别代入 $\\lambda=1,2,-3$：</p>\n<p>$$\n\\varphi(1)=-1,\\qquad \\varphi(2)=5,\\qquad \\varphi(-3)=-5.\n$$</p>\n<p>故</p>\n<p>$$\n|A^*+3A+2E|=(-1)\\cdot5\\cdot(-5)=25.\n$$</p>\n",
+    "excerpt": "已知 3 阶方阵 公式 的特征值为 公式 ，则 公式 。",
+    "source": "5-2 矩阵的特征值与特征向量 · 1. 用特征值算行列式",
     "tags": [
       "习题"
     ]
@@ -5596,32 +6016,12 @@ export const QUESTIONS = [
     "sectionTitle": "5-2 矩阵的特征值与特征向量",
     "kind": "exercise",
     "order": 113,
-    "title": "用特征值算行列式",
-    "type": "fill",
-    "difficulty": 1,
-    "question": "<p>已知 3 阶方阵 $A$ 的特征值为 $1,2,-3$，则 $|A^*+3A+2E|=$ ______。</p>\n",
-    "answer": "<p><strong>解</strong>：$|A|=1\\cdot2\\cdot(-3)=-6$。$A^*$ 的特征值为 $|A|/\\lambda$。设</p>\n<p>$$\n\\varphi(\\lambda)=\\frac{|A|}{\\lambda}+3\\lambda+2\n=-\\frac6\\lambda+3\\lambda+2.\n$$</p>\n<p>分别代入 $\\lambda=1,2,-3$：</p>\n<p>$$\n\\varphi(1)=-1,\\qquad \\varphi(2)=5,\\qquad \\varphi(-3)=-5.\n$$</p>\n<p>故</p>\n<p>$$\n|A^*+3A+2E|=(-1)\\cdot5\\cdot(-5)=25.\n$$</p>\n<p><strong>答案</strong>：$25$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（特征值的多项式）、<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（$A^*$ 的特征值）</p>\n",
-    "explanation": "",
-    "excerpt": "已知 3 阶方阵 公式 的特征值为 公式 ，则 公式 。",
-    "source": "5-2 矩阵的特征值与特征向量 · 1. 用特征值算行列式",
-    "tags": [
-      "习题"
-    ]
-  },
-  {
-    "id": "q-0114",
-    "chapter": "ch5",
-    "section": "5.2",
-    "bookSection": "5-2",
-    "sectionTitle": "5-2 矩阵的特征值与特征向量",
-    "kind": "exercise",
-    "order": 114,
     "title": "求全部特征值与特征向量",
     "type": "calc",
     "difficulty": 2,
     "question": "<p>求矩阵</p>\n<p>$$\nA=\\begin{pmatrix}1&0&2\\\\0&1&0\\\\0&4&2\\end{pmatrix}\n$$</p>\n<p>的全体特征值和特征向量。</p>\n",
-    "answer": "<p><strong>解</strong>：特征多项式</p>\n<p>$$\n|\\lambda E-A|=\n\\begin{vmatrix}\n\\lambda-1&0&-2\\\\\n0&\\lambda-1&0\\\\\n0&-4&\\lambda-2\n\\end{vmatrix}\n=(\\lambda-1)^2(\\lambda-2).\n$$</p>\n<p>特征值：$\\lambda_1=\\lambda_2=1$，$\\lambda_3=2$。</p>\n<ul>\n<li>对 $\\lambda=1$：解 $(A-E)x=0$，即</li>\n</ul>\n<p>$$\n\\begin{pmatrix}0&0&2\\\\0&0&0\\\\0&4&1\\end{pmatrix}x=0\n\\Longrightarrow x_2=x_3=0,\n$$</p>\n<p>故 $p_1=c_1(1,0,0)^T$（$c_1\\ne0$）。</p>\n<ul>\n<li>对 $\\lambda=2$：解 $(A-2E)x=0$，即</li>\n</ul>\n<p>$$\n\\begin{pmatrix}-1&0&2\\\\0&-1&0\\\\0&4&0\\end{pmatrix}x=0\n\\Longrightarrow x_2=0,\\ x_1=2x_3,\n$$</p>\n<p>故 $p_3=c_2(2,0,1)^T$（$c_2\\ne0$）。</p>\n<p><strong>答案</strong>：$\\lambda=1$（二重），$p=c_1(1,0,0)^T$；$\\lambda=2$，$p=c_2(2,0,1)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（具体矩阵）</p>\n",
-    "explanation": "",
+    "answer": "<p>$\\lambda=1$（二重），$p=c_1(1,0,0)^T$；$\\lambda=2$，$p=c_2(2,0,1)^T$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（具体矩阵）</p>\n",
+    "explanation": "<p>特征多项式</p>\n<p>$$\n|\\lambda E-A|=\n\\begin{vmatrix}\n\\lambda-1&0&-2\\\\\n0&\\lambda-1&0\\\\\n0&-4&\\lambda-2\n\\end{vmatrix}\n=(\\lambda-1)^2(\\lambda-2).\n$$</p>\n<p>特征值：$\\lambda_1=\\lambda_2=1$，$\\lambda_3=2$。</p>\n<ul>\n<li>对 $\\lambda=1$：解 $(A-E)x=0$，即</li>\n</ul>\n<p>$$\n\\begin{pmatrix}0&0&2\\\\0&0&0\\\\0&4&1\\end{pmatrix}x=0\n\\Longrightarrow x_2=x_3=0,\n$$</p>\n<p>故 $p_1=c_1(1,0,0)^T$（$c_1\\ne0$）。</p>\n<ul>\n<li>对 $\\lambda=2$：解 $(A-2E)x=0$，即</li>\n</ul>\n<p>$$\n\\begin{pmatrix}-1&0&2\\\\0&-1&0\\\\0&4&0\\end{pmatrix}x=0\n\\Longrightarrow x_2=0,\\ x_1=2x_3,\n$$</p>\n<p>故 $p_3=c_2(2,0,1)^T$（$c_2\\ne0$）。</p>\n",
     "excerpt": "求矩阵 公式 的全体特征值和特征向量。",
     "source": "5-2 矩阵的特征值与特征向量 · 2. 求全部特征值与特征向量",
     "tags": [
@@ -5629,21 +6029,41 @@ export const QUESTIONS = [
     ]
   },
   {
+    "id": "q-0114",
+    "chapter": "ch5",
+    "section": "5.3",
+    "bookSection": "5-3",
+    "sectionTitle": "5-3 矩阵的相似对角化",
+    "kind": "exercise",
+    "order": 114,
+    "title": "秩一矩阵的高次幂",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}-1&1&1\\\\1&-1&-1\\\\1&-1&-1\\end{pmatrix},\n$$</p>\n<p>求 $A^{10}$。</p>\n",
+    "answer": "<p>$(-3)^9A$（答案键写作 $(-3)^8A$，差一个 $-3$ 的符号/系数，按 $A^2=-3A$ 递推应为 $(-3)^9$）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A^k$）</p>\n",
+    "explanation": "<p>三行成比例，$R(A)=1$，故 $A^2=\\operatorname{tr}(A)A=-3A$。于是</p>\n<p>$$\nA^{10}=(-3)^9A\n=(-3)^9\\begin{pmatrix}-1&1&1\\\\1&-1&-1\\\\1&-1&-1\\end{pmatrix}.\n$$</p>\n",
+    "excerpt": "设矩阵 公式 求 公式 。",
+    "source": "5-3 矩阵的相似对角化 · 1. 秩一矩阵的高次幂",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
     "id": "q-0115",
     "chapter": "ch5",
-    "section": "5.2",
-    "bookSection": "5-2",
-    "sectionTitle": "5-2 矩阵的特征值与特征向量",
+    "section": "5.3",
+    "bookSection": "5-3",
+    "sectionTitle": "5-3 矩阵的相似对角化",
     "kind": "exercise",
     "order": 115,
-    "title": "由矩阵方程限制特征值",
-    "type": "proof",
-    "difficulty": 3,
-    "question": "<p>设 $A^2-3A+2E=O$，证明：$A$ 的特征值只能取 1 或 2。</p>\n<p><strong>证明</strong>：设 $\\lambda$ 是 $A$ 的特征值，$p\\ne0$ 是对应特征向量。则</p>\n<p>$$\nA^2p=\\lambda^2p,\\qquad 3Ap=3\\lambda p,\\qquad 2Ep=2p.\n$$</p>\n<p>代入 $A^2-3A+2E=O$：</p>\n<p>$$\n(\\lambda^2-3\\lambda+2)p=0.\n$$</p>\n<p>$p\\ne0$，故 $\\lambda^2-3\\lambda+2=0$，即 $\\lambda=1$ 或 $\\lambda=2$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（多项式方程）</p>\n<hr>\n<h2>三、思考题</h2>\n<p>设 $\\lambda_1\\ne\\lambda_2$ 是 $A$ 的两个不同特征值，$p_1,\\cdots,p_s$ 和 $q_1,\\cdots,q_t$ 分别是 $\\lambda_1$ 与 $\\lambda_2$ 的线性无关的特征向量。问向量组 $p_1,\\cdots,p_s,q_1,\\cdots,q_t$ 的线性相关性如何？</p>\n",
-    "answer": "<p><strong>答</strong>：整体线性无关。因为不同特征值的特征向量组之间不会出现非平凡线性关系；若</p>\n<p>$$\n\\sum k_ip_i+\\sum l_jq_j=0,\n$$</p>\n<p>左乘 $A$ 得 $\\lambda_1\\sum k_ip_i+\\lambda_2\\sum l_jq_j=0$，与原式相减得 $(\\lambda_1-\\lambda_2)\\sum k_ip_i=0$，故 $k_i=0$，同理 $l_j=0$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>结论</th>\n<th>公式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>特征值之和</td>\n<td>$\\operatorname{tr}(A)$</td>\n</tr>\n<tr>\n<td>特征值之积</td>\n<td>$\\lvert A\\rvert$</td>\n</tr>\n<tr>\n<td>$A^*$ 的特征值</td>\n<td>$\\lvert A\\rvert/\\lambda$</td>\n</tr>\n<tr>\n<td>$\\varphi(A)$ 的特征值</td>\n<td>$\\varphi(\\lambda)$</td>\n</tr>\n<tr>\n<td>不同特征值的特征向量</td>\n<td>线性无关</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-1\" data-wiki=\"5-1 向量的内积与正交\">5-1 向量的内积与正交</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-3\" data-wiki=\"5-3 矩阵的相似对角化\">5-3 矩阵的相似对角化</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
-    "explanation": "",
-    "excerpt": "设 公式 ，证明： 公式 的特征值只能取 1 或 2。 证明 ：设 公式 是 公式 的特征值， 公式 是对应特征向量。则 公式 代入 公式 ： 公式 公式 ，故 公式 ，即 公式 或 公式 。 考点 ",
-    "source": "5-2 矩阵的特征值与特征向量 · 3. 由矩阵方程限制特征值",
+    "title": "求可逆阵 P 对角化",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求可将方阵</p>\n<p>$$\nA=\\begin{pmatrix}2&0&0\\\\1&-2&1\\\\1&-4&3\\end{pmatrix}\n$$</p>\n<p>相似对角化的可逆阵 $P$。</p>\n",
+    "answer": "<p>$P$ 如上（列向量为特征向量）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（具体矩阵对角化）</p>\n",
+    "explanation": "<p>特征多项式</p>\n<p>$$\n|\\lambda E-A|=(\\lambda-2)^2(\\lambda+1),\n$$</p>\n<p>特征值 $\\lambda_1=\\lambda_2=2$，$\\lambda_3=-1$。</p>\n<ul>\n<li>对 $\\lambda=2$：解 $(A-2E)x=0$，即 $x_1-4x_2+x_3=0$，取两个线性无关解</li>\n</ul>\n<p>$$\np_1=\\begin{pmatrix}-1\\\\0\\\\1\\end{pmatrix},\\qquad\np_2=\\begin{pmatrix}0\\\\1\\\\4\\end{pmatrix}.\n$$</p>\n<ul>\n<li>对 $\\lambda=-1$：解 $(A+E)x=0$，得</li>\n</ul>\n<p>$$\np_3=\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix}.\n$$</p>\n<p>以 $p_1,p_2,p_3$ 为列：</p>\n<p>$$\nP=\\begin{pmatrix}-1&0&0\\\\0&1&1\\\\1&4&1\\end{pmatrix},\n\\qquad\nP^{-1}AP=\\operatorname{diag}(2,2,-1).\n$$</p>\n",
+    "excerpt": "求可将方阵 公式 相似对角化的可逆阵 公式 。",
+    "source": "5-3 矩阵的相似对角化 · 2. 求可逆阵 $P$ 对角化",
     "tags": [
       "习题"
     ]
@@ -5656,14 +6076,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-3 矩阵的相似对角化",
     "kind": "exercise",
     "order": 116,
-    "title": "秩一矩阵的高次幂",
+    "title": "含参数的可对角化条件",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}-1&1&1\\\\1&-1&-1\\\\1&-1&-1\\end{pmatrix},\n$$</p>\n<p>求 $A^{10}$。</p>\n",
-    "answer": "<p><strong>解</strong>：三行成比例，$R(A)=1$，故 $A^2=\\operatorname{tr}(A)A=-3A$。于是</p>\n<p>$$\nA^{10}=(-3)^9A\n=(-3)^9\\begin{pmatrix}-1&1&1\\\\1&-1&-1\\\\1&-1&-1\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$(-3)^9A$（答案键写作 $(-3)^8A$，差一个 $-3$ 的符号/系数，按 $A^2=-3A$ 递推应为 $(-3)^9$）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>（秩一矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A^k$）</p>\n",
-    "explanation": "",
-    "excerpt": "设矩阵 公式 求 公式 。",
-    "source": "5-3 矩阵的相似对角化 · 1. 秩一矩阵的高次幂",
+    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}0&0&1\\\\1&1&x\\\\1&0&0\\end{pmatrix},\n$$</p>\n<p>问 $x$ 为何值时，矩阵 $A$ 能相似对角化？</p>\n",
+    "answer": "<p>$x=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（几何重数 = 代数重数）</p>\n",
+    "explanation": "<p>特征多项式</p>\n<p>$$\n|\\lambda E-A|=\n\\begin{vmatrix}\n\\lambda&0&-1\\\\\n-1&\\lambda-1&-x\\\\\n-1&0&\\lambda\n\\end{vmatrix}\n=(\\lambda-1)(\\lambda^2-1).\n$$</p>\n<p>特征值 $1,1,-1$。$\\lambda=1$ 是二重根，要能对角化，需 $R(A-E)=3-2=1$。计算 $A-E$ 的秩，得 $x=-1$ 时秩为 1。</p>\n",
+    "excerpt": "设矩阵 公式 问 公式 为何值时，矩阵 公式 能相似对角化？",
+    "source": "5-3 矩阵的相似对角化 · 3. 含参数的可对角化条件",
     "tags": [
       "习题"
     ]
@@ -5676,14 +6096,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-3 矩阵的相似对角化",
     "kind": "exercise",
     "order": 117,
-    "title": "求可逆阵 P 对角化",
+    "title": "由特征值/特征向量反求矩阵",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>求可将方阵</p>\n<p>$$\nA=\\begin{pmatrix}2&0&0\\\\1&-2&1\\\\1&-4&3\\end{pmatrix}\n$$</p>\n<p>相似对角化的可逆阵 $P$。</p>\n",
-    "answer": "<p><strong>解</strong>：特征多项式</p>\n<p>$$\n|\\lambda E-A|=(\\lambda-2)^2(\\lambda+1),\n$$</p>\n<p>特征值 $\\lambda_1=\\lambda_2=2$，$\\lambda_3=-1$。</p>\n<ul>\n<li>对 $\\lambda=2$：解 $(A-2E)x=0$，即 $x_1-4x_2+x_3=0$，取两个线性无关解</li>\n</ul>\n<p>$$\np_1=\\begin{pmatrix}-1\\\\0\\\\1\\end{pmatrix},\\qquad\np_2=\\begin{pmatrix}0\\\\1\\\\4\\end{pmatrix}.\n$$</p>\n<ul>\n<li>对 $\\lambda=-1$：解 $(A+E)x=0$，得</li>\n</ul>\n<p>$$\np_3=\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix}.\n$$</p>\n<p>以 $p_1,p_2,p_3$ 为列：</p>\n<p>$$\nP=\\begin{pmatrix}-1&0&0\\\\0&1&1\\\\1&4&1\\end{pmatrix},\n\\qquad\nP^{-1}AP=\\operatorname{diag}(2,2,-1).\n$$</p>\n<p><strong>答案</strong>：$P$ 如上（列向量为特征向量）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（具体矩阵对角化）</p>\n",
-    "explanation": "",
-    "excerpt": "求可将方阵 公式 相似对角化的可逆阵 公式 。",
-    "source": "5-3 矩阵的相似对角化 · 2. 求可逆阵 $P$ 对角化",
+    "question": "<p>设 3 阶方阵 $A$ 的特征值为 $\\lambda_1=2,\\lambda_2=-2,\\lambda_3=1$，对应的特征向量依次为</p>\n<p>$$\np_1=(0,1,1)^T,\\quad p_2=(1,1,1)^T,\\quad p_3=(1,1,0)^T,\n$$</p>\n<p>求 $A$。</p>\n",
+    "answer": "<p>上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A=P\\Lambda P^{-1}$）</p>\n",
+    "explanation": "<p>令 $P=(p_1,p_2,p_3)$，$\\Lambda=\\operatorname{diag}(2,-2,1)$，则 $A=P\\Lambda P^{-1}$。计算得</p>\n<p>$$\nA=\\begin{pmatrix}\n-2&3&-3\\\\\n-4&5&-3\\\\\n-4&4&-2\n\\end{pmatrix}.\n$$</p>\n",
+    "excerpt": "设 3 阶方阵 公式 的特征值为 公式 ，对应的特征向量依次为 公式 求 公式 。",
+    "source": "5-3 矩阵的相似对角化 · 4. 由特征值/特征向量反求矩阵",
     "tags": [
       "习题"
     ]
@@ -5696,14 +6116,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-3 矩阵的相似对角化",
     "kind": "exercise",
     "order": 118,
-    "title": "含参数的可对角化条件",
+    "title": "实对称矩阵的正交对角化",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}0&0&1\\\\1&1&x\\\\1&0&0\\end{pmatrix},\n$$</p>\n<p>问 $x$ 为何值时，矩阵 $A$ 能相似对角化？</p>\n",
-    "answer": "<p><strong>解</strong>：特征多项式</p>\n<p>$$\n|\\lambda E-A|=\n\\begin{vmatrix}\n\\lambda&0&-1\\\\\n-1&\\lambda-1&-x\\\\\n-1&0&\\lambda\n\\end{vmatrix}\n=(\\lambda-1)(\\lambda^2-1).\n$$</p>\n<p>特征值 $1,1,-1$。$\\lambda=1$ 是二重根，要能对角化，需 $R(A-E)=3-2=1$。计算 $A-E$ 的秩，得 $x=-1$ 时秩为 1。</p>\n<p><strong>答案</strong>：$x=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（几何重数 = 代数重数）</p>\n",
-    "explanation": "",
-    "excerpt": "设矩阵 公式 问 公式 为何值时，矩阵 公式 能相似对角化？",
-    "source": "5-3 矩阵的相似对角化 · 3. 含参数的可对角化条件",
+    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}1&-2&-4\\\\-2&x&-2\\\\-4&-2&1\\end{pmatrix}\n$$</p>\n<p>与对角阵</p>\n<p>$$\n\\Lambda=\\begin{pmatrix}5&0&0\\\\0&-4&0\\\\0&0&y\\end{pmatrix}\n$$</p>\n<p>相似。</p>\n<p>(1) 求 $x,y$；</p>\n<p>(2) 求一个正交阵 $P$，使得 $P^{-1}AP=\\Lambda$。</p>\n",
+    "answer": "<p>$x=4,y=5$；$P$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a>（正交对角化）、<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（施密特）</p>\n<hr>\n",
+    "explanation": "<p>(1) 相似矩阵的迹与行列式相同：</p>\n<p>$$\n\\operatorname{tr}(A)=2+x=5-4+y=1+y,\n$$</p>\n<p>$$\n|A|=|Λ|=5\\cdot(-4)\\cdot y=-20y.\n$$</p>\n<p>计算 $|A|$ 并与迹的方程联立，解得 $x=4$，$y=5$。</p>\n<p>(2) 对 $\\lambda=5$ 与 $\\lambda=-4$ 分别求特征向量，再用施密特正交化（重根内部）并单位化，得</p>\n<p>$$\nP=\\begin{pmatrix}\n\\frac1{\\sqrt2}&\\frac2{3}&\\frac1{3\\sqrt2}\\\\[3pt]\n0&\\frac13&-\\frac4{3\\sqrt2}\\\\[3pt]\n-\\frac1{\\sqrt2}&\\frac23&\\frac1{3\\sqrt2}\n\\end{pmatrix}.\n$$</p>\n",
+    "excerpt": "设矩阵 公式 与对角阵 公式 相似。 1 求 公式 ； 2 求一个正交阵 公式 ，使得 公式 。",
+    "source": "5-3 矩阵的相似对角化 · 5. 实对称矩阵的正交对角化",
     "tags": [
       "习题"
     ]
@@ -5711,19 +6131,19 @@ export const QUESTIONS = [
   {
     "id": "q-0119",
     "chapter": "ch5",
-    "section": "5.3",
-    "bookSection": "5-3",
-    "sectionTitle": "5-3 矩阵的相似对角化",
+    "section": "5.4",
+    "bookSection": "5-4",
+    "sectionTitle": "5-4 二次型及其标准形",
     "kind": "exercise",
     "order": 119,
-    "title": "由特征值/特征向量反求矩阵",
-    "type": "calc",
-    "difficulty": 2,
-    "question": "<p>设 3 阶方阵 $A$ 的特征值为 $\\lambda_1=2,\\lambda_2=-2,\\lambda_3=1$，对应的特征向量依次为</p>\n<p>$$\np_1=(0,1,1)^T,\\quad p_2=(1,1,1)^T,\\quad p_3=(1,1,0)^T,\n$$</p>\n<p>求 $A$。</p>\n",
-    "answer": "<p><strong>解</strong>：令 $P=(p_1,p_2,p_3)$，$\\Lambda=\\operatorname{diag}(2,-2,1)$，则 $A=P\\Lambda P^{-1}$。计算得</p>\n<p>$$\nA=\\begin{pmatrix}\n-2&3&-3\\\\\n-4&5&-3\\\\\n-4&4&-2\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：上式</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A=P\\Lambda P^{-1}$）</p>\n",
-    "explanation": "",
-    "excerpt": "设 3 阶方阵 公式 的特征值为 公式 ，对应的特征向量依次为 公式 求 公式 。",
-    "source": "5-3 矩阵的相似对角化 · 4. 由特征值/特征向量反求矩阵",
+    "title": "写出二次型的矩阵并求秩",
+    "type": "fill",
+    "difficulty": 1,
+    "question": "<p>$$\nf(x)=x^T\\begin{pmatrix}1&2&3\\\\4&5&8\\\\7&10&12\\end{pmatrix}x\n$$</p>\n<p>的矩阵为 ______；二次型的秩为 ______。</p>\n",
+    "answer": "<p>$A=\\begin{pmatrix}1&3&5\\\\3&5&9\\\\5&9&12\\end{pmatrix}$；秩为 $3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（对称化）、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
+    "explanation": "<p>二次型的矩阵取对称部分：</p>\n<p>$$\nA=\\frac12\\left(\\begin{pmatrix}1&2&3\\\\4&5&8\\\\7&10&12\\end{pmatrix}\n+\\begin{pmatrix}1&4&7\\\\2&5&10\\\\3&8&12\\end{pmatrix}\\right)\n=\\begin{pmatrix}1&3&5\\\\3&5&9\\\\5&9&12\\end{pmatrix}.\n$$</p>\n<p>$$\n|A|=1(60-81)-3(36-45)+5(27-25)\n=-21+27+10=16\\ne0.\n$$</p>\n<p>故 $R(A)=3$。</p>\n",
+    "excerpt": "公式 的矩阵为 ；二次型的秩为 。",
+    "source": "5-4 二次型及其标准形 · 1. 写出二次型的矩阵并求秩",
     "tags": [
       "习题"
     ]
@@ -5731,19 +6151,19 @@ export const QUESTIONS = [
   {
     "id": "q-0120",
     "chapter": "ch5",
-    "section": "5.3",
-    "bookSection": "5-3",
-    "sectionTitle": "5-3 矩阵的相似对角化",
+    "section": "5.4",
+    "bookSection": "5-4",
+    "sectionTitle": "5-4 二次型及其标准形",
     "kind": "exercise",
     "order": 120,
-    "title": "实对称矩阵的正交对角化",
+    "title": "由标准形反求参数与正交阵",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}1&-2&-4\\\\-2&x&-2\\\\-4&-2&1\\end{pmatrix}\n$$</p>\n<p>与对角阵</p>\n<p>$$\n\\Lambda=\\begin{pmatrix}5&0&0\\\\0&-4&0\\\\0&0&y\\end{pmatrix}\n$$</p>\n<p>相似。</p>\n<p>(1) 求 $x,y$；</p>\n<p>(2) 求一个正交阵 $P$，使得 $P^{-1}AP=\\Lambda$。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 相似矩阵的迹与行列式相同：</p>\n<p>$$\n\\operatorname{tr}(A)=2+x=5-4+y=1+y,\n$$</p>\n<p>$$\n|A|=|Λ|=5\\cdot(-4)\\cdot y=-20y.\n$$</p>\n<p>计算 $|A|$ 并与迹的方程联立，解得 $x=4$，$y=5$。</p>\n<p>(2) 对 $\\lambda=5$ 与 $\\lambda=-4$ 分别求特征向量，再用施密特正交化（重根内部）并单位化，得</p>\n<p>$$\nP=\\begin{pmatrix}\n\\frac1{\\sqrt2}&\\frac2{3}&\\frac1{3\\sqrt2}\\\\[3pt]\n0&\\frac13&-\\frac4{3\\sqrt2}\\\\[3pt]\n-\\frac1{\\sqrt2}&\\frac23&\\frac1{3\\sqrt2}\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$x=4,y=5$；$P$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a>（正交对角化）、<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（施密特）</p>\n<hr>\n<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>判定</th>\n<th>条件</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>相似的必要条件</td>\n<td>秩、行列式、迹、特征值相同</td>\n</tr>\n<tr>\n<td>可对角化</td>\n<td>$n$ 个线性无关特征向量；每个重根的几何重数 = 代数重数</td>\n</tr>\n<tr>\n<td>实对称</td>\n<td>一定可正交对角化</td>\n</tr>\n<tr>\n<td>求 $A$</td>\n<td>$A=P\\Lambda P^{-1}$</td>\n</tr>\n<tr>\n<td>求 $A^k$</td>\n<td>$A^k=P\\Lambda^kP^{-1}$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-2\" data-wiki=\"5-2 矩阵的特征值与特征向量\">5-2 矩阵的特征值与特征向量</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-4\" data-wiki=\"5-4 二次型及其标准形\">5-4 二次型及其标准形</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
-    "explanation": "",
-    "excerpt": "设矩阵 公式 与对角阵 公式 相似。 1 求 公式 ； 2 求一个正交阵 公式 ，使得 公式 。",
-    "source": "5-3 矩阵的相似对角化 · 5. 实对称矩阵的正交对角化",
+    "question": "<p>已知</p>\n<p>$$\nf(x_1,x_2,x_3)=2x_1^2+3x_2^2+3x_3^2+2ax_2x_3\n$$</p>\n<p>通过正交变换 $x=Py$ 可化为标准形</p>\n<p>$$\nf=y_1^2+2y_2^2+5y_3^2,\n$$</p>\n<p>试求参数 $a$ 及正交矩阵 $P$。</p>\n",
+    "answer": "<p>$a=2$（或 $a=-2$），$P$ 如上（列向量为单位特征向量）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（正交变换）、<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a></p>\n",
+    "explanation": "<p>二次型矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&0&0\\\\0&3&a\\\\0&a&3\\end{pmatrix}.\n$$</p>\n<p>其特征值为 $2$ 与 $3\\pm a$。标准形的系数是 $1,2,5$，故</p>\n<p>$$\n3-a=1,\\qquad 3+a=5\\Longrightarrow a=2\n$$</p>\n<p>（或 $a=-2$ 时对应 $5,1$ 的顺序）。</p>\n<p>当 $a=2$ 时，$\\lambda=1$ 的特征向量取 $(0,1,-1)^T/\\sqrt2$；$\\lambda=5$ 取 $(0,1,1)^T/\\sqrt2$；$\\lambda=2$ 取 $(1,0,0)^T$。按 $\\lambda=2,1,5$ 排列：</p>\n<p>$$\nP=\\begin{pmatrix}\n1&0&0\\\\\n0&\\frac1{\\sqrt2}&\\frac1{\\sqrt2}\\\\\n0&-\\frac1{\\sqrt2}&\\frac1{\\sqrt2}\n\\end{pmatrix}.\n$$</p>\n",
+    "excerpt": "已知 公式 通过正交变换 公式 可化为标准形 公式 试求参数 公式 及正交矩阵 公式 。",
+    "source": "5-4 二次型及其标准形 · 2. 由标准形反求参数与正交阵",
     "tags": [
       "习题"
     ]
@@ -5756,14 +6176,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-4 二次型及其标准形",
     "kind": "exercise",
     "order": 121,
-    "title": "写出二次型的矩阵并求秩",
-    "type": "fill",
-    "difficulty": 1,
-    "question": "<p>$$\nf(x)=x^T\\begin{pmatrix}1&2&3\\\\4&5&8\\\\7&10&12\\end{pmatrix}x\n$$</p>\n<p>的矩阵为 ______；二次型的秩为 ______。</p>\n",
-    "answer": "<p><strong>解</strong>：二次型的矩阵取对称部分：</p>\n<p>$$\nA=\\frac12\\left(\\begin{pmatrix}1&2&3\\\\4&5&8\\\\7&10&12\\end{pmatrix}\n+\\begin{pmatrix}1&4&7\\\\2&5&10\\\\3&8&12\\end{pmatrix}\\right)\n=\\begin{pmatrix}1&3&5\\\\3&5&9\\\\5&9&12\\end{pmatrix}.\n$$</p>\n<p>$$\n|A|=1(60-81)-3(36-45)+5(27-25)\n=-21+27+10=16\\ne0.\n$$</p>\n<p>故 $R(A)=3$。</p>\n<p><strong>答案</strong>：$A=\\begin{pmatrix}1&3&5\\\\3&5&9\\\\5&9&12\\end{pmatrix}$；秩为 $3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（对称化）、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a></p>\n",
-    "explanation": "",
-    "excerpt": "公式 的矩阵为 ；二次型的秩为 。",
-    "source": "5-4 二次型及其标准形 · 1. 写出二次型的矩阵并求秩",
+    "title": "正定的参数范围",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>已知实二次型</p>\n<p>$$\nf(x_1,x_2,x_3)=x_1^2+4x_2^2+2x_3^2+2ax_1x_2+2x_1x_3\n$$</p>\n<p>正定，求实数 $a$ 的取值范围。</p>\n",
+    "answer": "<p>$-\\sqrt2<a<\\sqrt2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a>（顺序主子式）</p>\n<hr>\n",
+    "explanation": "<p>二次型矩阵</p>\n<p>$$\nA=\\begin{pmatrix}1&a&1\\\\a&4&0\\\\1&0&2\\end{pmatrix}.\n$$</p>\n<p>顺序主子式：</p>\n<p>$$\n\\Delta_1=1>0,\n$$</p>\n<p>$$\n\\Delta_2=\\begin{vmatrix}1&a\\\\a&4\\end{vmatrix}=4-a^2>0\n\\Longrightarrow |a|<2,\n$$</p>\n<p>$$\n\\Delta_3=|A|=1\\cdot8-a(2a)+1(-4)=4-2a^2>0\n\\Longrightarrow |a|<\\sqrt2.\n$$</p>\n<p>三者取交集：$-\\sqrt2<a<\\sqrt2$。</p>\n",
+    "excerpt": "已知实二次型 公式 正定，求实数 公式 的取值范围。",
+    "source": "5-4 二次型及其标准形 · 3. 正定的参数范围",
     "tags": [
       "习题"
     ]
@@ -5771,19 +6191,19 @@ export const QUESTIONS = [
   {
     "id": "q-0122",
     "chapter": "ch5",
-    "section": "5.4",
-    "bookSection": "5-4",
-    "sectionTitle": "5-4 二次型及其标准形",
+    "section": "测验卷",
+    "bookSection": "5-5",
+    "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 122,
-    "title": "由标准形反求参数与正交阵",
+    "title": "a 对角、b 其余的矩阵",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>已知</p>\n<p>$$\nf(x_1,x_2,x_3)=2x_1^2+3x_2^2+3x_3^2+2ax_2x_3\n$$</p>\n<p>通过正交变换 $x=Py$ 可化为标准形</p>\n<p>$$\nf=y_1^2+2y_2^2+5y_3^2,\n$$</p>\n<p>试求参数 $a$ 及正交矩阵 $P$。</p>\n",
-    "answer": "<p><strong>解</strong>：二次型矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&0&0\\\\0&3&a\\\\0&a&3\\end{pmatrix}.\n$$</p>\n<p>其特征值为 $2$ 与 $3\\pm a$。标准形的系数是 $1,2,5$，故</p>\n<p>$$\n3-a=1,\\qquad 3+a=5\\Longrightarrow a=2\n$$</p>\n<p>（或 $a=-2$ 时对应 $5,1$ 的顺序）。</p>\n<p>当 $a=2$ 时，$\\lambda=1$ 的特征向量取 $(0,1,-1)^T/\\sqrt2$；$\\lambda=5$ 取 $(0,1,1)^T/\\sqrt2$；$\\lambda=2$ 取 $(1,0,0)^T$。按 $\\lambda=2,1,5$ 排列：</p>\n<p>$$\nP=\\begin{pmatrix}\n1&0&0\\\\\n0&\\frac1{\\sqrt2}&\\frac1{\\sqrt2}\\\\\n0&-\\frac1{\\sqrt2}&\\frac1{\\sqrt2}\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$a=2$（或 $a=-2$），$P$ 如上（列向量为单位特征向量）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（正交变换）、<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a></p>\n",
-    "explanation": "",
-    "excerpt": "已知 公式 通过正交变换 公式 可化为标准形 公式 试求参数 公式 及正交矩阵 公式 。",
-    "source": "5-4 二次型及其标准形 · 2. 由标准形反求参数与正交阵",
+    "question": "<p>设 $n$ 阶方阵</p>\n<p>$$\nA=\\begin{pmatrix}a&b&\\cdots&b\\\\b&a&\\cdots&b\\\\\\vdots&&\\ddots&\\vdots\\\\b&b&\\cdots&a\\end{pmatrix},\n$$</p>\n<p>求 $A$ 的全部特征值及特征向量。</p>\n",
+    "answer": "<p>$a+(n-1)b$（一重）；$a-b$（$n-1$ 重）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（各行和相等）、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n",
+    "explanation": "<p>各行和相等，$\\lambda_1=a+(n-1)b$，特征向量 $(1,1,\\dots,1)^T$。</p>\n<p>其余 $n-1$ 个特征值为 $\\lambda_2=\\cdots=\\lambda_n=a-b$，特征向量为任意满足 $\\sum x_i=0$ 的非零向量（例如 $(1,-1,0,\\dots,0)^T$ 等）。</p>\n",
+    "excerpt": "设 公式 阶方阵 公式 求 公式 的全部特征值及特征向量。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 2. $a$ 对角、$b$ 其余的矩阵",
     "tags": [
       "习题"
     ]
@@ -5791,19 +6211,19 @@ export const QUESTIONS = [
   {
     "id": "q-0123",
     "chapter": "ch5",
-    "section": "5.4",
-    "bookSection": "5-4",
-    "sectionTitle": "5-4 二次型及其标准形",
+    "section": "测验卷",
+    "bookSection": "5-5",
+    "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 123,
-    "title": "正定的参数范围",
+    "title": "由三个特征值条件求行列式",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>已知实二次型</p>\n<p>$$\nf(x_1,x_2,x_3)=x_1^2+4x_2^2+2x_3^2+2ax_1x_2+2x_1x_3\n$$</p>\n<p>正定，求实数 $a$ 的取值范围。</p>\n",
-    "answer": "<p><strong>解</strong>：二次型矩阵</p>\n<p>$$\nA=\\begin{pmatrix}1&a&1\\\\a&4&0\\\\1&0&2\\end{pmatrix}.\n$$</p>\n<p>顺序主子式：</p>\n<p>$$\n\\Delta_1=1>0,\n$$</p>\n<p>$$\n\\Delta_2=\\begin{vmatrix}1&a\\\\a&4\\end{vmatrix}=4-a^2>0\n\\Longrightarrow |a|<2,\n$$</p>\n<p>$$\n\\Delta_3=|A|=1\\cdot8-a(2a)+1(-4)=4-2a^2>0\n\\Longrightarrow |a|<\\sqrt2.\n$$</p>\n<p>三者取交集：$-\\sqrt2<a<\\sqrt2$。</p>\n<p><strong>答案</strong>：$-\\sqrt2<a<\\sqrt2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a>（顺序主子式）</p>\n<hr>\n<h2>三、思考题</h2>\n<p>二次型 $f=x^TAx$ 在 $\\|x\\|=1$ 时的最大值为矩阵 $A$ 的最大特征值，为什么？</p>\n<p><strong>答</strong>：实对称矩阵 $A$ 可正交对角化 $A=Q\\Lambda Q^T$。令 $y=Q^Tx$，则 $\\|y\\|=\\|x\\|=1$，且</p>\n<p>$$\nf=x^TAx=y^T\\Lambda y=\\sum\\lambda_iy_i^2\n\\le\\lambda_{\\max}\\sum y_i^2=\\lambda_{\\max}.\n$$</p>\n<p>取 $x$ 为 $\\lambda_{\\max}$ 对应的单位特征向量时取等号。→ <a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>目标</th>\n<th>方法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>写二次型矩阵</td>\n<td>对角元照抄，非对角元取一半</td>\n</tr>\n<tr>\n<td>化标准形</td>\n<td>正交变换（特征值）或配方法</td>\n</tr>\n<tr>\n<td>判正定</td>\n<td>顺序主子式 / 特征值 / 正惯性指数</td>\n</tr>\n<tr>\n<td>求最值</td>\n<td>最大（小）特征值</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-3\" data-wiki=\"5-3 矩阵的相似对角化\">5-3 矩阵的相似对角化</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-5\" data-wiki=\"5-5 相似矩阵及二次型测验卷\">5-5 相似矩阵及二次型测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
-    "explanation": "",
-    "excerpt": "已知实二次型 公式 正定，求实数 公式 的取值范围。",
-    "source": "5-4 二次型及其标准形 · 3. 正定的参数范围",
+    "question": "<p>设 $A$ 为 3 阶方阵，且 $|A+2E|=0$，$|2A+E|=0$，$|A-3E|=0$，求 $|A|$。</p>\n",
+    "answer": "<p>$3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（特征值与行列式）</p>\n",
+    "explanation": "<p>三个条件分别给出特征值 $-2,-\\frac12,3$。故</p>\n<p>$$\n|A|=(-2)\\left(-\\frac12\\right)\\cdot3=3.\n$$</p>\n",
+    "excerpt": "设 公式 为 3 阶方阵，且 公式 ， 公式 ， 公式 ，求 公式 。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 3. 由三个特征值条件求行列式",
     "tags": [
       "习题"
     ]
@@ -5816,14 +6236,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 124,
-    "title": "a 对角、b 其余的矩阵",
+    "title": "逆矩阵的特征向量",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设 $n$ 阶方阵</p>\n<p>$$\nA=\\begin{pmatrix}a&b&\\cdots&b\\\\b&a&\\cdots&b\\\\\\vdots&&\\ddots&\\vdots\\\\b&b&\\cdots&a\\end{pmatrix},\n$$</p>\n<p>求 $A$ 的全部特征值及特征向量。</p>\n",
-    "answer": "<p><strong>解</strong>：各行和相等，$\\lambda_1=a+(n-1)b$，特征向量 $(1,1,\\dots,1)^T$。</p>\n<p>其余 $n-1$ 个特征值为 $\\lambda_2=\\cdots=\\lambda_n=a-b$，特征向量为任意满足 $\\sum x_i=0$ 的非零向量（例如 $(1,-1,0,\\dots,0)^T$ 等）。</p>\n<p><strong>答案</strong>：$a+(n-1)b$（一重）；$a-b$（$n-1$ 重）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（各行和相等）、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n",
-    "explanation": "",
-    "excerpt": "设 公式 阶方阵 公式 求 公式 的全部特征值及特征向量。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 2. $a$ 对角、$b$ 其余的矩阵",
+    "question": "<p>已知 $\\alpha=(1,k,1)^T$ 为方阵</p>\n<p>$$\nA=\\begin{pmatrix}4&1&1\\\\1&4&1\\\\1&1&4\\end{pmatrix}\n$$</p>\n<p>的逆矩阵的特征向量，求 $k$。</p>\n",
+    "answer": "<p>$k=1$ 或 $k=-2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
+    "explanation": "<p>$A^{-1}$ 与 $A$ 有相同的特征向量。设 $A\\alpha=\\mu\\alpha$：</p>\n<p>$$\nA\\alpha=\\begin{pmatrix}5+k\\\\4k+2\\\\5+k\\end{pmatrix}\n=\\mu\\begin{pmatrix}1\\\\k\\\\1\\end{pmatrix}.\n$$</p>\n<p>由第一、三分量得 $\\mu=5+k$；由第二分量：</p>\n<p>$$\n4k+2=k(5+k)\\Longrightarrow k^2+k-2=0\\Longrightarrow k=1\\ \\text{或}\\ -2.\n$$</p>\n",
+    "excerpt": "已知 公式 为方阵 公式 的逆矩阵的特征向量，求 公式 。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 4. 逆矩阵的特征向量",
     "tags": [
       "习题"
     ]
@@ -5836,14 +6256,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 125,
-    "title": "由三个特征值条件求行列式",
+    "title": "由特征值/特征向量反求 A",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设 $A$ 为 3 阶方阵，且 $|A+2E|=0$，$|2A+E|=0$，$|A-3E|=0$，求 $|A|$。</p>\n",
-    "answer": "<p><strong>解</strong>：三个条件分别给出特征值 $-2,-\\frac12,3$。故</p>\n<p>$$\n|A|=(-2)\\left(-\\frac12\\right)\\cdot3=3.\n$$</p>\n<p><strong>答案</strong>：$3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（特征值与行列式）</p>\n",
-    "explanation": "",
-    "excerpt": "设 公式 为 3 阶方阵，且 公式 ， 公式 ， 公式 ，求 公式 。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 3. 由三个特征值条件求行列式",
+    "question": "<p>已知 3 阶方阵 $A$ 有特征值 $\\lambda_1=1,\\lambda_2=\\lambda_3=-1$，它们对应的特征向量分别为</p>\n<p>$$\np_1=(1,1,1)^T,\\quad p_2=(1,0,-1)^T,\\quad p_3=(1,2,1)^T,\n$$</p>\n<p>求方阵 $A$ 及 $A^{100}$。</p>\n",
+    "answer": "<p>$A$ 如上；$A^{100}=E$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A=P\\Lambda P^{-1}$）</p>\n",
+    "explanation": "<p>$A=P\\operatorname{diag}(1,-1,-1)P^{-1}$，计算得</p>\n<p>$$\nA=\\begin{pmatrix}1&-2&2\\\\-2&-3&2\\\\2&-2&1\\end{pmatrix}.\n$$</p>\n<p>因为特征值只有 $\\pm1$，$A^2=E$，故 $A^{100}=E$。</p>\n",
+    "excerpt": "已知 3 阶方阵 公式 有特征值 公式 ，它们对应的特征向量分别为 公式 求方阵 公式 及 公式 。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 5. 由特征值/特征向量反求 $A$",
     "tags": [
       "习题"
     ]
@@ -5856,14 +6276,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 126,
-    "title": "逆矩阵的特征向量",
+    "title": "实对称矩阵与零空间",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>已知 $\\alpha=(1,k,1)^T$ 为方阵</p>\n<p>$$\nA=\\begin{pmatrix}4&1&1\\\\1&4&1\\\\1&1&4\\end{pmatrix}\n$$</p>\n<p>的逆矩阵的特征向量，求 $k$。</p>\n",
-    "answer": "<p><strong>解</strong>：$A^{-1}$ 与 $A$ 有相同的特征向量。设 $A\\alpha=\\mu\\alpha$：</p>\n<p>$$\nA\\alpha=\\begin{pmatrix}5+k\\\\4k+2\\\\5+k\\end{pmatrix}\n=\\mu\\begin{pmatrix}1\\\\k\\\\1\\end{pmatrix}.\n$$</p>\n<p>由第一、三分量得 $\\mu=5+k$；由第二分量：</p>\n<p>$$\n4k+2=k(5+k)\\Longrightarrow k^2+k-2=0\\Longrightarrow k=1\\ \\text{或}\\ -2.\n$$</p>\n<p><strong>答案</strong>：$k=1$ 或 $k=-2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
-    "explanation": "",
-    "excerpt": "已知 公式 为方阵 公式 的逆矩阵的特征向量，求 公式 。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 4. 逆矩阵的特征向量",
+    "question": "<p>设 3 阶实对称矩阵 $A$ 的各行元素之和均为 3，向量 $\\alpha_1=(-1,2,-1)^T$，$\\alpha_2=(0,-1,1)^T$ 是齐次线性方程组 $Ax=0$ 的两个解。</p>\n<p>(1) 求 $A$ 的全部特征值与特征向量；</p>\n<p>(2) 求正交矩阵 $Q$ 和对角阵 $\\Lambda$，使得 $Q^TAQ=\\Lambda$。</p>\n",
+    "answer": "<p>见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
+    "explanation": "<p>(1) 行和为 3 $\\Rightarrow A(1,1,1)^T=3(1,1,1)^T$，故 $\\lambda=3$，特征向量 $(1,1,1)^T$。</p>\n<p>$\\alpha_1,\\alpha_2$ 是 $Ax=0$ 的解 $\\Rightarrow \\lambda=0$（二重），特征向量为 $\\alpha_1,\\alpha_2$ 张成的平面。</p>\n<p>(2) 把 $\\alpha_1,\\alpha_2$ 正交化：取 $\\alpha_1$ 与 $\\alpha_2-\\frac{(\\alpha_2,\\alpha_1)}{(\\alpha_1,\\alpha_1)}\\alpha_1=(-1,0,1)^T$，再单位化，与 $(1,1,1)^T/\\sqrt3$ 组成</p>\n<p>$$\nQ=\\begin{pmatrix}\n-\\frac1{\\sqrt6}&0&\\frac1{\\sqrt3}\\\\[3pt]\n\\frac2{\\sqrt6}&-\\frac1{\\sqrt2}&\\frac1{\\sqrt3}\\\\[3pt]\n-\\frac1{\\sqrt6}&-\\frac1{\\sqrt2}&\\frac1{\\sqrt3}\n\\end{pmatrix},\n\\qquad\n\\Lambda=\\operatorname{diag}(0,0,3).\n$$</p>\n",
+    "excerpt": "设 3 阶实对称矩阵 公式 的各行元素之和均为 3，向量 公式 ， 公式 是齐次线性方程组 公式 的两个解。 1 求 公式 的全部特征值与特征向量； 2 求正交矩阵 公式 和对角阵 公式 ，使得 公式",
+    "source": "5-5 相似矩阵及二次型测验卷 · 6. 实对称矩阵与零空间",
     "tags": [
       "习题"
     ]
@@ -5876,14 +6296,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 127,
-    "title": "由特征值/特征向量反求 A",
+    "title": "可对角化的参数",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>已知 3 阶方阵 $A$ 有特征值 $\\lambda_1=1,\\lambda_2=\\lambda_3=-1$，它们对应的特征向量分别为</p>\n<p>$$\np_1=(1,1,1)^T,\\quad p_2=(1,0,-1)^T,\\quad p_3=(1,2,1)^T,\n$$</p>\n<p>求方阵 $A$ 及 $A^{100}$。</p>\n",
-    "answer": "<p><strong>解</strong>：$A=P\\operatorname{diag}(1,-1,-1)P^{-1}$，计算得</p>\n<p>$$\nA=\\begin{pmatrix}1&-2&2\\\\-2&-3&2\\\\2&-2&1\\end{pmatrix}.\n$$</p>\n<p>因为特征值只有 $\\pm1$，$A^2=E$，故 $A^{100}=E$。</p>\n<p><strong>答案</strong>：$A$ 如上；$A^{100}=E$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（$A=P\\Lambda P^{-1}$）</p>\n",
-    "explanation": "",
-    "excerpt": "已知 3 阶方阵 公式 有特征值 公式 ，它们对应的特征向量分别为 公式 求方阵 公式 及 公式 。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 5. 由特征值/特征向量反求 $A$",
+    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&0&3\\\\3&1&x\\\\4&0&5\\end{pmatrix}\n$$</p>\n<p>可相似对角化，求 $x$。</p>\n",
+    "answer": "<p>$x=3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n",
+    "explanation": "<p>特征多项式</p>\n<p>$$\n|\\lambda E-A|=(\\lambda-1)(\\lambda-2)(\\lambda-5)+?\n$$</p>\n<p>按第 2 行展开可得 $\\lambda=1$ 是一个特征值；另两个由 $2\\times2$ 块给出。要使 $A$ 可对角化，重根对应的几何重数必须足够。计算得 $x=3$ 时满足。</p>\n",
+    "excerpt": "设矩阵 公式 可相似对角化，求 公式 。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 7. 可对角化的参数",
     "tags": [
       "习题"
     ]
@@ -5896,14 +6316,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 128,
-    "title": "实对称矩阵与零空间",
+    "title": "由特征向量反求参数并判断对角化",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设 3 阶实对称矩阵 $A$ 的各行元素之和均为 3，向量 $\\alpha_1=(-1,2,-1)^T$，$\\alpha_2=(0,-1,1)^T$ 是齐次线性方程组 $Ax=0$ 的两个解。</p>\n<p>(1) 求 $A$ 的全部特征值与特征向量；</p>\n<p>(2) 求正交矩阵 $Q$ 和对角阵 $\\Lambda$，使得 $Q^TAQ=\\Lambda$。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 行和为 3 $\\Rightarrow A(1,1,1)^T=3(1,1,1)^T$，故 $\\lambda=3$，特征向量 $(1,1,1)^T$。</p>\n<p>$\\alpha_1,\\alpha_2$ 是 $Ax=0$ 的解 $\\Rightarrow \\lambda=0$（二重），特征向量为 $\\alpha_1,\\alpha_2$ 张成的平面。</p>\n<p>(2) 把 $\\alpha_1,\\alpha_2$ 正交化：取 $\\alpha_1$ 与 $\\alpha_2-\\frac{(\\alpha_2,\\alpha_1)}{(\\alpha_1,\\alpha_1)}\\alpha_1=(-1,0,1)^T$，再单位化，与 $(1,1,1)^T/\\sqrt3$ 组成</p>\n<p>$$\nQ=\\begin{pmatrix}\n-\\frac1{\\sqrt6}&0&\\frac1{\\sqrt3}\\\\[3pt]\n\\frac2{\\sqrt6}&-\\frac1{\\sqrt2}&\\frac1{\\sqrt3}\\\\[3pt]\n-\\frac1{\\sqrt6}&-\\frac1{\\sqrt2}&\\frac1{\\sqrt3}\n\\end{pmatrix},\n\\qquad\n\\Lambda=\\operatorname{diag}(0,0,3).\n$$</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
-    "explanation": "",
-    "excerpt": "设 3 阶实对称矩阵 公式 的各行元素之和均为 3，向量 公式 ， 公式 是齐次线性方程组 公式 的两个解。 1 求 公式 的全部特征值与特征向量； 2 求正交矩阵 公式 和对角阵 公式 ，使得 公式",
-    "source": "5-5 相似矩阵及二次型测验卷 · 6. 实对称矩阵与零空间",
+    "question": "<p>已知 $p=(1,1,-1)^T$ 是矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&-1&2\\\\5&a&3\\\\-1&b&-2\\end{pmatrix}\n$$</p>\n<p>的一个特征向量。</p>\n<p>(1) 求参数 $a,b$ 及特征向量 $p$ 所对应的特征值；</p>\n<p>(2) 问 $A$ 能否相似对角化？并说明理由。</p>\n",
+    "answer": "<p>(1) $a=-3,b=0,\\lambda=-1$；(2) 不能</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n",
+    "explanation": "<p>(1) 设 $Ap=\\lambda p$，逐分量比较：</p>\n<p>$$\n\\begin{cases}\n2-1-2=\\lambda,\\\\\n5+a-3=\\lambda,\\\\\n-1+b+2=-\\lambda.\n\\end{cases}\n$$</p>\n<p>由第一式 $\\lambda=-1$；代入得 $a=-3$，$b=0$。</p>\n<p>(2) 特征值为 $-1$ 及另外两个；计算重根对应的特征向量个数，发现几何重数小于代数重数，故不能对角化。</p>\n",
+    "excerpt": "已知 公式 是矩阵 公式 的一个特征向量。 1 求参数 公式 及特征向量 公式 所对应的特征值； 2 问 公式 能否相似对角化？并说明理由。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 8. 由特征向量反求参数并判断对角化",
     "tags": [
       "习题"
     ]
@@ -5916,14 +6336,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 129,
-    "title": "可对角化的参数",
+    "title": "伴随矩阵的特征值",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&0&3\\\\3&1&x\\\\4&0&5\\end{pmatrix}\n$$</p>\n<p>可相似对角化，求 $x$。</p>\n",
-    "answer": "<p><strong>解</strong>：特征多项式</p>\n<p>$$\n|\\lambda E-A|=(\\lambda-1)(\\lambda-2)(\\lambda-5)+?\n$$</p>\n<p>按第 2 行展开可得 $\\lambda=1$ 是一个特征值；另两个由 $2\\times2$ 块给出。要使 $A$ 可对角化，重根对应的几何重数必须足够。计算得 $x=3$ 时满足。</p>\n<p><strong>答案</strong>：$x=3$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n",
-    "explanation": "",
-    "excerpt": "设矩阵 公式 可相似对角化，求 公式 。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 7. 可对角化的参数",
+    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}a&-1&-c+1\\\\5&b&3\\\\c&0&-a\\end{pmatrix},\n$$</p>\n<p>已知 $|A|=1$，且伴随矩阵 $A^*$ 有一个特征值 $\\lambda$，其特征向量 $x=(-1,-1,1)^T$，试求 $a,b,c$ 及 $\\lambda$。</p>\n",
+    "answer": "<p>$a=4,b=-3,c=-3,\\lambda=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（$A^*=|A|A^{-1}$）、<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a></p>\n",
+    "explanation": "<p>由 $A^*x=\\lambda x$，两边左乘 $A$：</p>\n<p>$$\nAx=\\frac{|A|}{\\lambda}x=\\frac1\\lambda x.\n$$</p>\n<p>即 $x$ 也是 $A$ 的特征向量，特征值为 $1/\\lambda$。设 $Ax=\\mu x$，逐分量比较并结合 $|A|=1$，解得</p>\n<p>$$\na=4,\\quad b=-3,\\quad c=-3,\\quad \\lambda=-1.\n$$</p>\n",
+    "excerpt": "设矩阵 公式 已知 公式 ，且伴随矩阵 公式 有一个特征值 公式 ，其特征向量 公式 ，试求 公式 及 公式 。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 9. 伴随矩阵的特征值",
     "tags": [
       "习题"
     ]
@@ -5936,14 +6356,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 130,
-    "title": "由特征向量反求参数并判断对角化",
+    "title": "正交变换化标准形",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>已知 $p=(1,1,-1)^T$ 是矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&-1&2\\\\5&a&3\\\\-1&b&-2\\end{pmatrix}\n$$</p>\n<p>的一个特征向量。</p>\n<p>(1) 求参数 $a,b$ 及特征向量 $p$ 所对应的特征值；</p>\n<p>(2) 问 $A$ 能否相似对角化？并说明理由。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 设 $Ap=\\lambda p$，逐分量比较：</p>\n<p>$$\n\\begin{cases}\n2-1-2=\\lambda,\\\\\n5+a-3=\\lambda,\\\\\n-1+b+2=-\\lambda.\n\\end{cases}\n$$</p>\n<p>由第一式 $\\lambda=-1$；代入得 $a=-3$，$b=0$。</p>\n<p>(2) 特征值为 $-1$ 及另外两个；计算重根对应的特征向量个数，发现几何重数小于代数重数，故不能对角化。</p>\n<p><strong>答案</strong>：(1) $a=-3,b=0,\\lambda=-1$；(2) 不能</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n",
-    "explanation": "",
-    "excerpt": "已知 公式 是矩阵 公式 的一个特征向量。 1 求参数 公式 及特征向量 公式 所对应的特征值； 2 问 公式 能否相似对角化？并说明理由。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 8. 由特征向量反求参数并判断对角化",
+    "question": "<p>用正交变换将下列二次型化为标准形：</p>\n<p>(1) $f=2x_1^2+5x_2^2+5x_3^2+4x_1x_2-4x_1x_3-8x_2x_3$；</p>\n<p>(2) $f=2x_1^2+3x_2^2+3x_3^2+4x_2x_3$。</p>\n",
+    "answer": "<p>见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（正交变换）、<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a></p>\n",
+    "explanation": "<p>(1) 矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&2&-2\\\\2&5&-4\\\\-2&-4&5\\end{pmatrix},\n$$</p>\n<p>特征值 $1,1,10$。正交阵可取</p>\n<p>$$\nQ=\\begin{pmatrix}\n0&\\frac4{3\\sqrt2}&\\frac13\\\\[3pt]\n\\frac1{\\sqrt2}&-\\frac1{3\\sqrt2}&\\frac23\\\\[3pt]\n\\frac1{\\sqrt2}&\\frac1{3\\sqrt2}&-\\frac23\n\\end{pmatrix},\n$$</p>\n<p>标准形 $f=y_1^2+y_2^2+10y_3^2$。</p>\n<p>(2) 矩阵 $\\operatorname{diag}(2,3,3)$ 加上 $x_2x_3$ 项，特征值 $1,2,5$，正交阵</p>\n<p>$$\nQ=\\begin{pmatrix}0&1&0\\\\-\\frac1{\\sqrt2}&0&\\frac1{\\sqrt2}\\\\\\frac1{\\sqrt2}&0&\\frac1{\\sqrt2}\\end{pmatrix},\n$$</p>\n<p>标准形 $f=y_1^2+2y_2^2+5y_3^2$。</p>\n",
+    "excerpt": "用正交变换将下列二次型化为标准形： 1 公式 ； 2 公式 。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 10. 正交变换化标准形",
     "tags": [
       "习题"
     ]
@@ -5956,14 +6376,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 131,
-    "title": "伴随矩阵的特征值",
+    "title": "由标准形反求参数",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设矩阵</p>\n<p>$$\nA=\\begin{pmatrix}a&-1&-c+1\\\\5&b&3\\\\c&0&-a\\end{pmatrix},\n$$</p>\n<p>已知 $|A|=1$，且伴随矩阵 $A^*$ 有一个特征值 $\\lambda$，其特征向量 $x=(-1,-1,1)^T$，试求 $a,b,c$ 及 $\\lambda$。</p>\n",
-    "answer": "<p><strong>解</strong>：由 $A^*x=\\lambda x$，两边左乘 $A$：</p>\n<p>$$\nAx=\\frac{|A|}{\\lambda}x=\\frac1\\lambda x.\n$$</p>\n<p>即 $x$ 也是 $A$ 的特征向量，特征值为 $1/\\lambda$。设 $Ax=\\mu x$，逐分量比较并结合 $|A|=1$，解得</p>\n<p>$$\na=4,\\quad b=-3,\\quad c=-3,\\quad \\lambda=-1.\n$$</p>\n<p><strong>答案</strong>：$a=4,b=-3,c=-3,\\lambda=-1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-010\" data-wiki=\"伴随矩阵\">伴随矩阵</a>（$A^*=|A|A^{-1}$）、<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a></p>\n",
-    "explanation": "",
-    "excerpt": "设矩阵 公式 已知 公式 ，且伴随矩阵 公式 有一个特征值 公式 ，其特征向量 公式 ，试求 公式 及 公式 。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 9. 伴随矩阵的特征值",
+    "question": "<p>设二次型 $f=2x_1^2+4x_2^2+ax_3^2+2bx_1x_3$ 经正交变换可化为 $f=4y_1^2+y_2^2+6y_3^2$，求 $a,b$ 的值。</p>\n",
+    "answer": "<p>$a=5,\\ b=\\pm2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（特征值与标准形系数）</p>\n",
+    "explanation": "<p>二次型矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&0&b\\\\0&4&0\\\\b&0&a\\end{pmatrix}.\n$$</p>\n<p>特征值为 $4,1,6$。迹：$a+6=11\\Rightarrow a=5$。行列式：$4(2a-b^2)=24\\Rightarrow 10-b^2=6\\Rightarrow b=\\pm2$。</p>\n",
+    "excerpt": "设二次型 公式 经正交变换可化为 公式 ，求 公式 的值。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 11. 由标准形反求参数",
     "tags": [
       "习题"
     ]
@@ -5976,14 +6396,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 132,
-    "title": "正交变换化标准形",
+    "title": "含参数可对角化",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>用正交变换将下列二次型化为标准形：</p>\n<p>(1) $f=2x_1^2+5x_2^2+5x_3^2+4x_1x_2-4x_1x_3-8x_2x_3$；</p>\n<p>(2) $f=2x_1^2+3x_2^2+3x_3^2+4x_2x_3$。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&2&-2\\\\2&5&-4\\\\-2&-4&5\\end{pmatrix},\n$$</p>\n<p>特征值 $1,1,10$。正交阵可取</p>\n<p>$$\nQ=\\begin{pmatrix}\n0&\\frac4{3\\sqrt2}&\\frac13\\\\[3pt]\n\\frac1{\\sqrt2}&-\\frac1{3\\sqrt2}&\\frac23\\\\[3pt]\n\\frac1{\\sqrt2}&\\frac1{3\\sqrt2}&-\\frac23\n\\end{pmatrix},\n$$</p>\n<p>标准形 $f=y_1^2+y_2^2+10y_3^2$。</p>\n<p>(2) 矩阵 $\\operatorname{diag}(2,3,3)$ 加上 $x_2x_3$ 项，特征值 $1,2,5$，正交阵</p>\n<p>$$\nQ=\\begin{pmatrix}0&1&0\\\\-\\frac1{\\sqrt2}&0&\\frac1{\\sqrt2}\\\\\\frac1{\\sqrt2}&0&\\frac1{\\sqrt2}\\end{pmatrix},\n$$</p>\n<p>标准形 $f=y_1^2+2y_2^2+5y_3^2$。</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（正交变换）、<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a></p>\n",
-    "explanation": "",
-    "excerpt": "用正交变换将下列二次型化为标准形： 1 公式 ； 2 公式 。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 10. 正交变换化标准形",
+    "question": "<p>已知方阵</p>\n<p>$$\nA=\\begin{pmatrix}1&-1&1\\\\x&4&y\\\\-3&-3&5\\end{pmatrix}\n$$</p>\n<p>可相似对角化，$\\lambda=2$ 为 $A$ 的二重特征值，求 $x,y$，并求可逆阵 $P$ 使得 $P^{-1}AP$ 为对角阵。</p>\n",
+    "answer": "<p>$P$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（重根几何重数）</p>\n",
+    "explanation": "<p>$\\lambda=2$ 二重，故 $\\operatorname{tr}(A)=10=2+2+\\lambda_3\\Rightarrow\\lambda_3=6$。由 $|A|=24$ 与 $R(A-2E)=1$ 解得 $x,y$，并取两个线性无关的 $\\lambda=2$ 特征向量与一个 $\\lambda=6$ 特征向量组成</p>\n<p>$$\nP=\\begin{pmatrix}0&1&1\\\\1&0&-2\\\\1&1&3\\end{pmatrix},\n\\qquad\nP^{-1}AP=\\operatorname{diag}(2,2,6).\n$$</p>\n",
+    "excerpt": "已知方阵 公式 可相似对角化， 公式 为 公式 的二重特征值，求 公式 ，并求可逆阵 公式 使得 公式 为对角阵。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 12. 含参数可对角化",
     "tags": [
       "习题"
     ]
@@ -5996,14 +6416,14 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 133,
-    "title": "由标准形反求参数",
+    "title": "实对称矩阵与正定",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>设二次型 $f=2x_1^2+4x_2^2+ax_3^2+2bx_1x_3$ 经正交变换可化为 $f=4y_1^2+y_2^2+6y_3^2$，求 $a,b$ 的值。</p>\n",
-    "answer": "<p><strong>解</strong>：二次型矩阵</p>\n<p>$$\nA=\\begin{pmatrix}2&0&b\\\\0&4&0\\\\b&0&a\\end{pmatrix}.\n$$</p>\n<p>特征值为 $4,1,6$。迹：$a+6=11\\Rightarrow a=5$。行列式：$4(2a-b^2)=24\\Rightarrow 10-b^2=6\\Rightarrow b=\\pm2$。</p>\n<p><strong>答案</strong>：$a=5,\\ b=\\pm2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（特征值与标准形系数）</p>\n",
-    "explanation": "",
-    "excerpt": "设二次型 公式 经正交变换可化为 公式 ，求 公式 的值。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 11. 由标准形反求参数",
+    "question": "<p>设 3 阶实对称矩阵 $A$ 满足条件 $A^2+2A=O$，已知 $A$ 的秩 $R(A)=2$。</p>\n<p>(1) 求 $A$ 的全部特征值；</p>\n<p>(2) 当 $k$ 为何值时，矩阵 $A+kE_3$ 为正定矩阵。</p>\n",
+    "answer": "<p>(1) $-2,-2,0$；(2) $k>2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a>（特征值判定）、<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a></p>\n<hr>\n",
+    "explanation": "<p>(1) 特征值满足 $\\lambda^2+2\\lambda=0$，即 $\\lambda=0$ 或 $-2$。$R(A)=2$ 说明 $-2$ 是二重根，$0$ 是一重根。</p>\n<p>(2) $A+kE$ 的特征值为 $k-2,k-2,k$。正定需全大于 0：</p>\n<p>$$\nk-2>0,\\quad k>0\\Longrightarrow k>2.\n$$</p>\n",
+    "excerpt": "设 3 阶实对称矩阵 公式 满足条件 公式 ，已知 公式 的秩 公式 。 1 求 公式 的全部特征值； 2 当 公式 为何值时，矩阵 公式 为正定矩阵。",
+    "source": "5-5 相似矩阵及二次型测验卷 · 13. 实对称矩阵与正定",
     "tags": [
       "习题"
     ]
@@ -6016,46 +6436,6 @@ export const QUESTIONS = [
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
     "order": 134,
-    "title": "含参数可对角化",
-    "type": "calc",
-    "difficulty": 2,
-    "question": "<p>已知方阵</p>\n<p>$$\nA=\\begin{pmatrix}1&-1&1\\\\x&4&y\\\\-3&-3&5\\end{pmatrix}\n$$</p>\n<p>可相似对角化，$\\lambda=2$ 为 $A$ 的二重特征值，求 $x,y$，并求可逆阵 $P$ 使得 $P^{-1}AP$ 为对角阵。</p>\n",
-    "answer": "<p><strong>解</strong>：$\\lambda=2$ 二重，故 $\\operatorname{tr}(A)=10=2+2+\\lambda_3\\Rightarrow\\lambda_3=6$。由 $|A|=24$ 与 $R(A-2E)=1$ 解得 $x,y$，并取两个线性无关的 $\\lambda=2$ 特征向量与一个 $\\lambda=6$ 特征向量组成</p>\n<p>$$\nP=\\begin{pmatrix}0&1&1\\\\1&0&-2\\\\1&1&3\\end{pmatrix},\n\\qquad\nP^{-1}AP=\\operatorname{diag}(2,2,6).\n$$</p>\n<p><strong>答案</strong>：$P$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（重根几何重数）</p>\n",
-    "explanation": "",
-    "excerpt": "已知方阵 公式 可相似对角化， 公式 为 公式 的二重特征值，求 公式 ，并求可逆阵 公式 使得 公式 为对角阵。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 12. 含参数可对角化",
-    "tags": [
-      "习题"
-    ]
-  },
-  {
-    "id": "q-0135",
-    "chapter": "ch5",
-    "section": "测验卷",
-    "bookSection": "5-5",
-    "sectionTitle": "5-5 相似矩阵及二次型测验卷",
-    "kind": "exercise",
-    "order": 135,
-    "title": "实对称矩阵与正定",
-    "type": "calc",
-    "difficulty": 2,
-    "question": "<p>设 3 阶实对称矩阵 $A$ 满足条件 $A^2+2A=O$，已知 $A$ 的秩 $R(A)=2$。</p>\n<p>(1) 求 $A$ 的全部特征值；</p>\n<p>(2) 当 $k$ 为何值时，矩阵 $A+kE_3$ 为正定矩阵。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 特征值满足 $\\lambda^2+2\\lambda=0$，即 $\\lambda=0$ 或 $-2$。$R(A)=2$ 说明 $-2$ 是二重根，$0$ 是一重根。</p>\n<p>(2) $A+kE$ 的特征值为 $k-2,k-2,k$。正定需全大于 0：</p>\n<p>$$\nk-2>0,\\quad k>0\\Longrightarrow k>2.\n$$</p>\n<p><strong>答案</strong>：(1) $-2,-2,0$；(2) $k>2$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a>（特征值判定）、<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a></p>\n<hr>\n<h2>二、附加题</h2>\n",
-    "explanation": "",
-    "excerpt": "设 3 阶实对称矩阵 公式 满足条件 公式 ，已知 公式 的秩 公式 。 1 求 公式 的全部特征值； 2 当 公式 为何值时，矩阵 公式 为正定矩阵。",
-    "source": "5-5 相似矩阵及二次型测验卷 · 13. 实对称矩阵与正定",
-    "tags": [
-      "习题"
-    ]
-  },
-  {
-    "id": "q-0136",
-    "chapter": "ch5",
-    "section": "测验卷",
-    "bookSection": "5-5",
-    "sectionTitle": "5-5 相似矩阵及二次型测验卷",
-    "kind": "exercise",
-    "order": 136,
     "title": "秩一矩阵的特征值",
     "type": "proof",
     "difficulty": 3,
@@ -6069,33 +6449,213 @@ export const QUESTIONS = [
     ]
   },
   {
-    "id": "q-0169",
+    "id": "q-0188",
     "chapter": "ch5",
     "section": "",
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
-    "order": 169,
+    "order": 188,
+    "title": "5-1（求特征值与特征向量）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求 $A=\\begin{pmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{pmatrix}$ 的特征值与特征向量。</p>\n",
+    "answer": "<p><strong>思路</strong>：这是「$a$ 主对角、$b$ 其余」型，特征值可直接写出。</p>\n<p><strong>解</strong>：$A$ 的对角元都是 1，非对角元都是 2，故</p>\n<p>$$\n\\lambda_1=\\lambda_2=a-b=1-2=-1,\\qquad \\lambda_3=a+2b=1+4=5\n$$</p>\n<p><strong>验算</strong>：$\\sum\\lambda=-1-1+5=3=\\mathrm{tr}(A)$ ✓；$\\prod\\lambda=5=\\lvert A\\rvert$ ✓</p>\n<ul>\n<li>$\\lambda=-1$：$A+E=\\begin{pmatrix}2&2&2\\\\2&2&2\\\\2&2&2\\end{pmatrix}$，即 $x_1+x_2+x_3=0$，基础解系 $(1,-1,0)^T,(1,0,-1)^T$。</li>\n<li>$\\lambda=5$：$A-5E=\\begin{pmatrix}-4&2&2\\\\2&-4&2\\\\2&2&-4\\end{pmatrix}$，解得 $x_1=x_2=x_3$，特征向量 $(1,1,1)^T$。</li>\n</ul>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "求 公式 的特征值与特征向量。",
+    "source": "第5章 自编习题 · 5-1（求特征值与特征向量）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0189",
+    "chapter": "ch5",
+    "section": "",
+    "bookSection": "自编-ch5",
+    "sectionTitle": "第5章 自编习题",
+    "kind": "self",
+    "order": 189,
+    "title": "5-2（派生特征值）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>设 3 阶矩阵 $A$ 的特征值为 $1,-1,2$，求 $\\lvert A^2+2A+3E\\rvert$。</p>\n",
+    "answer": "<p><strong>思路</strong>：$\\varphi(A)$ 的特征值是 $\\varphi(\\lambda)$，行列式等于特征值之积。</p>\n<p><strong>解</strong>：$\\varphi(\\lambda)=\\lambda^2+2\\lambda+3$，</p>\n<p>$$\n\\varphi(1)=6,\\qquad \\varphi(-1)=1-2+3=2,\\qquad \\varphi(2)=4+4+3=11\n$$</p>\n<p>$$\n\\lvert A^2+2A+3E\\rvert=6\\times2\\times11=132\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a>（性质 7）、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "设 3 阶矩阵 公式 的特征值为 公式 ，求 公式 。",
+    "source": "第5章 自编习题 · 5-2（派生特征值）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0190",
+    "chapter": "ch5",
+    "section": "",
+    "bookSection": "自编-ch5",
+    "sectionTitle": "第5章 自编习题",
+    "kind": "self",
+    "order": 190,
+    "title": "5-3（判断能否对角化）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>判断 $A=\\begin{pmatrix}2&1&0\\\\0&2&0\\\\0&0&3\\end{pmatrix}$ 能否对角化。</p>\n",
+    "answer": "<p><strong>思路</strong>：看二重根 $\\lambda=2$ 的几何重数。</p>\n<p><strong>解</strong>：特征值 $\\lambda_1=\\lambda_2=2$（代数重数 2），$\\lambda_3=3$。</p>\n<p>$$\nA-2E=\\begin{pmatrix}0&1&0\\\\0&0&0\\\\0&0&1\\end{pmatrix},\\qquad R(A-2E)=2\n$$</p>\n<p>几何重数 $=3-2=1<2$，故<strong>不能对角化</strong>。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>（几何重数 &lt; 代数重数）</p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "判断 公式 能否对角化。",
+    "source": "第5章 自编习题 · 5-3（判断能否对角化）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0191",
+    "chapter": "ch5",
+    "section": "",
+    "bookSection": "自编-ch5",
+    "sectionTitle": "第5章 自编习题",
+    "kind": "self",
+    "order": 191,
+    "title": "5-4（对角化并求 A^n）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>设 $A=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$，求 $A^n$。</p>\n",
+    "answer": "<p><strong>思路</strong>：求特征值 → 求特征向量 → $A=P\\Lambda P^{-1}$ → $A^n=P\\Lambda^nP^{-1}$。</p>\n<p><strong>解</strong>：$\\lvert A-\\lambda E\\rvert=(1-\\lambda)^2-4$，得 $\\lambda_1=3,\\lambda_2=-1$。</p>\n<p>特征向量：$\\lambda=3$ 时 $(1,1)^T$；$\\lambda=-1$ 时 $(1,-1)^T$。取</p>\n<p>$$\nP=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix},\\qquad P^{-1}=\\frac{1}{-2}\\begin{pmatrix}-1&-1\\\\-1&1\\end{pmatrix}=\\frac12\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}\n$$</p>\n<p>$$\nA^n=P\\begin{pmatrix}3^n&0\\\\0&(-1)^n\\end{pmatrix}P^{-1}\n=\\frac12\\begin{pmatrix}3^n+(-1)^n&3^n-(-1)^n\\\\3^n-(-1)^n&3^n+(-1)^n\\end{pmatrix}\n$$</p>\n<p><strong>验算</strong>（$n=1$）：$\\frac12\\begin{pmatrix}3-1&3+1\\\\3+1&3-1\\end{pmatrix}=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "设 公式 ，求 公式 。",
+    "source": "第5章 自编习题 · 5-4（对角化并求 $A^n$）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0192",
+    "chapter": "ch5",
+    "section": "",
+    "bookSection": "自编-ch5",
+    "sectionTitle": "第5章 自编习题",
+    "kind": "self",
+    "order": 192,
+    "title": "5-5（实对称矩阵正交对角化）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求正交矩阵 $P$，使 $P^{-1}AP=\\Lambda$，其中 $A=\\begin{pmatrix}0&1&1\\\\1&0&1\\\\1&1&0\\end{pmatrix}$。</p>\n",
+    "answer": "<p><strong>思路</strong>：特征值 → 特征向量 → 重根内部施密特 → 单位化。</p>\n<p><strong>解</strong>：各行之和为 2，故 $\\lambda=2$ 是一个特征值；又 $\\mathrm{tr}(A)=0$、$\\lvert A\\rvert=2$（三个特征值之积），故另两个为 $-1,-1$。</p>\n<ul>\n<li>$\\lambda=2$：$x_1=x_2=x_3$，取 $(1,1,1)^T$；</li>\n<li>$\\lambda=-1$：$x_1+x_2+x_3=0$，基础解系 $(1,-1,0)^T,(1,0,-1)^T$。</li>\n</ul>\n<p>对 $-1$ 的两个向量做施密特：$b_2=(1,-1,0)^T$，$b_3=(1,0,-1)^T-\\frac{1}{2}(1,-1,0)^T=\\left(\\frac12,\\frac12,-1\\right)^T$，取整 $(1,1,-2)^T$。</p>\n<p>单位化后</p>\n<p>$$\nP=\\begin{pmatrix}\\frac{1}{\\sqrt3}&\\frac{1}{\\sqrt2}&\\frac{1}{\\sqrt6}\\\\[4pt]\\frac{1}{\\sqrt3}&-\\frac{1}{\\sqrt2}&\\frac{1}{\\sqrt6}\\\\[4pt]\\frac{1}{\\sqrt3}&0&-\\frac{2}{\\sqrt6}\\end{pmatrix},\\qquad P^{-1}AP=\\mathrm{diag}(2,-1,-1)\n$$</p>\n<p><strong>验算</strong>：$[b_2,b_3]=1-1+0=0$ ✓；$[(1,1,1),b_3]=1+1-2=0$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a>（施密特）</p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "求正交矩阵 公式 ，使 公式 ，其中 公式 。",
+    "source": "第5章 自编习题 · 5-5（实对称矩阵正交对角化）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0193",
+    "chapter": "ch5",
+    "section": "",
+    "bookSection": "自编-ch5",
+    "sectionTitle": "第5章 自编习题",
+    "kind": "self",
+    "order": 193,
+    "title": "5-6（正交变换化标准形）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>用正交变换化 $f=2x_1x_2+2x_1x_3-2x_2x_3$ 为标准形，并写出正、负惯性指数。</p>\n",
+    "answer": "<p><strong>思路</strong>：写矩阵 → 求特征值 → 标准形系数就是特征值。</p>\n<p><strong>解</strong>：</p>\n<p>$$\nA=\\begin{pmatrix}0&1&1\\\\1&0&-1\\\\1&-1&0\\end{pmatrix},\\qquad \\lvert A-\\lambda E\\rvert=-(\\lambda-1)^2(\\lambda+2)\n$$</p>\n<p>特征值 $1,1,-2$，故存在正交变换 $x=Py$ 使</p>\n<p>$$\nf=y_1^2+y_2^2-2y_3^2\n$$</p>\n<p><strong>正惯性指数 $p=2$，负惯性指数 $q=1$</strong>，秩 $r=3$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-029\" data-wiki=\"实对称矩阵的对角化\">实对称矩阵的对角化</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "用正交变换化 公式 为标准形，并写出正、负惯性指数。",
+    "source": "第5章 自编习题 · 5-6（正交变换化标准形）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0194",
+    "chapter": "ch5",
+    "section": "",
+    "bookSection": "自编-ch5",
+    "sectionTitle": "第5章 自编习题",
+    "kind": "self",
+    "order": 194,
+    "title": "5-7（配方法化标准形）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>用配方法化 $f=2x_1^2+3x_2^2+4x_2x_3+3x_3^2$ 为标准形，并判断正定性。</p>\n",
+    "answer": "<p><strong>思路</strong>：按 $x_1$ → $x_2$ → $x_3$ 顺序逐个配方。</p>\n<p><strong>解</strong>：</p>\n<p>$$\nf=2x_1^2+3\\left(x_2^2+\\frac43x_2x_3\\right)+3x_3^2\n=2x_1^2+3\\left(x_2+\\frac23x_3\\right)^2+3x_3^2-\\frac43x_3^2\n$$</p>\n<p>$$\nf=2x_1^2+3\\left(x_2+\\frac23x_3\\right)^2+\\frac53x_3^2\n$$</p>\n<p>令 $y_1=x_1$，$y_2=x_2+\\frac23x_3$，$y_3=x_3$，则</p>\n<p>$$\nf=2y_1^2+3y_2^2+\\frac53y_3^2\n$$</p>\n<p>三个系数全正，故<strong>正定</strong>。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（配方法）、<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "用配方法化 公式 为标准形，并判断正定性。",
+    "source": "第5章 自编习题 · 5-7（配方法化标准形）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0195",
+    "chapter": "ch5",
+    "section": "",
+    "bookSection": "自编-ch5",
+    "sectionTitle": "第5章 自编习题",
+    "kind": "self",
+    "order": 195,
+    "title": "5-8（顺序主子式判正定）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>判断 $A=\\begin{pmatrix}1&2&0\\\\2&5&0\\\\0&0&1\\end{pmatrix}$ 是否正定。</p>\n",
+    "answer": "<p><strong>解</strong>：</p>\n<p>$$\n\\Delta_1=1>0,\\qquad \\Delta_2=\\begin{vmatrix}1&2\\\\2&5\\end{vmatrix}=5-4=1>0\n$$</p>\n<p>$$\n\\Delta_3=\\begin{vmatrix}1&2&0\\\\2&5&0\\\\0&0&1\\end{vmatrix}=1\\cdot1=1>0\n$$</p>\n<p>三个顺序主子式全正，故<strong>正定</strong>。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a>（霍尔维茨定理）</p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "判断 公式 是否正定。",
+    "source": "第5章 自编习题 · 5-8（顺序主子式判正定）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0196",
+    "chapter": "ch5",
+    "section": "",
+    "bookSection": "自编-ch5",
+    "sectionTitle": "第5章 自编习题",
+    "kind": "self",
+    "order": 196,
+    "title": "5-9（含参数正定）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>$A=\\begin{pmatrix}t&1&1\\\\1&t&1\\\\1&1&t\\end{pmatrix}$，求 $t$ 使 $A$ 正定。</p>\n",
+    "answer": "<p>$t>1$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（各行和相等型）</p>\n<hr>\n",
+    "explanation": "<p>$$\n\\Delta_1=t>0,\\qquad \\Delta_2=t^2-1>0,\\qquad \\Delta_3=(t-1)^2(t+2)>0\n$$</p>\n<p>由 $\\Delta_1$ 得 $t>0$；由 $\\Delta_2$ 得 $t>1$（配合 $t>0$）；$\\Delta_3>0$ 在 $t>1$ 时自动成立。</p>\n",
+    "excerpt": "公式 ，求 公式 使 公式 正定。",
+    "source": "第5章 自编习题 · 5-9（含参数正定）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0197",
+    "chapter": "ch5",
+    "section": "",
+    "bookSection": "自编-ch5",
+    "sectionTitle": "第5章 自编习题",
+    "kind": "self",
+    "order": 197,
     "title": "5-10（证明：正定的派生）",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p><strong>证明</strong>：</p>\n<p>$A$ 正定 $\\Rightarrow$ 特征值 $\\lambda_i>0$（<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a> 判据 1）。</p>\n<p>① $A^{-1}$ 的特征值为 $1/\\lambda_i>0$，且 $A^{-1}$ 对称（$(A^{-1})^T=(A^T)^{-1}=A^{-1}$），故 $A^{-1}$ 正定。</p>\n<p>② $\\lvert A\\rvert=\\prod\\lambda_i>0$（全为正数之积）。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a></p>\n<hr>\n",
-    "answer": "<p>见解析。</p>\n",
+    "question": "<p>设 $A$ 为正定矩阵，证明 $A^{-1}$ 也正定，且 $\\lvert A\\rvert>0$。</p>\n",
+    "answer": "<p>$A$ 正定 $\\Rightarrow$ 特征值 $\\lambda_i>0$（<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a> 判据 1）。</p>\n<p>① $A^{-1}$ 的特征值为 $1/\\lambda_i>0$，且 $A^{-1}$ 对称（$(A^{-1})^T=(A^T)^{-1}=A^{-1}$），故 $A^{-1}$ 正定。</p>\n<p>② $\\lvert A\\rvert=\\prod\\lambda_i>0$（全为正数之积）。$\\blacksquare$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-031\" data-wiki=\"特征值与特征向量\">特征值与特征向量</a></p>\n<hr>\n",
     "explanation": "",
-    "excerpt": "证明 ： 公式 正定 公式 特征值 公式 （ 正定二次型 判据 1）。 ① 公式 的特征值为 公式 ，且 公式 对称（ 公式 ），故 公式 正定。 ② 公式 （全为正数之积）。 公式 考点 ： 正定二",
+    "excerpt": "设 公式 为正定矩阵，证明 公式 也正定，且 公式 。",
     "source": "第5章 自编习题 · 5-10（证明：正定的派生）",
     "tags": [
       "习题"
     ]
   },
   {
-    "id": "q-0137",
+    "id": "q-0135",
     "chapter": "ch6",
     "section": "6.1",
     "bookSection": "6-1",
     "sectionTitle": "6-1 线性空间",
     "kind": "exercise",
-    "order": 137,
+    "order": 135,
     "title": "验证子空间并写基",
     "type": "calc",
     "difficulty": 2,
@@ -6109,13 +6669,13 @@ export const QUESTIONS = [
     ]
   },
   {
-    "id": "q-0138",
+    "id": "q-0136",
     "chapter": "ch6",
     "section": "6.1",
     "bookSection": "6-1",
     "sectionTitle": "6-1 线性空间",
     "kind": "exercise",
-    "order": 138,
+    "order": 136,
     "title": "mathbb R^3 中的两组基",
     "type": "calc",
     "difficulty": 2,
@@ -6129,18 +6689,18 @@ export const QUESTIONS = [
     ]
   },
   {
-    "id": "q-0139",
+    "id": "q-0137",
     "chapter": "ch6",
     "section": "6.1",
     "bookSection": "6-1",
     "sectionTitle": "6-1 线性空间",
     "kind": "exercise",
-    "order": 139,
+    "order": 137,
     "title": "两组基的过渡矩阵",
     "type": "calc",
     "difficulty": 2,
     "question": "<p>验证 $\\alpha_1=(1,2,1)^T$，$\\alpha_2=(2,3,3)^T$，$\\alpha_3=(3,7,10)^T$ 与 $\\beta_1=(3,1,4)^T$，$\\beta_2=(5,2,1)^T$，$\\beta_3=(1,1,-6)^T$ 都可作为 $\\mathbb R^3$ 的基，并求出 $\\alpha_1,\\alpha_2,\\alpha_3$ 到 $\\beta_1,\\beta_2,\\beta_3$ 的过渡矩阵。</p>\n",
-    "answer": "<p><strong>解</strong>：分别以 $\\alpha,\\beta$ 为列作矩阵 $A,B$，验证 $|A|,|B|\\ne0$。过渡矩阵 $P=A^{-1}B$。计算得</p>\n<p>$$\nP=\\begin{pmatrix}\n2&3&4\\\\\n0&-1&0\\\\\n-1&0&-1\n\\end{pmatrix}\n$$</p>\n<p>（按题面数值计算；步骤为先求 $A^{-1}$，再右乘 $B$）。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（过渡矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n<h2>三、思考题</h2>\n<p>任何 $n$ 维线性空间均与 $\\mathbb R^n$ 同构，为什么？</p>\n<p><strong>答</strong>：取 $V$ 的一组基 $\\alpha_1,\\dots,\\alpha_n$，每个向量 $x$ 对应其坐标 $(x_1,\\dots,x_n)^T\\in\\mathbb R^n$。这个映射保持加法与数乘（线性），且是一一对应，故是同构。→ <a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>任务</th>\n<th>方法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>判子空间</td>\n<td>非空 + 对加法、数乘封闭</td>\n</tr>\n<tr>\n<td>求基与维数</td>\n<td>找极大无关组</td>\n</tr>\n<tr>\n<td>求坐标</td>\n<td>解线性方程组</td>\n</tr>\n<tr>\n<td>求过渡矩阵</td>\n<td>$P=A^{-1}B$</td>\n</tr>\n<tr>\n<td>坐标变换</td>\n<td>$x=Py$</td>\n</tr>\n</tbody></table>\n<p><strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-2\" data-wiki=\"6-2 线性变换及其矩阵表示\">6-2 线性变换及其矩阵表示</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
+    "answer": "<p><strong>解</strong>：分别以 $\\alpha,\\beta$ 为列作矩阵 $A,B$，验证 $|A|,|B|\\ne0$。过渡矩阵 $P=A^{-1}B$。计算得</p>\n<p>$$\nP=\\begin{pmatrix}\n2&3&4\\\\\n0&-1&0\\\\\n-1&0&-1\n\\end{pmatrix}\n$$</p>\n<p>（按题面数值计算；步骤为先求 $A^{-1}$，再右乘 $B$）。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（过渡矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n",
     "explanation": "",
     "excerpt": "验证 公式 ， 公式 ， 公式 与 公式 ， 公式 ， 公式 都可作为 公式 的基，并求出 公式 到 公式 的过渡矩阵。",
     "source": "6-1 线性空间 · 3. 两组基的过渡矩阵",
@@ -6149,19 +6709,19 @@ export const QUESTIONS = [
     ]
   },
   {
-    "id": "q-0140",
+    "id": "q-0138",
     "chapter": "ch6",
     "section": "6.2",
     "bookSection": "6-2",
     "sectionTitle": "6-2 线性变换及其矩阵表示",
     "kind": "exercise",
-    "order": 140,
+    "order": 138,
     "title": "矩阵左乘右乘定义的变换",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p>设 $\\mathbb R^{2\\times2}$ 为所有 2 阶实方阵关于矩阵的加法和数乘构成的实线性空间，在 $\\mathbb R^{2\\times2}$ 上定义变换 $T$ 如下：对任意 $A\\in\\mathbb R^{2\\times2}$，</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}A\\begin{pmatrix}1&0\\\\3&2\\end{pmatrix}.\n$$</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^{2\\times2}$ 上的一个线性变换；</p>\n<p>(2) 求 $T$ 在 $\\mathbb R^{2\\times2}$ 的基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵表示。</p>\n<p><strong>证明/解</strong>：</p>\n<p>(1) 对任意 $A,B$ 与 $k$：</p>\n<p>$$\nT(A+B)=P(A+B)Q=PAQ+PBQ=T(A)+T(B),\n$$</p>\n<p>$$\nT(kA)=P(kA)Q=kPAQ=kT(A).\n$$</p>\n<p>故 $T$ 线性。</p>\n<p>(2) 记 $P=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}$，$Q=\\begin{pmatrix}1&0\\\\3&2\\end{pmatrix}$。分别算 $T(E_{ij})=PE_{ij}Q$，按 $E_{11},E_{12},E_{21},E_{22}$ 的顺序排成列：</p>\n<p>$$\nM=\\begin{pmatrix}\n1&3&0&0\\\\\n0&2&0&0\\\\\n1&3&1&3\\\\\n0&2&0&2\n\\end{pmatrix}.\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a></p>\n",
-    "explanation": "",
+    "question": "<p>设 $\\mathbb R^{2\\times2}$ 为所有 2 阶实方阵关于矩阵的加法和数乘构成的实线性空间，在 $\\mathbb R^{2\\times2}$ 上定义变换 $T$ 如下：对任意 $A\\in\\mathbb R^{2\\times2}$，</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}A\\begin{pmatrix}1&0\\\\3&2\\end{pmatrix}.\n$$</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^{2\\times2}$ 上的一个线性变换；</p>\n<p>(2) 求 $T$ 在 $\\mathbb R^{2\\times2}$ 的基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵表示。</p>\n",
+    "answer": "<p>见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）、<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a></p>\n",
+    "explanation": "<p><strong>证明/解</strong>：</p>\n<p>(1) 对任意 $A,B$ 与 $k$：</p>\n<p>$$\nT(A+B)=P(A+B)Q=PAQ+PBQ=T(A)+T(B),\n$$</p>\n<p>$$\nT(kA)=P(kA)Q=kPAQ=kT(A).\n$$</p>\n<p>故 $T$ 线性。</p>\n<p>(2) 记 $P=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}$，$Q=\\begin{pmatrix}1&0\\\\3&2\\end{pmatrix}$。分别算 $T(E_{ij})=PE_{ij}Q$，按 $E_{11},E_{12},E_{21},E_{22}$ 的顺序排成列：</p>\n<p>$$\nM=\\begin{pmatrix}\n1&3&0&0\\\\\n0&2&0&0\\\\\n1&3&1&3\\\\\n0&2&0&2\n\\end{pmatrix}.\n$$</p>\n",
     "excerpt": "设 公式 为所有 2 阶实方阵关于矩阵的加法和数乘构成的实线性空间，在 公式 上定义变换 公式 如下：对任意 公式 ， 公式 1 证明： 公式 是 公式 上的一个线性变换； 2 求 公式 在 公式 的",
     "source": "6-2 线性变换及其矩阵表示 · 1. 矩阵左乘右乘定义的变换",
     "tags": [
@@ -6169,21 +6729,61 @@ export const QUESTIONS = [
     ]
   },
   {
-    "id": "q-0141",
+    "id": "q-0139",
     "chapter": "ch6",
     "section": "6.2",
     "bookSection": "6-2",
     "sectionTitle": "6-2 线性变换及其矩阵表示",
     "kind": "exercise",
-    "order": 141,
+    "order": 139,
     "title": "由矩阵乘法定义的变换",
     "type": "proof",
     "difficulty": 3,
-    "question": "<p>定义 $\\mathbb R^n$ 中的映射：$T(x)=Ax$（$x\\in\\mathbb R^n$），这里 $A=(a_{ij})$ 为给定的 $n$ 阶方阵，且 $R(A)=r$。</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^n$ 中的线性变换；</p>\n<p>(2) 分别求 $T$ 的像空间与核空间的维数。</p>\n<p><strong>证明/解</strong>：</p>\n<p>(1)</p>\n<p>$$\nT(x+y)=A(x+y)=Ax+Ay=T(x)+T(y),\n$$</p>\n<p>$$\nT(kx)=A(kx)=kAx=kT(x).\n$$</p>\n<p>(2) 像空间 $\\operatorname{Im}T=\\{Ax\\}$ 就是 $A$ 的列空间，维数为 $R(A)=r$。</p>\n<p>核空间 $\\ker T=\\{x:Ax=0\\}$ 就是 $Ax=0$ 的解空间，维数为 $n-r$。</p>\n",
-    "answer": "<p><strong>答案</strong>：$\\dim\\operatorname{Im}T=r$，$\\dim\\ker T=n-r$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（像与核）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n<h2>三、思考题</h2>\n<p>由上一题，你可否看出线性空间 $V_n$ 中的线性变换 $T$ 的像空间与核空间的维数之间有何关系？</p>\n<p><strong>答</strong>：维数定理</p>\n<p>$$\n\\dim\\operatorname{Im}T+\\dim\\ker T=\\dim V_n=n.\n$$</p>\n<p>这是「秩 + 零度 = 维数」的抽象版本。→ <a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>概念</th>\n<th>矩阵表示</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>线性变换</td>\n<td>保持加法与数乘</td>\n</tr>\n<tr>\n<td>在基下的矩阵</td>\n<td>把 $T(\\alpha_j)$ 用基表示，系数作列</td>\n</tr>\n<tr>\n<td>换基</td>\n<td>$B=P^{-1}AP$</td>\n</tr>\n<tr>\n<td>像空间</td>\n<td>列空间，维数 $R(A)$</td>\n</tr>\n<tr>\n<td>核空间</td>\n<td>零空间，维数 $n-R(A)$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-1\" data-wiki=\"6-1 线性空间\">6-1 线性空间</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-3\" data-wiki=\"6-3 线性空间与线性变换测验卷\">6-3 线性空间与线性变换测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
-    "explanation": "",
-    "excerpt": "定义 公式 中的映射： 公式 （ 公式 ），这里 公式 为给定的 公式 阶方阵，且 公式 。 1 证明： 公式 是 公式 中的线性变换； 2 分别求 公式 的像空间与核空间的维数。 证明/解 ： 1 ",
+    "question": "<p>定义 $\\mathbb R^n$ 中的映射：$T(x)=Ax$（$x\\in\\mathbb R^n$），这里 $A=(a_{ij})$ 为给定的 $n$ 阶方阵，且 $R(A)=r$。</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^n$ 中的线性变换；</p>\n<p>(2) 分别求 $T$ 的像空间与核空间的维数。</p>\n",
+    "answer": "<p>$\\dim\\operatorname{Im}T=r$，$\\dim\\ker T=n-r$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（像与核）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n",
+    "explanation": "<p><strong>证明/解</strong>：</p>\n<p>(1)</p>\n<p>$$\nT(x+y)=A(x+y)=Ax+Ay=T(x)+T(y),\n$$</p>\n<p>$$\nT(kx)=A(kx)=kAx=kT(x).\n$$</p>\n<p>(2) 像空间 $\\operatorname{Im}T=\\{Ax\\}$ 就是 $A$ 的列空间，维数为 $R(A)=r$。</p>\n<p>核空间 $\\ker T=\\{x:Ax=0\\}$ 就是 $Ax=0$ 的解空间，维数为 $n-r$。</p>\n",
+    "excerpt": "定义 公式 中的映射： 公式 （ 公式 ），这里 公式 为给定的 公式 阶方阵，且 公式 。 1 证明： 公式 是 公式 中的线性变换； 2 分别求 公式 的像空间与核空间的维数。",
     "source": "6-2 线性变换及其矩阵表示 · 2. 由矩阵乘法定义的变换",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0140",
+    "chapter": "ch6",
+    "section": "测验卷",
+    "bookSection": "6-3",
+    "sectionTitle": "6-3 线性空间与线性变换测验卷",
+    "kind": "exercise",
+    "order": 140,
+    "title": "迹为零的二阶矩阵空间",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>以 $\\mathfrak{sl}(2,\\mathbb R)$ 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。</p>\n<p>(1) 试验证该集合对于矩阵的加法和数乘运算构成实数域上的线性空间；</p>\n<p>(2) 验证</p>\n<p>$$\nA_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nA_2=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix},\\\nA_3=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>为该空间的一组基，并写出 $M=\\begin{pmatrix}2&3\\\\-1&-2\\end{pmatrix}$ 在这组基下的坐标；</p>\n<p>(3) 试再写出该空间的一组基，并求出由这组基到 $A_1,A_2,A_3$ 的过渡矩阵。</p>\n",
+    "answer": "<p>(2) $(2,3,-1)^T$；(3) 见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（坐标、过渡矩阵）</p>\n",
+    "explanation": "<p>(1) 迹是线性的：$\\operatorname{tr}(A+B)=\\operatorname{tr}A+\\operatorname{tr}B$，$\\operatorname{tr}(kA)=k\\operatorname{tr}A$，故迹为零的矩阵对加法、数乘封闭，非空，构成子空间。</p>\n<p>(2) $A_1,A_2,A_3$ 线性无关且张成整个空间（任意迹零矩阵 $\\begin{pmatrix}a&b\\\\c&-a\\end{pmatrix}=aA_1+bA_2+cA_3$）。故是基。$M=2A_1+3A_2-A_3$，坐标为 $(2,3,-1)^T$。</p>\n<p>(3) 例如取</p>\n<p>$$\nB_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nB_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},\\\nB_3=\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix},\n$$</p>\n<p>过渡矩阵按 $B_j$ 在 $A$ 下的坐标作列即可。</p>\n",
+    "excerpt": "以 公式 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。 1 试验证该集合对于矩阵的加法和数乘运算构成实数域上的线性空间； 2 验证 公式 为该空间的一组基，并写出 公式 在这组基下的坐",
+    "source": "6-3 线性空间与线性变换测验卷 · 1. 迹为零的二阶矩阵空间",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0141",
+    "chapter": "ch6",
+    "section": "测验卷",
+    "bookSection": "6-3",
+    "sectionTitle": "6-3 线性空间与线性变换测验卷",
+    "kind": "exercise",
+    "order": 141,
+    "title": "多项式函数空间上的求导",
+    "type": "proof",
+    "difficulty": 3,
+    "question": "<p>函数集合</p>\n<p>$$\nV_3=\\{(a_2x^2+a_1x+a_0)e^x\\mid a_0,a_1,a_2\\in\\mathbb R\\}\n$$</p>\n<p>对于函数的线性运算构成 3 维实线性空间。证明：求导算子 $D:f\\mapsto f'$ 为 $V_3$ 上的线性变换，并给出 $D$ 在基 $\\alpha_1=x^2e^x,\\alpha_2=xe^x,\\alpha_3=e^x$ 下的矩阵。</p>\n",
+    "answer": "<p>$A$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n",
+    "explanation": "<p><strong>证明/解</strong>：</p>\n<p>$$\nD(f+g)=(f+g)'=f'+g'=D(f)+D(g),\n$$</p>\n<p>$$\nD(kf)=(kf)'=kf'=kD(f).\n$$</p>\n<p>故 $D$ 线性。</p>\n<p>计算：</p>\n<p>$$\nD(\\alpha_1)=(x^2+2x)e^x=\\alpha_1+2\\alpha_2,\n$$</p>\n<p>$$\nD(\\alpha_2)=(x+1)e^x=\\alpha_2+\\alpha_3,\\qquad\nD(\\alpha_3)=e^x=\\alpha_3.\n$$</p>\n<p>按列排：</p>\n<p>$$\nA=\\begin{pmatrix}\n1&0&0\\\\\n2&1&0\\\\\n0&1&1\n\\end{pmatrix}.\n$$</p>\n",
+    "excerpt": "函数集合 公式 对于函数的线性运算构成 3 维实线性空间。证明：求导算子 公式 为 公式 上的线性变换，并给出 公式 在基 公式 下的矩阵。",
+    "source": "6-3 线性空间与线性变换测验卷 · 2. 多项式函数空间上的求导",
     "tags": [
       "习题"
     ]
@@ -6196,14 +6796,14 @@ export const QUESTIONS = [
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
     "order": 142,
-    "title": "迹为零的二阶矩阵空间",
+    "title": "三个向量张成的空间",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>以 $\\mathfrak{sl}(2,\\mathbb R)$ 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。</p>\n<p>(1) 试验证该集合对于矩阵的加法和数乘运算构成实数域上的线性空间；</p>\n<p>(2) 验证</p>\n<p>$$\nA_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nA_2=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix},\\\nA_3=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>为该空间的一组基，并写出 $M=\\begin{pmatrix}2&3\\\\-1&-2\\end{pmatrix}$ 在这组基下的坐标；</p>\n<p>(3) 试再写出该空间的一组基，并求出由这组基到 $A_1,A_2,A_3$ 的过渡矩阵。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 迹是线性的：$\\operatorname{tr}(A+B)=\\operatorname{tr}A+\\operatorname{tr}B$，$\\operatorname{tr}(kA)=k\\operatorname{tr}A$，故迹为零的矩阵对加法、数乘封闭，非空，构成子空间。</p>\n<p>(2) $A_1,A_2,A_3$ 线性无关且张成整个空间（任意迹零矩阵 $\\begin{pmatrix}a&b\\\\c&-a\\end{pmatrix}=aA_1+bA_2+cA_3$）。故是基。$M=2A_1+3A_2-A_3$，坐标为 $(2,3,-1)^T$。</p>\n<p>(3) 例如取</p>\n<p>$$\nB_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nB_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},\\\nB_3=\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix},\n$$</p>\n<p>过渡矩阵按 $B_j$ 在 $A$ 下的坐标作列即可。</p>\n<p><strong>答案</strong>：(2) $(2,3,-1)^T$；(3) 见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（坐标、过渡矩阵）</p>\n",
-    "explanation": "",
-    "excerpt": "以 公式 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。 1 试验证该集合对于矩阵的加法和数乘运算构成实数域上的线性空间； 2 验证 公式 为该空间的一组基，并写出 公式 在这组基下的坐",
-    "source": "6-3 线性空间与线性变换测验卷 · 1. 迹为零的二阶矩阵空间",
+    "question": "<p>已知</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\t\\end{pmatrix},\n$$</p>\n<p>由它们生成的向量空间为 $V$，$\\mathbb R^3$ 为所有 3 维向量所构成的线性空间。问：</p>\n<p>(1) $t$ 为何值时，$V\\ne\\mathbb R^3$，为什么？</p>\n<p>(2) $t$ 为何值时，$V=\\mathbb R^3$，为什么？</p>\n",
+    "answer": "<p>按题面，对任意 $t$ 都有 $V\\ne\\mathbb R^3$，不存在使 $V=\\mathbb R^3$ 的 $t$（答案键的 $t=5$ 存疑）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n",
+    "explanation": "<p>按题面</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\quad\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix}=-\\alpha_1,\\quad\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\t\\end{pmatrix}.\n$$</p>\n<p>$\\alpha_1,\\alpha_2$ 成比例，故 $V=\\operatorname{span}\\{\\alpha_1,\\alpha_3\\}$，维数最多为 2。$\\alpha_3$ 与 $\\alpha_1$ 不成比例（前两个分量 $1,1$ 与 $1,2$ 不成比例），故对任意 $t$，$\\dim V=2$。</p>\n<p>因此：</p>\n<ul>\n<li>对任意 $t$，$V\\ne\\mathbb R^3$；</li>\n<li>不存在 $t$ 使 $V=\\mathbb R^3$。</li>\n</ul>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写「$t=5$ 时 $V\\ne\\mathbb R^3$；$t\\ne5$ 时 $V=\\mathbb R^3$」。按照片中的 $\\alpha_2=-\\alpha_1$，这个结论不成立；原书该题很可能有一处符号/分量印错（例如 $\\alpha_2=(-1,2,3)^T$ 时才会出现临界 $t$）。以题面为准，考试遇到时先看 $\\alpha_2$ 是否真的等于 $-\\alpha_1$。</p>\n</div></div></div>\n",
+    "excerpt": "已知 公式 由它们生成的向量空间为 公式 ， 公式 为所有 3 维向量所构成的线性空间。问： 1 公式 为何值时， 公式 ，为什么？ 2 公式 为何值时， 公式 ，为什么？",
+    "source": "6-3 线性空间与线性变换测验卷 · 3. 三个向量张成的空间",
     "tags": [
       "习题"
     ]
@@ -6216,14 +6816,14 @@ export const QUESTIONS = [
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
     "order": 143,
-    "title": "多项式函数空间上的求导",
-    "type": "proof",
-    "difficulty": 3,
-    "question": "<p>函数集合</p>\n<p>$$\nV_3=\\{(a_2x^2+a_1x+a_0)e^x\\mid a_0,a_1,a_2\\in\\mathbb R\\}\n$$</p>\n<p>对于函数的线性运算构成 3 维实线性空间。证明：求导算子 $D:f\\mapsto f'$ 为 $V_3$ 上的线性变换，并给出 $D$ 在基 $\\alpha_1=x^2e^x,\\alpha_2=xe^x,\\alpha_3=e^x$ 下的矩阵。</p>\n<p><strong>证明/解</strong>：</p>\n<p>$$\nD(f+g)=(f+g)'=f'+g'=D(f)+D(g),\n$$</p>\n<p>$$\nD(kf)=(kf)'=kf'=kD(f).\n$$</p>\n<p>故 $D$ 线性。</p>\n<p>计算：</p>\n<p>$$\nD(\\alpha_1)=(x^2+2x)e^x=\\alpha_1+2\\alpha_2,\n$$</p>\n<p>$$\nD(\\alpha_2)=(x+1)e^x=\\alpha_2+\\alpha_3,\\qquad\nD(\\alpha_3)=e^x=\\alpha_3.\n$$</p>\n<p>按列排：</p>\n<p>$$\nA=\\begin{pmatrix}\n1&0&0\\\\\n2&1&0\\\\\n0&1&1\n\\end{pmatrix}.\n$$</p>\n",
-    "answer": "<p><strong>答案</strong>：$A$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n",
-    "explanation": "",
-    "excerpt": "函数集合 公式 对于函数的线性运算构成 3 维实线性空间。证明：求导算子 公式 为 公式 上的线性变换，并给出 公式 在基 公式 下的矩阵。 证明/解 ： 公式 公式 故 公式 线性。 计算： 公式 ",
-    "source": "6-3 线性空间与线性变换测验卷 · 2. 多项式函数空间上的求导",
+    "title": "矩阵方程的解空间",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>设 $A$ 为已知的 $m\\times n$ 矩阵，集合 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }n\\text{ 阶方阵}\\}$。</p>\n<p>(1) 验证 $V$ 对矩阵的加法和数乘构成实数域上的线性空间；</p>\n<p>(2) 当 $A=(0,1)$ 时，求线性空间 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }2\\text{ 阶方阵}\\}$ 的一组基。</p>\n",
+    "answer": "<p>见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
+    "explanation": "<p>(1) 若 $AX_1=O,AX_2=O$，则 $A(X_1+X_2)=O$，$A(kX_1)=O$，故封闭；零矩阵在 $V$ 中。</p>\n<p>(2) $A=(0,1)$，$AX$ 取 $X$ 的第 2 行。$AX=O$ 即 $X$ 的第 2 行为零。故</p>\n<p>$$\nE_{11}=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\quad\nE_{21}=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>构成一组基（第 1 行任意，第 2 行为零，维数 2）。</p>\n",
+    "excerpt": "设 公式 为已知的 公式 矩阵，集合 公式 。 1 验证 公式 对矩阵的加法和数乘构成实数域上的线性空间； 2 当 公式 时，求线性空间 公式 的一组基。",
+    "source": "6-3 线性空间与线性变换测验卷 · 4. 矩阵方程的解空间",
     "tags": [
       "习题"
     ]
@@ -6236,14 +6836,14 @@ export const QUESTIONS = [
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
     "order": 144,
-    "title": "三个向量张成的空间",
+    "title": "求生成空间的维数与基",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>已知</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix},\n$$</p>\n<p>由它们生成的向量空间为 $V$，$\\mathbb R^3$ 为所有 3 维向量所构成的线性空间。问：</p>\n<p>(1) $t$ 为何值时，$V\\ne\\mathbb R^3$，为什么？</p>\n<p>(2) $t$ 为何值时，$V=\\mathbb R^3$，为什么？</p>\n",
-    "answer": "<p><strong>解</strong>：按题面</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\quad\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix}=-\\alpha_1,\\quad\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\t\\end{pmatrix}.\n$$</p>\n<p>$\\alpha_1,\\alpha_2$ 成比例，故 $V=\\operatorname{span}\\{\\alpha_1,\\alpha_3\\}$，维数最多为 2。$\\alpha_3$ 与 $\\alpha_1$ 不成比例（前两个分量 $1,1$ 与 $1,2$ 不成比例），故对任意 $t$，$\\dim V=2$。</p>\n<p>因此：</p>\n<ul>\n<li>对任意 $t$，$V\\ne\\mathbb R^3$；</li>\n<li>不存在 $t$ 使 $V=\\mathbb R^3$。</li>\n</ul>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写「$t=5$ 时 $V\\ne\\mathbb R^3$；$t\\ne5$ 时 $V=\\mathbb R^3$」。按照片中的 $\\alpha_2=-\\alpha_1$，这个结论不成立；原书该题很可能有一处符号/分量印错（例如 $\\alpha_2=(-1,2,3)^T$ 时才会出现临界 $t$）。以题面为准，考试遇到时先看 $\\alpha_2$ 是否真的等于 $-\\alpha_1$。</p>\n</div></div></div>\n<p><strong>答案</strong>：按题面，对任意 $t$ 都有 $V\\ne\\mathbb R^3$，不存在使 $V=\\mathbb R^3$ 的 $t$（答案键的 $t=5$ 存疑）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n",
-    "explanation": "",
-    "excerpt": "已知 公式 由它们生成的向量空间为 公式 ， 公式 为所有 3 维向量所构成的线性空间。问： 1 公式 为何值时， 公式 ，为什么？ 2 公式 为何值时， 公式 ，为什么？",
-    "source": "6-3 线性空间与线性变换测验卷 · 3. 三个向量张成的空间",
+    "question": "<p>设 $V$ 是由向量</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\1\\\\4\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}0\\\\-1\\\\3\\\\2\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}3\\\\0\\\\7\\\\14\\end{pmatrix},\\\n\\alpha_4=\\begin{pmatrix}1\\\\-1\\\\2\\\\0\\end{pmatrix},\\\n\\alpha_5=\\begin{pmatrix}2\\\\1\\\\5\\\\6\\end{pmatrix}\n$$</p>\n<p>所生成的向量空间，求 $V$ 的维数与一组基。</p>\n",
+    "answer": "<p>3 维；基 $\\alpha_1,\\alpha_2,\\alpha_4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n",
+    "explanation": "<p>以 $\\alpha_1,\\dots,\\alpha_5$ 为列作矩阵，行变换化行最简形，主元落在第 1、2、4 列，故</p>\n<p>$$\n\\dim V=3,\n$$</p>\n<p>一组基为 $\\alpha_1,\\alpha_2,\\alpha_4$。</p>\n",
+    "excerpt": "设 公式 是由向量 公式 所生成的向量空间，求 公式 的维数与一组基。",
+    "source": "6-3 线性空间与线性变换测验卷 · 5. 求生成空间的维数与基",
     "tags": [
       "习题"
     ]
@@ -6256,14 +6856,14 @@ export const QUESTIONS = [
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
     "order": 145,
-    "title": "矩阵方程的解空间",
-    "type": "calc",
-    "difficulty": 2,
-    "question": "<p>设 $A$ 为已知的 $m\\times n$ 矩阵，集合 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }n\\text{ 阶方阵}\\}$。</p>\n<p>(1) 验证 $V$ 对矩阵的加法和数乘构成实数域上的线性空间；</p>\n<p>(2) 当 $A=(0,1)$ 时，求线性空间 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }2\\text{ 阶方阵}\\}$ 的一组基。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 若 $AX_1=O,AX_2=O$，则 $A(X_1+X_2)=O$，$A(kX_1)=O$，故封闭；零矩阵在 $V$ 中。</p>\n<p>(2) $A=(0,1)$，$AX$ 取 $X$ 的第 2 行。$AX=O$ 即 $X$ 的第 2 行为零。故</p>\n<p>$$\nE_{11}=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\quad\nE_{21}=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>构成一组基（第 1 行任意，第 2 行为零，维数 2）。</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n",
-    "explanation": "",
-    "excerpt": "设 公式 为已知的 公式 矩阵，集合 公式 。 1 验证 公式 对矩阵的加法和数乘构成实数域上的线性空间； 2 当 公式 时，求线性空间 公式 的一组基。",
-    "source": "6-3 线性空间与线性变换测验卷 · 4. 矩阵方程的解空间",
+    "title": "对称矩阵空间上的合同变换",
+    "type": "proof",
+    "difficulty": 3,
+    "question": "<p>记 2 阶实对称矩阵的全体为 $S$。</p>\n<p>(1) 证明：$S$ 对矩阵的线性运算构成 3 维实线性空间；</p>\n<p>(2) 证明：合同变换 $T(A)=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}A\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}^T$ 是 $S$ 上的线性变换；</p>\n<p>(3) 取 $S$ 的一组基 $A_1=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},A_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},A_3=\\begin{pmatrix}0&0\\\\0&1\\end{pmatrix}$，求 $T$ 在基 $A_1,A_2,A_3$ 下的矩阵。</p>\n",
+    "answer": "<p>$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（合同变换）</p>\n",
+    "explanation": "<p>(1) 对称矩阵对加法、数乘封闭；维数 3，基如上。</p>\n<p>(2) 合同变换对 $A$ 线性（左乘、右乘固定矩阵是线性的）。</p>\n<p>(3) 计算 $T(A_j)=PA_jP^T$，按列排得</p>\n<p>$$\nM=\\begin{pmatrix}\n1&0&0\\\\\n1&1&0\\\\\n1&2&1\n\\end{pmatrix}.\n$$</p>\n",
+    "excerpt": "记 2 阶实对称矩阵的全体为 公式 。 1 证明： 公式 对矩阵的线性运算构成 3 维实线性空间； 2 证明：合同变换 公式 是 公式 上的线性变换； 3 取 公式 的一组基 公式 ，求 公式 在基 ",
+    "source": "6-3 线性空间与线性变换测验卷 · 6. 对称矩阵空间上的合同变换",
     "tags": [
       "习题"
     ]
@@ -6276,14 +6876,14 @@ export const QUESTIONS = [
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
     "order": 146,
-    "title": "求生成空间的维数与基",
-    "type": "calc",
-    "difficulty": 2,
-    "question": "<p>设 $V$ 是由向量</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\1\\\\4\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}0\\\\-1\\\\3\\\\2\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}3\\\\0\\\\7\\\\14\\end{pmatrix},\\\n\\alpha_4=\\begin{pmatrix}1\\\\-1\\\\2\\\\0\\end{pmatrix},\\\n\\alpha_5=\\begin{pmatrix}2\\\\1\\\\5\\\\6\\end{pmatrix}\n$$</p>\n<p>所生成的向量空间，求 $V$ 的维数与一组基。</p>\n",
-    "answer": "<p><strong>解</strong>：以 $\\alpha_1,\\dots,\\alpha_5$ 为列作矩阵，行变换化行最简形，主元落在第 1、2、4 列，故</p>\n<p>$$\n\\dim V=3,\n$$</p>\n<p>一组基为 $\\alpha_1,\\alpha_2,\\alpha_4$。</p>\n<p><strong>答案</strong>：3 维；基 $\\alpha_1,\\alpha_2,\\alpha_4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n",
-    "explanation": "",
-    "excerpt": "设 公式 是由向量 公式 所生成的向量空间，求 公式 的维数与一组基。",
-    "source": "6-3 线性空间与线性变换测验卷 · 5. 求生成空间的维数与基",
+    "title": "迹的投影变换",
+    "type": "proof",
+    "difficulty": 3,
+    "question": "<p>设 $\\mathbb R^{n\\times n}$ 为所有 $n$ 阶实方阵关于矩阵加法和数乘构成的实线性空间，定义 $\\mathbb R^{n\\times n}$ 上的变换 $T$ 如下：对任意 $A\\in\\mathbb R^{n\\times n}$，</p>\n<p>$$\nT(A)=A-\\frac1n\\operatorname{tr}(A)E.\n$$</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^{n\\times n}$ 上的一个线性变换；</p>\n<p>(2) 设 $n=2$，求 $T$ 在 $\\mathbb R^{2\\times2}$ 的基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵。</p>\n",
+    "answer": "<p>$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<hr>\n",
+    "explanation": "<p>(1) 迹线性，故 $T$ 线性。</p>\n<p>(2) $n=2$ 时 $T(A)=A-\\frac12\\operatorname{tr}(A)E$。逐基计算：</p>\n<p>$$\nT(E_{11})=\\frac12E_{11}-\\frac12E_{22},\\quad\nT(E_{12})=E_{12},\n$$</p>\n<p>$$\nT(E_{21})=E_{21},\\quad\nT(E_{22})=-\\frac12E_{11}+\\frac12E_{22}.\n$$</p>\n<p>按列排：</p>\n<p>$$\nM=\\begin{pmatrix}\n\\frac12&0&0&-\\frac12\\\\[3pt]\n0&1&0&0\\\\[3pt]\n0&0&1&0\\\\[3pt]\n-\\frac12&0&0&\\frac12\n\\end{pmatrix}.\n$$</p>\n",
+    "excerpt": "设 公式 为所有 公式 阶实方阵关于矩阵加法和数乘构成的实线性空间，定义 公式 上的变换 公式 如下：对任意 公式 ， 公式 1 证明： 公式 是 公式 上的一个线性变换； 2 设 公式 ，求 公式 ",
+    "source": "6-3 线性空间与线性变换测验卷 · 7. 迹的投影变换",
     "tags": [
       "习题"
     ]
@@ -6296,51 +6896,11 @@ export const QUESTIONS = [
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
     "order": 147,
-    "title": "对称矩阵空间上的合同变换",
-    "type": "proof",
-    "difficulty": 3,
-    "question": "<p>记 2 阶实对称矩阵的全体为 $S$。</p>\n<p>(1) 证明：$S$ 对矩阵的线性运算构成 3 维实线性空间；</p>\n<p>(2) 证明：合同变换 $T(A)=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}A\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}^T$ 是 $S$ 上的线性变换；</p>\n<p>(3) 取 $S$ 的一组基 $A_1=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},A_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},A_3=\\begin{pmatrix}0&0\\\\0&1\\end{pmatrix}$，求 $T$ 在基 $A_1,A_2,A_3$ 下的矩阵。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 对称矩阵对加法、数乘封闭；维数 3，基如上。</p>\n<p>(2) 合同变换对 $A$ 线性（左乘、右乘固定矩阵是线性的）。</p>\n<p>(3) 计算 $T(A_j)=PA_jP^T$，按列排得</p>\n<p>$$\nM=\\begin{pmatrix}\n1&0&0\\\\\n1&1&0\\\\\n1&2&1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（合同变换）</p>\n",
-    "explanation": "",
-    "excerpt": "记 2 阶实对称矩阵的全体为 公式 。 1 证明： 公式 对矩阵的线性运算构成 3 维实线性空间； 2 证明：合同变换 公式 是 公式 上的线性变换； 3 取 公式 的一组基 公式 ，求 公式 在基 ",
-    "source": "6-3 线性空间与线性变换测验卷 · 6. 对称矩阵空间上的合同变换",
-    "tags": [
-      "习题"
-    ]
-  },
-  {
-    "id": "q-0148",
-    "chapter": "ch6",
-    "section": "测验卷",
-    "bookSection": "6-3",
-    "sectionTitle": "6-3 线性空间与线性变换测验卷",
-    "kind": "exercise",
-    "order": 148,
-    "title": "迹的投影变换",
-    "type": "proof",
-    "difficulty": 3,
-    "question": "<p>设 $\\mathbb R^{n\\times n}$ 为所有 $n$ 阶实方阵关于矩阵加法和数乘构成的实线性空间，定义 $\\mathbb R^{n\\times n}$ 上的变换 $T$ 如下：对任意 $A\\in\\mathbb R^{n\\times n}$，</p>\n<p>$$\nT(A)=A-\\frac1n\\operatorname{tr}(A)E.\n$$</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^{n\\times n}$ 上的一个线性变换；</p>\n<p>(2) 设 $n=2$，求 $T$ 在 $\\mathbb R^{2\\times2}$ 的基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 迹线性，故 $T$ 线性。</p>\n<p>(2) $n=2$ 时 $T(A)=A-\\frac12\\operatorname{tr}(A)E$。逐基计算：</p>\n<p>$$\nT(E_{11})=\\frac12E_{11}-\\frac12E_{22},\\quad\nT(E_{12})=E_{12},\n$$</p>\n<p>$$\nT(E_{21})=E_{21},\\quad\nT(E_{22})=-\\frac12E_{11}+\\frac12E_{22}.\n$$</p>\n<p>按列排：</p>\n<p>$$\nM=\\begin{pmatrix}\n\\frac12&0&0&-\\frac12\\\\[3pt]\n0&1&0&0\\\\[3pt]\n0&0&1&0\\\\[3pt]\n-\\frac12&0&0&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<hr>\n<h2>二、附加题</h2>\n",
-    "explanation": "",
-    "excerpt": "设 公式 为所有 公式 阶实方阵关于矩阵加法和数乘构成的实线性空间，定义 公式 上的变换 公式 如下：对任意 公式 ， 公式 1 证明： 公式 是 公式 上的一个线性变换； 2 设 公式 ，求 公式 ",
-    "source": "6-3 线性空间与线性变换测验卷 · 7. 迹的投影变换",
-    "tags": [
-      "习题"
-    ]
-  },
-  {
-    "id": "q-0149",
-    "chapter": "ch6",
-    "section": "测验卷",
-    "bookSection": "6-3",
-    "sectionTitle": "6-3 线性空间与线性变换测验卷",
-    "kind": "exercise",
-    "order": 149,
     "title": "一般矩阵乘法定义的变换",
     "type": "proof",
     "difficulty": 3,
     "question": "<p>定义映射 $T:\\mathbb R^{2\\times2}\\to\\mathbb R^{2\\times2}$ 为</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}A.\n$$</p>\n<p>(1) 证明：$T$ 为 $\\mathbb R^{2\\times2}$ 上的线性变换；</p>\n<p>(2) 求 $T$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵；</p>\n<p>(3) 已知 $\\mathbb R^{2\\times2}$ 中的元素 $A$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的坐标为 $(1,2,3,4)^T$，求 $T(A)$；</p>\n<p>(4) 是否存在一组基，使得 $T$ 在这组基下的矩阵为对角阵？如存在，求出这组基和相应的对角阵。</p>\n",
-    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 左乘固定矩阵是线性的。</p>\n<p>(2) 逐基计算：</p>\n<p>$$\nM=\\begin{pmatrix}\n1&1&2&2\\\\\n0&0&0&0\\\\\n0&1&\\frac12&-\\frac12\\\\\n0&-1&-\\frac12&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p>(3) 坐标为 $(1,2,3,4)$ 的矩阵 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，故</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}\n\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\n=\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}.\n$$</p>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写 $T(A)=\\begin{pmatrix}17&3\\\\0&0\\end{pmatrix}$，与题面坐标 $(1,2,3,4)$ 不符；按题面计算应为 $\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}$。若原书坐标顺序或数值不同，以原书为准。</p>\n</div></div></div>\n<p>(4) $M$ 的特征值为 $1,0,0,0$，但 $R(M)=2$，几何重数与代数重数不一致，故不能对角化。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n<hr>\n<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>迹零空间，维数 3</td>\n</tr>\n<tr>\n<td>2</td>\n<td>求导把 $x^2e^x$ 降次</td>\n</tr>\n<tr>\n<td>3</td>\n<td>生成空间维数</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$AX=0$ 逐行约束</td>\n</tr>\n<tr>\n<td>5</td>\n<td>行最简形找主元列</td>\n</tr>\n<tr>\n<td>6</td>\n<td>合同变换的矩阵</td>\n</tr>\n<tr>\n<td>7</td>\n<td>迹的投影</td>\n</tr>\n<tr>\n<td>8</td>\n<td>左乘矩阵的矩阵表示</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-2\" data-wiki=\"6-2 线性变换及其矩阵表示\">6-2 线性变换及其矩阵表示</a> ｜ <strong>返回</strong>：<span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：习题册-首页\">习题册-首页</span> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
+    "answer": "<p><strong>解</strong>：</p>\n<p>(1) 左乘固定矩阵是线性的。</p>\n<p>(2) 逐基计算：</p>\n<p>$$\nM=\\begin{pmatrix}\n1&1&2&2\\\\\n0&0&0&0\\\\\n0&1&\\frac12&-\\frac12\\\\\n0&-1&-\\frac12&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p>(3) 坐标为 $(1,2,3,4)$ 的矩阵 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，故</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}\n\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\n=\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}.\n$$</p>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写 $T(A)=\\begin{pmatrix}17&3\\\\0&0\\end{pmatrix}$，与题面坐标 $(1,2,3,4)$ 不符；按题面计算应为 $\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}$。若原书坐标顺序或数值不同，以原书为准。</p>\n</div></div></div>\n<p>(4) $M$ 的特征值为 $1,0,0,0$，但 $R(M)=2$，几何重数与代数重数不一致，故不能对角化。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n<hr>\n",
     "explanation": "",
     "excerpt": "定义映射 公式 为 公式 1 证明： 公式 为 公式 上的线性变换； 2 求 公式 在基 公式 下的矩阵； 3 已知 公式 中的元素 公式 在基 公式 下的坐标为 公式 ，求 公式 ； 4 是否存在一",
     "source": "6-3 线性空间与线性变换测验卷 · 8. 一般矩阵乘法定义的变换",
@@ -6349,21 +6909,121 @@ export const QUESTIONS = [
     ]
   },
   {
-    "id": "q-0170",
+    "id": "q-0198",
     "chapter": "ch6",
     "section": "",
     "bookSection": "自编-ch6",
     "sectionTitle": "第6章 自编习题",
     "kind": "self",
-    "order": 170,
+    "order": 198,
     "title": "6-1（判断是否线性空间）",
     "type": "calc",
     "difficulty": 2,
-    "question": "<p>(1) $V_1=\\{(x,y,z)^T\\mid x+y+z=0\\}$；\n(2) $V_2=\\{(x,y)^T\\mid xy=0\\}$。</p>\n",
+    "question": "<p>判断下列集合是否构成线性空间：</p>\n<p>(1) $V_1=\\{(x,y,z)^T\\mid x+y+z=0\\}$；\n(2) $V_2=\\{(x,y)^T\\mid xy=0\\}$。</p>\n",
     "answer": "<p><strong>解</strong>：</p>\n<p><strong>(1) 是。</strong> 任取 $\\alpha=(a_1,a_2,a_3)$、$\\beta=(b_1,b_2,b_3)$ 满足条件，$k\\in\\mathbb{R}$：</p>\n<p>$$\nk\\alpha+\\beta=(ka_1+b_1,\\ ka_2+b_2,\\ ka_3+b_3)\n$$</p>\n<p>各分量之和 $=k(a_1+a_2+a_3)+(b_1+b_2+b_3)=0$，仍在 $V_1$ 中。又零向量 $(0,0,0)\\in V_1$，故是子空间（线性空间）。</p>\n<p><strong>(2) 不是。</strong> 取 $\\alpha=(1,0)$、$\\beta=(0,1)$，都在 $V_2$ 中（$xy=0$），但</p>\n<p>$$\n\\alpha+\\beta=(1,1),\\qquad xy=1\\ne0\n$$</p>\n<p>对加法不封闭。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（封闭性判定）</p>\n<hr>\n",
     "explanation": "",
-    "excerpt": "1 公式 ； 2 公式 。",
+    "excerpt": "判断下列集合是否构成线性空间： 1 公式 ； 2 公式 。",
     "source": "第6章 自编习题 · 6-1（判断是否线性空间）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0199",
+    "chapter": "ch6",
+    "section": "",
+    "bookSection": "自编-ch6",
+    "sectionTitle": "第6章 自编习题",
+    "kind": "self",
+    "order": 199,
+    "title": "6-2（基与维数）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>求 $P_2[x]$（次数不超过 2 的多项式全体）的一组基与维数。</p>\n",
+    "answer": "<p>基 $\\{1,x,x^2\\}$，$\\dim P_2[x]=3$。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a></p>\n<hr>\n",
+    "explanation": "<p>取 $1,\\ x,\\ x^2$。</p>\n<ul>\n<li>线性无关：若 $a_0+a_1x+a_2x^2\\equiv0$，则 $a_0=a_1=a_2=0$；</li>\n<li>张成：任意 $p(x)=a_0+a_1x+a_2x^2$ 都可由它们表示。</li>\n</ul>\n",
+    "excerpt": "求 公式 （次数不超过 2 的多项式全体）的一组基与维数。",
+    "source": "第6章 自编习题 · 6-2（基与维数）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0200",
+    "chapter": "ch6",
+    "section": "",
+    "bookSection": "自编-ch6",
+    "sectionTitle": "第6章 自编习题",
+    "kind": "self",
+    "order": 200,
+    "title": "6-3（求坐标）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>$\\mathbb{R}^2$ 中，基 $\\varepsilon_1=(1,1)^T$，$\\varepsilon_2=(1,-1)^T$。求 $\\alpha=(3,1)^T$ 在这组基下的坐标。</p>\n",
+    "answer": "<p>坐标为 $(2,1)^T$。</p>\n<p><strong>验算</strong>：$2(1,1)+1(1,-1)=(3,1)$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a></p>\n<hr>\n",
+    "explanation": "<p>设 $\\alpha=x_1\\varepsilon_1+x_2\\varepsilon_2$，即</p>\n<p>$$\n\\begin{cases}x_1+x_2=3\\\\ x_1-x_2=1\\end{cases}\\ \\Rightarrow\\ x_1=2,\\ x_2=1\n$$</p>\n",
+    "excerpt": "公式 中，基 公式 ， 公式 。求 公式 在这组基下的坐标。",
+    "source": "第6章 自编习题 · 6-3（求坐标）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0201",
+    "chapter": "ch6",
+    "section": "",
+    "bookSection": "自编-ch6",
+    "sectionTitle": "第6章 自编习题",
+    "kind": "self",
+    "order": 201,
+    "title": "6-4（过渡矩阵与坐标变换）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>承 6-3，写出从基 $(I):e_1,e_2$（标准基）到基 $(II):\\varepsilon_1,\\varepsilon_2$ 的过渡矩阵 $P$，并用它验证 6-3 的坐标。</p>\n",
+    "answer": "<p><strong>解</strong>：把 $(II)$ 用 $(I)$ 表示：</p>\n<p>$$\n(\\varepsilon_1,\\varepsilon_2)=(e_1,e_2)\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix},\\qquad P=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}\n$$</p>\n<p>$\\alpha=(3,1)^T$ 在 $(I)$ 下坐标为 $x=(3,1)^T$，由 $x=Px'$：</p>\n<p>$$\nx'=P^{-1}x=\\frac{1}{-2}\\begin{pmatrix}-1&-1\\\\-1&1\\end{pmatrix}\\begin{pmatrix}3\\\\1\\end{pmatrix}=\\frac{1}{-2}\\begin{pmatrix}-4\\\\-2\\end{pmatrix}=\\begin{pmatrix}2\\\\1\\end{pmatrix}\n$$</p>\n<p>与 6-3 一致 ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（过渡矩阵、坐标变换公式 $x=Px'$）</p>\n<div class=\"callout callout--warn\"><div><strong>方向别搞反</strong><div><p>新基 = 旧基 × $P$，所以<strong>旧坐标 = $P$ × 新坐标</strong>。</p>\n</div></div></div>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "承 6-3，写出从基 公式 （标准基）到基 公式 的过渡矩阵 公式 ，并用它验证 6-3 的坐标。",
+    "source": "第6章 自编习题 · 6-4（过渡矩阵与坐标变换）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0202",
+    "chapter": "ch6",
+    "section": "",
+    "bookSection": "自编-ch6",
+    "sectionTitle": "第6章 自编习题",
+    "kind": "self",
+    "order": 202,
+    "title": "6-5（线性变换的矩阵）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>$T:\\mathbb{R}^2\\to\\mathbb{R}^2$，$T(x_1,x_2)^T=(x_1+x_2,\\ x_1-x_2)^T$。求 $T$ 在标准基下的矩阵。</p>\n",
+    "answer": "<p><strong>解</strong>：分别作用于标准基：</p>\n<p>$$\nT(e_1)=T(1,0)^T=(1,1)^T,\\qquad T(e_2)=T(0,1)^T=(1,-1)^T\n$$</p>\n<p>以它们为列：</p>\n<p>$$\nA=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}\n$$</p>\n<p><strong>验算</strong>：$A(3,1)^T=(4,2)^T$，而 $T(3,1)=(3+1,3-1)=(4,2)$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-014\" data-wiki=\"矩阵的运算\">矩阵的运算</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "公式 ， 公式 。求 公式 在标准基下的矩阵。",
+    "source": "第6章 自编习题 · 6-5（线性变换的矩阵）",
+    "tags": [
+      "习题"
+    ]
+  },
+  {
+    "id": "q-0203",
+    "chapter": "ch6",
+    "section": "",
+    "bookSection": "自编-ch6",
+    "sectionTitle": "第6章 自编习题",
+    "kind": "self",
+    "order": 203,
+    "title": "6-6（核与值域）",
+    "type": "calc",
+    "difficulty": 2,
+    "question": "<p>承 6-5，求 $\\ker T$ 与 $\\mathrm{Im}\\,T$ 的维数。</p>\n",
+    "answer": "<p><strong>解</strong>：$\\lvert A\\rvert=1\\cdot(-1)-1\\cdot1=-2\\ne0$，故 $A$ 可逆，$R(A)=2$。</p>\n<ul>\n<li>$\\dim\\ker T=n-R(A)=2-2=0$，即 $\\ker T=\\{0\\}$；</li>\n<li>$\\dim\\mathrm{Im}\\,T=R(A)=2$。</li>\n</ul>\n<p><strong>验算维数定理</strong>：$0+2=2=n$ ✓</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-018\" data-wiki=\"矩阵的秩\">矩阵的秩</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n",
+    "explanation": "",
+    "excerpt": "承 6-5，求 公式 与 公式 的维数。",
+    "source": "第6章 自编习题 · 6-6（核与值域）",
     "tags": [
       "习题"
     ]
@@ -6381,7 +7041,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、1",
     "kind": "review",
     "bookSection": "review",
-    "order": 171,
+    "order": 204,
     "excerpt": "设 公式 为 3 维列向量，记矩阵 公式 ， 公式 。如果 公式 ，那么 公式 。"
   },
   {
@@ -6397,7 +7057,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、3",
     "kind": "review",
     "bookSection": "review",
-    "order": 173,
+    "order": 206,
     "excerpt": "矩阵 公式 中第 1 行元素的代数余子式之和为 。"
   },
   {
@@ -6413,7 +7073,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、1",
     "kind": "review",
     "bookSection": "review",
-    "order": 187,
+    "order": 220,
     "excerpt": "设 3 阶矩阵 公式 ， 公式 。若 公式 ，则 公式 。"
   },
   {
@@ -6429,7 +7089,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、3",
     "kind": "review",
     "bookSection": "review",
-    "order": 206,
+    "order": 239,
     "excerpt": "设 3 阶矩阵 公式 ， 公式 ，如果 公式 ，则 公式 。"
   },
   {
@@ -6445,7 +7105,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、9",
     "kind": "review",
     "bookSection": "review",
-    "order": 179,
+    "order": 212,
     "excerpt": "设 公式 为 公式 阶可逆矩阵， 公式 为其伴随矩阵。如果矩阵 公式 可由交换矩阵 公式 的第 1、2 行得到，即 公式 ，则下面说法中正确的是（ ）。<br A. 公式 B. 公式 C. 公式 D."
   },
   {
@@ -6461,7 +7121,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 二",
     "kind": "review",
     "bookSection": "review",
-    "order": 181,
+    "order": 214,
     "excerpt": "已知 公式 ， 公式 ，并且 公式 ，试求矩阵 公式 。"
   },
   {
@@ -6477,7 +7137,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 七",
     "kind": "review",
     "bookSection": "review",
-    "order": 186,
+    "order": 219,
     "excerpt": "设 公式 为 公式 且为奇数 公式 阶非零实方阵，并且 公式 ，其中 公式 分别为 公式 的转置矩阵和伴随矩阵。<br （1）证明：矩阵 公式 可逆；<br （2）如果矩阵 公式 的第 1 行元素 公"
   },
   {
@@ -6493,7 +7153,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、5",
     "kind": "review",
     "bookSection": "review",
-    "order": 191,
+    "order": 224,
     "excerpt": "设 公式 均为 2 阶矩阵， 公式 分别为 公式 的伴随矩阵。若 公式 ， 公式 ，则分块矩阵 公式 的伴随矩阵为（ ）。<br A. 公式 B. 公式 C. 公式 D. 公式"
   },
   {
@@ -6509,7 +7169,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、6",
     "kind": "review",
     "bookSection": "review",
-    "order": 192,
+    "order": 225,
     "excerpt": "设 公式 为 公式 阶非零矩阵， 公式 为 公式 阶单位矩阵。若 公式 ，则下列说法中正确的是（ ）。<br A. 矩阵 公式 必可逆 B. 矩阵 公式 必可逆 C. 矩阵 公式 必可逆"
   },
   {
@@ -6525,7 +7185,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 二",
     "kind": "review",
     "bookSection": "review",
-    "order": 197,
+    "order": 230,
     "excerpt": "设 公式 ，其中 公式 ，求矩阵 公式 。"
   },
   {
@@ -6541,7 +7201,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、1",
     "kind": "review",
     "bookSection": "review",
-    "order": 204,
+    "order": 237,
     "excerpt": "设 公式 均为 公式 阶方阵，则下面结论正确的是（ ）。<br A. 公式 B. 公式 C. 若 公式 ，则 公式 或 公式 D. 公式"
   },
   {
@@ -6557,7 +7217,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、2",
     "kind": "review",
     "bookSection": "review",
-    "order": 205,
+    "order": 238,
     "excerpt": "公式 ，则 公式 。"
   },
   {
@@ -6573,7 +7233,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、5",
     "kind": "review",
     "bookSection": "review",
-    "order": 208,
+    "order": 241,
     "excerpt": "设 公式 ，若 公式 ， 公式 ，则 公式 ， 公式 。"
   },
   {
@@ -6589,7 +7249,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、8",
     "kind": "review",
     "bookSection": "review",
-    "order": 178,
+    "order": 211,
     "excerpt": "设矩阵 公式 的秩为 公式 ，则下面说法中正确的是（ ）。<br A. 公式 的每一个 公式 阶子式都不为零<br B. 公式 的每一个阶数小于 公式 的子式都不为零<br C. 公式 的每一个阶数大"
   },
   {
@@ -6605,7 +7265,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、10",
     "kind": "review",
     "bookSection": "review",
-    "order": 180,
+    "order": 213,
     "excerpt": "设 公式 为非齐次线性方程组，下面说法中正确的是（ ）。<br A. 如果 公式 无解，则 公式 也无解<br B. 如果 公式 有无穷多解，则 公式 也有无穷多解<br C. 如果 公式 有唯一解，"
   },
   {
@@ -6621,7 +7281,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、7",
     "kind": "review",
     "bookSection": "review",
-    "order": 193,
+    "order": 226,
     "excerpt": "已知非零矩阵 公式 满足 公式 ，则下列说法中正确的是（ ）。<br A. 矩阵 公式 的行向量组一定线性无关<br B. 矩阵 公式 的行向量组一定线性无关<br C. 矩阵 公式 的行向量组一定线"
   },
   {
@@ -6637,7 +7297,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、9",
     "kind": "review",
     "bookSection": "review",
-    "order": 195,
+    "order": 228,
     "excerpt": "设 公式 阶矩阵 公式 的伴随矩阵 公式 ，若 公式 是非齐次线性方程组 公式 的互不相等的解，则对应的齐次线性方程组 公式 的解空间的维数为（ ）。<br A. 1 B. 2 C. 3"
   },
   {
@@ -6653,7 +7313,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 八",
     "kind": "review",
     "bookSection": "review",
-    "order": 203,
+    "order": 236,
     "excerpt": "设 公式 矩阵 公式 为行满秩，即 公式 ，试证：<br （1）对任意 公式 维列向量 公式 ，线性方程组 公式 总有解；<br （2）设 公式 矩阵 公式 ， 公式 维列向量 公式 ，则线性方程组 "
   },
   {
@@ -6669,7 +7329,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 二",
     "kind": "review",
     "bookSection": "review",
-    "order": 212,
+    "order": 245,
     "excerpt": "已知 公式 ，且 公式 ， 公式 满足 公式 ，求 公式 和 公式 。"
   },
   {
@@ -6685,7 +7345,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 三",
     "kind": "review",
     "bookSection": "review",
-    "order": 213,
+    "order": 246,
     "excerpt": "设 公式 ， 公式 。已知线性方程组 公式 有无穷多解。<br （1）求 公式 ；<br （2）求方程组 公式 的通解。"
   },
   {
@@ -6701,7 +7361,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 七（2）",
     "kind": "review",
     "bookSection": "review",
-    "order": 218,
+    "order": 251,
     "excerpt": "若对 公式 矩阵 公式 ， 公式 矩阵 公式 有 公式 ，证明：<br （Ⅰ）齐次方程组 公式 与 公式 同解；<br （Ⅱ）对任意 公式 矩阵 公式 总有 公式 。"
   },
   {
@@ -6717,7 +7377,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、2",
     "kind": "review",
     "bookSection": "review",
-    "order": 172,
+    "order": 205,
     "excerpt": "设向量组 公式 、 公式 、 公式 、 公式 线性相关，且 公式 ，则 公式 。"
   },
   {
@@ -6733,7 +7393,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 三",
     "kind": "review",
     "bookSection": "review",
-    "order": 182,
+    "order": 215,
     "excerpt": "求向量组 公式 ， 公式 ， 公式 ， 公式 的一个最大线性无关组和秩，并用所求最大线性无关组表示向量组中其余向量。"
   },
   {
@@ -6749,7 +7409,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 四",
     "kind": "review",
     "bookSection": "review",
-    "order": 183,
+    "order": 216,
     "excerpt": "求齐次线性方程组 公式 的一个基础解系，并用该基础解系表示此齐次线性方程组的全部解。"
   },
   {
@@ -6765,7 +7425,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、8",
     "kind": "review",
     "bookSection": "review",
-    "order": 194,
+    "order": 227,
     "excerpt": "已知向量组 公式 线性无关，则向量组（ ）线性无关。<br A. 公式 <br B. 公式 <br C. 公式"
   },
   {
@@ -6781,7 +7441,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、6",
     "kind": "review",
     "bookSection": "review",
-    "order": 209,
+    "order": 242,
     "excerpt": "设 公式 是非齐次线性方程组 公式 的特解， 公式 是齐次线性方程组 公式 的基础解系，则以下命题中错误的是（ ）。<br A. 公式 是 公式 的一组线性无关解向量<br B. 公式 是 公式 的解"
   },
   {
@@ -6797,7 +7457,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、8",
     "kind": "review",
     "bookSection": "review",
-    "order": 211,
+    "order": 244,
     "excerpt": "设向量组 公式 线性无关，向量 公式 可以由向量组 公式 线性表出，向量 公式 不可由向量组 公式 线性表出，则对任意的常数 公式 ，有（ ）。<br A. 公式 线性相关<br B. 公式 线性相关"
   },
   {
@@ -6813,7 +7473,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、4",
     "kind": "review",
     "bookSection": "review",
-    "order": 174,
+    "order": 207,
     "excerpt": "已知矩阵 公式 的两个特征值为 公式 和 公式 ，则该矩阵的另一个特征值为 。"
   },
   {
@@ -6829,7 +7489,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、5",
     "kind": "review",
     "bookSection": "review",
-    "order": 175,
+    "order": 208,
     "excerpt": "如果矩阵 公式 有二重特征值，则 公式 的值为 。"
   },
   {
@@ -6845,7 +7505,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 五",
     "kind": "review",
     "bookSection": "review",
-    "order": 184,
+    "order": 217,
     "excerpt": "求一个正交变换 公式 ，将二次型 公式 化为标准形，并写出该标准形。"
   },
   {
@@ -6861,7 +7521,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、3",
     "kind": "review",
     "bookSection": "review",
-    "order": 189,
+    "order": 222,
     "excerpt": "已知 3 阶矩阵 公式 满足 公式 ，则 公式 。"
   },
   {
@@ -6877,7 +7537,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、4",
     "kind": "review",
     "bookSection": "review",
-    "order": 190,
+    "order": 223,
     "excerpt": "二次型 公式 为负定二次型，则 公式 的取值范围是 。"
   },
   {
@@ -6893,7 +7553,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 三",
     "kind": "review",
     "bookSection": "review",
-    "order": 198,
+    "order": 231,
     "excerpt": "设 3 阶实对称阵 公式 的三个特征值为 公式 ，求 公式 。"
   },
   {
@@ -6909,7 +7569,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 四",
     "kind": "review",
     "bookSection": "review",
-    "order": 199,
+    "order": 232,
     "excerpt": "设 公式 为 2 阶方阵， 公式 为线性无关的 2 维列向量，且 公式 ， 公式 ，求 公式 的全部特征值。"
   },
   {
@@ -6925,7 +7585,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 五",
     "kind": "review",
     "bookSection": "review",
-    "order": 200,
+    "order": 233,
     "excerpt": "设 3 元二次型 公式 。<br （1）写出二次型 公式 的矩阵；<br （2）求一个正交变换 公式 ，把二次型 公式 化为标准形。"
   },
   {
@@ -6941,7 +7601,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 七",
     "kind": "review",
     "bookSection": "review",
-    "order": 202,
+    "order": 235,
     "excerpt": "设 2 阶方阵 公式 ，试证： 公式 可相似于对角阵的充分必要条件是 公式 。"
   },
   {
@@ -6957,7 +7617,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、4",
     "kind": "review",
     "bookSection": "review",
-    "order": 207,
+    "order": 240,
     "excerpt": "设 公式 为实对称矩阵， 公式 ， 公式 分别是属于 公式 的不同特征值 公式 与 公式 的特征向量，则 公式 。"
   },
   {
@@ -6973,7 +7633,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、7",
     "kind": "review",
     "bookSection": "review",
-    "order": 210,
+    "order": 243,
     "excerpt": "已知实二次型 公式 为正定二次型，则参数 公式 的取值范围是 。"
   },
   {
@@ -6989,7 +7649,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 四",
     "kind": "review",
     "bookSection": "review",
-    "order": 214,
+    "order": 247,
     "excerpt": "设 公式 ，其中 公式 ， 公式 。问：<br （1）当 公式 为何值时 公式 不能相似对角化，并计算 公式 的值；<br （2）当 公式 时，证明 公式 可相似对角化，并求出可逆阵 公式 使得 公式"
   },
   {
@@ -7005,7 +7665,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 五",
     "kind": "review",
     "bookSection": "review",
-    "order": 215,
+    "order": 248,
     "excerpt": "已知 公式 为二次型 公式 所对应的实对称矩阵，向量 公式 。<br （1）写出矩阵 公式 并求 公式 ；<br （2）求一个正交变换 公式 ，将二次型 公式 化为标准形，并写出标准形。"
   },
   {
@@ -7021,7 +7681,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 七（1）",
     "kind": "review",
     "bookSection": "review",
-    "order": 217,
+    "order": 250,
     "excerpt": "设向量 公式 线性无关，非零向量 公式 与 公式 都正交，试证：向量组 公式 线性无关。"
   },
   {
@@ -7037,7 +7697,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、6",
     "kind": "review",
     "bookSection": "review",
-    "order": 176,
+    "order": 209,
     "excerpt": "对 公式 ，定义 公式 ；对 公式 ，定义 公式 ，则 公式 为实数域上的线性空间。该线性空间中的零元为 ，元素 公式 的负元是 。"
   },
   {
@@ -7053,7 +7713,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、7",
     "kind": "review",
     "bookSection": "review",
-    "order": 177,
+    "order": 210,
     "excerpt": "设 公式 为有限维线性空间 公式 上的线性变换 公式 在 公式 的两组不同基下的矩阵，则下面说法中不正确的是（ ）。<br A. 公式 与 公式 必合同 B. 公式 与 公式 必等价 C. 公式 与 "
   },
   {
@@ -7069,7 +7729,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 六",
     "kind": "review",
     "bookSection": "review",
-    "order": 185,
+    "order": 218,
     "excerpt": "设 公式 为所有 公式 阶实方阵对于矩阵的加法和数乘构成的线性空间。定义 公式 如下：对任意 公式 ， 公式 ，其中 公式 。<br （1）证明 公式 是 公式 上的一个线性变换；<br （2）设 公"
   },
   {
@@ -7085,7 +7745,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、2",
     "kind": "review",
     "bookSection": "review",
-    "order": 188,
+    "order": 221,
     "excerpt": "全体 3 阶实对称阵在矩阵的加法和数乘下构成的线性空间的维数为 。"
   },
   {
@@ -7101,7 +7761,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、10",
     "kind": "review",
     "bookSection": "review",
-    "order": 196,
+    "order": 229,
     "excerpt": "设 公式 是线性空间 公式 中的线性变换， 公式 是 公式 中的元素，则下列说法中正确的是（ ）。<br A. 若 公式 线性无关，则 公式 也线性无关<br B. 若 公式 线性相关，则 公式 也线"
   },
   {
@@ -7117,7 +7777,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 六",
     "kind": "review",
     "bookSection": "review",
-    "order": 201,
+    "order": 234,
     "excerpt": "设 公式 是次数不超过 3 的全体多项式在多项式加法和数乘运算下所构成的线性空间。对于任意 公式 ，变换 公式 定义为： 公式 。<br （1）证明：变换 公式 是 公式 中的线性变换；<br （2）"
   },
   {
@@ -7133,7 +7793,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 六",
     "kind": "review",
     "bookSection": "review",
-    "order": 216,
+    "order": 249,
     "excerpt": "设 公式 为所有对角元之和为零的 2 阶实方阵， 公式 在矩阵的加法和数乘运算下构成实数域 公式 上的线性空间。设 公式 ，在 公式 上定义映射：对任意 公式 ， 公式 。<br （1）证明：映射 公"
   }
 ];
@@ -7159,7 +7819,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、1",
         "kind": "review",
         "bookSection": "review",
-        "order": 171,
+        "order": 204,
         "excerpt": "设 公式 为 3 维列向量，记矩阵 公式 ， 公式 。如果 公式 ，那么 公式 。"
       },
       {
@@ -7175,7 +7835,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、2",
         "kind": "review",
         "bookSection": "review",
-        "order": 172,
+        "order": 205,
         "excerpt": "设向量组 公式 、 公式 、 公式 、 公式 线性相关，且 公式 ，则 公式 。"
       },
       {
@@ -7191,7 +7851,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、3",
         "kind": "review",
         "bookSection": "review",
-        "order": 173,
+        "order": 206,
         "excerpt": "矩阵 公式 中第 1 行元素的代数余子式之和为 。"
       },
       {
@@ -7207,7 +7867,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、4",
         "kind": "review",
         "bookSection": "review",
-        "order": 174,
+        "order": 207,
         "excerpt": "已知矩阵 公式 的两个特征值为 公式 和 公式 ，则该矩阵的另一个特征值为 。"
       },
       {
@@ -7223,7 +7883,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、5",
         "kind": "review",
         "bookSection": "review",
-        "order": 175,
+        "order": 208,
         "excerpt": "如果矩阵 公式 有二重特征值，则 公式 的值为 。"
       },
       {
@@ -7239,7 +7899,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、6",
         "kind": "review",
         "bookSection": "review",
-        "order": 176,
+        "order": 209,
         "excerpt": "对 公式 ，定义 公式 ；对 公式 ，定义 公式 ，则 公式 为实数域上的线性空间。该线性空间中的零元为 ，元素 公式 的负元是 。"
       },
       {
@@ -7255,7 +7915,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、7",
         "kind": "review",
         "bookSection": "review",
-        "order": 177,
+        "order": 210,
         "excerpt": "设 公式 为有限维线性空间 公式 上的线性变换 公式 在 公式 的两组不同基下的矩阵，则下面说法中不正确的是（ ）。<br A. 公式 与 公式 必合同 B. 公式 与 公式 必等价 C. 公式 与 "
       },
       {
@@ -7271,7 +7931,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、8",
         "kind": "review",
         "bookSection": "review",
-        "order": 178,
+        "order": 211,
         "excerpt": "设矩阵 公式 的秩为 公式 ，则下面说法中正确的是（ ）。<br A. 公式 的每一个 公式 阶子式都不为零<br B. 公式 的每一个阶数小于 公式 的子式都不为零<br C. 公式 的每一个阶数大"
       },
       {
@@ -7287,7 +7947,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、9",
         "kind": "review",
         "bookSection": "review",
-        "order": 179,
+        "order": 212,
         "excerpt": "设 公式 为 公式 阶可逆矩阵， 公式 为其伴随矩阵。如果矩阵 公式 可由交换矩阵 公式 的第 1、2 行得到，即 公式 ，则下面说法中正确的是（ ）。<br A. 公式 B. 公式 C. 公式 D."
       },
       {
@@ -7303,7 +7963,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、10",
         "kind": "review",
         "bookSection": "review",
-        "order": 180,
+        "order": 213,
         "excerpt": "设 公式 为非齐次线性方程组，下面说法中正确的是（ ）。<br A. 如果 公式 无解，则 公式 也无解<br B. 如果 公式 有无穷多解，则 公式 也有无穷多解<br C. 如果 公式 有唯一解，"
       },
       {
@@ -7319,7 +7979,7 @@ export const EXAMS = [
         "source": "总复习题一 · 二",
         "kind": "review",
         "bookSection": "review",
-        "order": 181,
+        "order": 214,
         "excerpt": "已知 公式 ， 公式 ，并且 公式 ，试求矩阵 公式 。"
       },
       {
@@ -7335,7 +7995,7 @@ export const EXAMS = [
         "source": "总复习题一 · 三",
         "kind": "review",
         "bookSection": "review",
-        "order": 182,
+        "order": 215,
         "excerpt": "求向量组 公式 ， 公式 ， 公式 ， 公式 的一个最大线性无关组和秩，并用所求最大线性无关组表示向量组中其余向量。"
       },
       {
@@ -7351,7 +8011,7 @@ export const EXAMS = [
         "source": "总复习题一 · 四",
         "kind": "review",
         "bookSection": "review",
-        "order": 183,
+        "order": 216,
         "excerpt": "求齐次线性方程组 公式 的一个基础解系，并用该基础解系表示此齐次线性方程组的全部解。"
       },
       {
@@ -7367,7 +8027,7 @@ export const EXAMS = [
         "source": "总复习题一 · 五",
         "kind": "review",
         "bookSection": "review",
-        "order": 184,
+        "order": 217,
         "excerpt": "求一个正交变换 公式 ，将二次型 公式 化为标准形，并写出该标准形。"
       },
       {
@@ -7383,7 +8043,7 @@ export const EXAMS = [
         "source": "总复习题一 · 六",
         "kind": "review",
         "bookSection": "review",
-        "order": 185,
+        "order": 218,
         "excerpt": "设 公式 为所有 公式 阶实方阵对于矩阵的加法和数乘构成的线性空间。定义 公式 如下：对任意 公式 ， 公式 ，其中 公式 。<br （1）证明 公式 是 公式 上的一个线性变换；<br （2）设 公"
       },
       {
@@ -7399,7 +8059,7 @@ export const EXAMS = [
         "source": "总复习题一 · 七",
         "kind": "review",
         "bookSection": "review",
-        "order": 186,
+        "order": 219,
         "excerpt": "设 公式 为 公式 且为奇数 公式 阶非零实方阵，并且 公式 ，其中 公式 分别为 公式 的转置矩阵和伴随矩阵。<br （1）证明：矩阵 公式 可逆；<br （2）如果矩阵 公式 的第 1 行元素 公"
       }
     ]
@@ -7425,7 +8085,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、1",
         "kind": "review",
         "bookSection": "review",
-        "order": 187,
+        "order": 220,
         "excerpt": "设 3 阶矩阵 公式 ， 公式 。若 公式 ，则 公式 。"
       },
       {
@@ -7441,7 +8101,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、2",
         "kind": "review",
         "bookSection": "review",
-        "order": 188,
+        "order": 221,
         "excerpt": "全体 3 阶实对称阵在矩阵的加法和数乘下构成的线性空间的维数为 。"
       },
       {
@@ -7457,7 +8117,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、3",
         "kind": "review",
         "bookSection": "review",
-        "order": 189,
+        "order": 222,
         "excerpt": "已知 3 阶矩阵 公式 满足 公式 ，则 公式 。"
       },
       {
@@ -7473,7 +8133,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、4",
         "kind": "review",
         "bookSection": "review",
-        "order": 190,
+        "order": 223,
         "excerpt": "二次型 公式 为负定二次型，则 公式 的取值范围是 。"
       },
       {
@@ -7489,7 +8149,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、5",
         "kind": "review",
         "bookSection": "review",
-        "order": 191,
+        "order": 224,
         "excerpt": "设 公式 均为 2 阶矩阵， 公式 分别为 公式 的伴随矩阵。若 公式 ， 公式 ，则分块矩阵 公式 的伴随矩阵为（ ）。<br A. 公式 B. 公式 C. 公式 D. 公式"
       },
       {
@@ -7505,7 +8165,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、6",
         "kind": "review",
         "bookSection": "review",
-        "order": 192,
+        "order": 225,
         "excerpt": "设 公式 为 公式 阶非零矩阵， 公式 为 公式 阶单位矩阵。若 公式 ，则下列说法中正确的是（ ）。<br A. 矩阵 公式 必可逆 B. 矩阵 公式 必可逆 C. 矩阵 公式 必可逆"
       },
       {
@@ -7521,7 +8181,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、7",
         "kind": "review",
         "bookSection": "review",
-        "order": 193,
+        "order": 226,
         "excerpt": "已知非零矩阵 公式 满足 公式 ，则下列说法中正确的是（ ）。<br A. 矩阵 公式 的行向量组一定线性无关<br B. 矩阵 公式 的行向量组一定线性无关<br C. 矩阵 公式 的行向量组一定线"
       },
       {
@@ -7537,7 +8197,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、8",
         "kind": "review",
         "bookSection": "review",
-        "order": 194,
+        "order": 227,
         "excerpt": "已知向量组 公式 线性无关，则向量组（ ）线性无关。<br A. 公式 <br B. 公式 <br C. 公式"
       },
       {
@@ -7553,7 +8213,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、9",
         "kind": "review",
         "bookSection": "review",
-        "order": 195,
+        "order": 228,
         "excerpt": "设 公式 阶矩阵 公式 的伴随矩阵 公式 ，若 公式 是非齐次线性方程组 公式 的互不相等的解，则对应的齐次线性方程组 公式 的解空间的维数为（ ）。<br A. 1 B. 2 C. 3"
       },
       {
@@ -7569,7 +8229,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、10",
         "kind": "review",
         "bookSection": "review",
-        "order": 196,
+        "order": 229,
         "excerpt": "设 公式 是线性空间 公式 中的线性变换， 公式 是 公式 中的元素，则下列说法中正确的是（ ）。<br A. 若 公式 线性无关，则 公式 也线性无关<br B. 若 公式 线性相关，则 公式 也线"
       },
       {
@@ -7585,7 +8245,7 @@ export const EXAMS = [
         "source": "总复习题二 · 二",
         "kind": "review",
         "bookSection": "review",
-        "order": 197,
+        "order": 230,
         "excerpt": "设 公式 ，其中 公式 ，求矩阵 公式 。"
       },
       {
@@ -7601,7 +8261,7 @@ export const EXAMS = [
         "source": "总复习题二 · 三",
         "kind": "review",
         "bookSection": "review",
-        "order": 198,
+        "order": 231,
         "excerpt": "设 3 阶实对称阵 公式 的三个特征值为 公式 ，求 公式 。"
       },
       {
@@ -7617,7 +8277,7 @@ export const EXAMS = [
         "source": "总复习题二 · 四",
         "kind": "review",
         "bookSection": "review",
-        "order": 199,
+        "order": 232,
         "excerpt": "设 公式 为 2 阶方阵， 公式 为线性无关的 2 维列向量，且 公式 ， 公式 ，求 公式 的全部特征值。"
       },
       {
@@ -7633,7 +8293,7 @@ export const EXAMS = [
         "source": "总复习题二 · 五",
         "kind": "review",
         "bookSection": "review",
-        "order": 200,
+        "order": 233,
         "excerpt": "设 3 元二次型 公式 。<br （1）写出二次型 公式 的矩阵；<br （2）求一个正交变换 公式 ，把二次型 公式 化为标准形。"
       },
       {
@@ -7649,7 +8309,7 @@ export const EXAMS = [
         "source": "总复习题二 · 六",
         "kind": "review",
         "bookSection": "review",
-        "order": 201,
+        "order": 234,
         "excerpt": "设 公式 是次数不超过 3 的全体多项式在多项式加法和数乘运算下所构成的线性空间。对于任意 公式 ，变换 公式 定义为： 公式 。<br （1）证明：变换 公式 是 公式 中的线性变换；<br （2）"
       },
       {
@@ -7665,7 +8325,7 @@ export const EXAMS = [
         "source": "总复习题二 · 七",
         "kind": "review",
         "bookSection": "review",
-        "order": 202,
+        "order": 235,
         "excerpt": "设 2 阶方阵 公式 ，试证： 公式 可相似于对角阵的充分必要条件是 公式 。"
       },
       {
@@ -7681,7 +8341,7 @@ export const EXAMS = [
         "source": "总复习题二 · 八",
         "kind": "review",
         "bookSection": "review",
-        "order": 203,
+        "order": 236,
         "excerpt": "设 公式 矩阵 公式 为行满秩，即 公式 ，试证：<br （1）对任意 公式 维列向量 公式 ，线性方程组 公式 总有解；<br （2）设 公式 矩阵 公式 ， 公式 维列向量 公式 ，则线性方程组 "
       }
     ]
@@ -7707,7 +8367,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、1",
         "kind": "review",
         "bookSection": "review",
-        "order": 204,
+        "order": 237,
         "excerpt": "设 公式 均为 公式 阶方阵，则下面结论正确的是（ ）。<br A. 公式 B. 公式 C. 若 公式 ，则 公式 或 公式 D. 公式"
       },
       {
@@ -7723,7 +8383,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、2",
         "kind": "review",
         "bookSection": "review",
-        "order": 205,
+        "order": 238,
         "excerpt": "公式 ，则 公式 。"
       },
       {
@@ -7739,7 +8399,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、3",
         "kind": "review",
         "bookSection": "review",
-        "order": 206,
+        "order": 239,
         "excerpt": "设 3 阶矩阵 公式 ， 公式 ，如果 公式 ，则 公式 。"
       },
       {
@@ -7755,7 +8415,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、4",
         "kind": "review",
         "bookSection": "review",
-        "order": 207,
+        "order": 240,
         "excerpt": "设 公式 为实对称矩阵， 公式 ， 公式 分别是属于 公式 的不同特征值 公式 与 公式 的特征向量，则 公式 。"
       },
       {
@@ -7771,7 +8431,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、5",
         "kind": "review",
         "bookSection": "review",
-        "order": 208,
+        "order": 241,
         "excerpt": "设 公式 ，若 公式 ， 公式 ，则 公式 ， 公式 。"
       },
       {
@@ -7787,7 +8447,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、6",
         "kind": "review",
         "bookSection": "review",
-        "order": 209,
+        "order": 242,
         "excerpt": "设 公式 是非齐次线性方程组 公式 的特解， 公式 是齐次线性方程组 公式 的基础解系，则以下命题中错误的是（ ）。<br A. 公式 是 公式 的一组线性无关解向量<br B. 公式 是 公式 的解"
       },
       {
@@ -7803,7 +8463,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、7",
         "kind": "review",
         "bookSection": "review",
-        "order": 210,
+        "order": 243,
         "excerpt": "已知实二次型 公式 为正定二次型，则参数 公式 的取值范围是 。"
       },
       {
@@ -7819,7 +8479,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、8",
         "kind": "review",
         "bookSection": "review",
-        "order": 211,
+        "order": 244,
         "excerpt": "设向量组 公式 线性无关，向量 公式 可以由向量组 公式 线性表出，向量 公式 不可由向量组 公式 线性表出，则对任意的常数 公式 ，有（ ）。<br A. 公式 线性相关<br B. 公式 线性相关"
       },
       {
@@ -7835,7 +8495,7 @@ export const EXAMS = [
         "source": "总复习题三 · 二",
         "kind": "review",
         "bookSection": "review",
-        "order": 212,
+        "order": 245,
         "excerpt": "已知 公式 ，且 公式 ， 公式 满足 公式 ，求 公式 和 公式 。"
       },
       {
@@ -7851,7 +8511,7 @@ export const EXAMS = [
         "source": "总复习题三 · 三",
         "kind": "review",
         "bookSection": "review",
-        "order": 213,
+        "order": 246,
         "excerpt": "设 公式 ， 公式 。已知线性方程组 公式 有无穷多解。<br （1）求 公式 ；<br （2）求方程组 公式 的通解。"
       },
       {
@@ -7867,7 +8527,7 @@ export const EXAMS = [
         "source": "总复习题三 · 四",
         "kind": "review",
         "bookSection": "review",
-        "order": 214,
+        "order": 247,
         "excerpt": "设 公式 ，其中 公式 ， 公式 。问：<br （1）当 公式 为何值时 公式 不能相似对角化，并计算 公式 的值；<br （2）当 公式 时，证明 公式 可相似对角化，并求出可逆阵 公式 使得 公式"
       },
       {
@@ -7883,7 +8543,7 @@ export const EXAMS = [
         "source": "总复习题三 · 五",
         "kind": "review",
         "bookSection": "review",
-        "order": 215,
+        "order": 248,
         "excerpt": "已知 公式 为二次型 公式 所对应的实对称矩阵，向量 公式 。<br （1）写出矩阵 公式 并求 公式 ；<br （2）求一个正交变换 公式 ，将二次型 公式 化为标准形，并写出标准形。"
       },
       {
@@ -7899,7 +8559,7 @@ export const EXAMS = [
         "source": "总复习题三 · 六",
         "kind": "review",
         "bookSection": "review",
-        "order": 216,
+        "order": 249,
         "excerpt": "设 公式 为所有对角元之和为零的 2 阶实方阵， 公式 在矩阵的加法和数乘运算下构成实数域 公式 上的线性空间。设 公式 ，在 公式 上定义映射：对任意 公式 ， 公式 。<br （1）证明：映射 公"
       },
       {
@@ -7915,7 +8575,7 @@ export const EXAMS = [
         "source": "总复习题三 · 七（1）",
         "kind": "review",
         "bookSection": "review",
-        "order": 217,
+        "order": 250,
         "excerpt": "设向量 公式 线性无关，非零向量 公式 与 公式 都正交，试证：向量组 公式 线性无关。"
       },
       {
@@ -7931,7 +8591,7 @@ export const EXAMS = [
         "source": "总复习题三 · 七（2）",
         "kind": "review",
         "bookSection": "review",
-        "order": 218,
+        "order": 251,
         "excerpt": "若对 公式 矩阵 公式 ， 公式 矩阵 公式 有 公式 ，证明：<br （Ⅰ）齐次方程组 公式 与 公式 同解；<br （Ⅱ）对任意 公式 矩阵 公式 总有 公式 。"
       }
     ]
@@ -9143,7 +9803,7 @@ export const BOOK_NOTES = [
     "chapter": "ch6",
     "section": "测验卷",
     "title": "6-3 线性空间与线性变换测验卷（原书 p77–p80）",
-    "html": "<div class=\"callout \"><div><strong>这份卷子考什么</strong><div><p>子空间验证、基与坐标、过渡矩阵、线性变换在基下的矩阵、像与核。\n这一章抽象，但套路固定：<strong>先验证封闭，再找基，最后算矩阵</strong>。</p>\n</div></div></div>\n<hr>\n<h2>一、基本题</h2>\n<h3>1. 迹为零的二阶矩阵空间</h3>\n<p>以 $\\mathfrak{sl}(2,\\mathbb R)$ 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。</p>\n<p>(1) 试验证该集合对于矩阵的加法和数乘运算构成实数域上的线性空间；</p>\n<p>(2) 验证</p>\n<p>$$\nA_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nA_2=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix},\\\nA_3=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>为该空间的一组基，并写出 $M=\\begin{pmatrix}2&3\\\\-1&-2\\end{pmatrix}$ 在这组基下的坐标；</p>\n<p>(3) 试再写出该空间的一组基，并求出由这组基到 $A_1,A_2,A_3$ 的过渡矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 迹是线性的：$\\operatorname{tr}(A+B)=\\operatorname{tr}A+\\operatorname{tr}B$，$\\operatorname{tr}(kA)=k\\operatorname{tr}A$，故迹为零的矩阵对加法、数乘封闭，非空，构成子空间。</p>\n<p>(2) $A_1,A_2,A_3$ 线性无关且张成整个空间（任意迹零矩阵 $\\begin{pmatrix}a&b\\\\c&-a\\end{pmatrix}=aA_1+bA_2+cA_3$）。故是基。$M=2A_1+3A_2-A_3$，坐标为 $(2,3,-1)^T$。</p>\n<p>(3) 例如取</p>\n<p>$$\nB_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nB_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},\\\nB_3=\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix},\n$$</p>\n<p>过渡矩阵按 $B_j$ 在 $A$ 下的坐标作列即可。</p>\n<p><strong>答案</strong>：(2) $(2,3,-1)^T$；(3) 见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（坐标、过渡矩阵）</p>\n<h3>2. 多项式函数空间上的求导</h3>\n<p>函数集合</p>\n<p>$$\nV_3=\\{(a_2x^2+a_1x+a_0)e^x\\mid a_0,a_1,a_2\\in\\mathbb R\\}\n$$</p>\n<p>对于函数的线性运算构成 3 维实线性空间。证明：求导算子 $D:f\\mapsto f'$ 为 $V_3$ 上的线性变换，并给出 $D$ 在基 $\\alpha_1=x^2e^x,\\alpha_2=xe^x,\\alpha_3=e^x$ 下的矩阵。</p>\n<p><strong>证明/解</strong>：</p>\n<p>$$\nD(f+g)=(f+g)'=f'+g'=D(f)+D(g),\n$$</p>\n<p>$$\nD(kf)=(kf)'=kf'=kD(f).\n$$</p>\n<p>故 $D$ 线性。</p>\n<p>计算：</p>\n<p>$$\nD(\\alpha_1)=(x^2+2x)e^x=\\alpha_1+2\\alpha_2,\n$$</p>\n<p>$$\nD(\\alpha_2)=(x+1)e^x=\\alpha_2+\\alpha_3,\\qquad\nD(\\alpha_3)=e^x=\\alpha_3.\n$$</p>\n<p>按列排：</p>\n<p>$$\nA=\\begin{pmatrix}\n1&0&0\\\\\n2&1&0\\\\\n0&1&1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$A$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<h3>3. 三个向量张成的空间</h3>\n<p>已知</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix},\n$$</p>\n<p>由它们生成的向量空间为 $V$，$\\mathbb R^3$ 为所有 3 维向量所构成的线性空间。问：</p>\n<p>(1) $t$ 为何值时，$V\\ne\\mathbb R^3$，为什么？</p>\n<p>(2) $t$ 为何值时，$V=\\mathbb R^3$，为什么？</p>\n<p><strong>解</strong>：按题面</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\quad\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix}=-\\alpha_1,\\quad\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\t\\end{pmatrix}.\n$$</p>\n<p>$\\alpha_1,\\alpha_2$ 成比例，故 $V=\\operatorname{span}\\{\\alpha_1,\\alpha_3\\}$，维数最多为 2。$\\alpha_3$ 与 $\\alpha_1$ 不成比例（前两个分量 $1,1$ 与 $1,2$ 不成比例），故对任意 $t$，$\\dim V=2$。</p>\n<p>因此：</p>\n<ul>\n<li>对任意 $t$，$V\\ne\\mathbb R^3$；</li>\n<li>不存在 $t$ 使 $V=\\mathbb R^3$。</li>\n</ul>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写「$t=5$ 时 $V\\ne\\mathbb R^3$；$t\\ne5$ 时 $V=\\mathbb R^3$」。按照片中的 $\\alpha_2=-\\alpha_1$，这个结论不成立；原书该题很可能有一处符号/分量印错（例如 $\\alpha_2=(-1,2,3)^T$ 时才会出现临界 $t$）。以题面为准，考试遇到时先看 $\\alpha_2$ 是否真的等于 $-\\alpha_1$。</p>\n</div></div></div>\n<p><strong>答案</strong>：按题面，对任意 $t$ 都有 $V\\ne\\mathbb R^3$，不存在使 $V=\\mathbb R^3$ 的 $t$（答案键的 $t=5$ 存疑）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n<h3>4. 矩阵方程的解空间</h3>\n<p>设 $A$ 为已知的 $m\\times n$ 矩阵，集合 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }n\\text{ 阶方阵}\\}$。</p>\n<p>(1) 验证 $V$ 对矩阵的加法和数乘构成实数域上的线性空间；</p>\n<p>(2) 当 $A=(0,1)$ 时，求线性空间 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }2\\text{ 阶方阵}\\}$ 的一组基。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 若 $AX_1=O,AX_2=O$，则 $A(X_1+X_2)=O$，$A(kX_1)=O$，故封闭；零矩阵在 $V$ 中。</p>\n<p>(2) $A=(0,1)$，$AX$ 取 $X$ 的第 2 行。$AX=O$ 即 $X$ 的第 2 行为零。故</p>\n<p>$$\nE_{11}=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\quad\nE_{21}=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>构成一组基（第 1 行任意，第 2 行为零，维数 2）。</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<h3>5. 求生成空间的维数与基</h3>\n<p>设 $V$ 是由向量</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\1\\\\4\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}0\\\\-1\\\\3\\\\2\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}3\\\\0\\\\7\\\\14\\end{pmatrix},\\\n\\alpha_4=\\begin{pmatrix}1\\\\-1\\\\2\\\\0\\end{pmatrix},\\\n\\alpha_5=\\begin{pmatrix}2\\\\1\\\\5\\\\6\\end{pmatrix}\n$$</p>\n<p>所生成的向量空间，求 $V$ 的维数与一组基。</p>\n<p><strong>解</strong>：以 $\\alpha_1,\\dots,\\alpha_5$ 为列作矩阵，行变换化行最简形，主元落在第 1、2、4 列，故</p>\n<p>$$\n\\dim V=3,\n$$</p>\n<p>一组基为 $\\alpha_1,\\alpha_2,\\alpha_4$。</p>\n<p><strong>答案</strong>：3 维；基 $\\alpha_1,\\alpha_2,\\alpha_4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n<h3>6. 对称矩阵空间上的合同变换</h3>\n<p>记 2 阶实对称矩阵的全体为 $S$。</p>\n<p>(1) 证明：$S$ 对矩阵的线性运算构成 3 维实线性空间；</p>\n<p>(2) 证明：合同变换 $T(A)=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}A\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}^T$ 是 $S$ 上的线性变换；</p>\n<p>(3) 取 $S$ 的一组基 $A_1=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},A_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},A_3=\\begin{pmatrix}0&0\\\\0&1\\end{pmatrix}$，求 $T$ 在基 $A_1,A_2,A_3$ 下的矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 对称矩阵对加法、数乘封闭；维数 3，基如上。</p>\n<p>(2) 合同变换对 $A$ 线性（左乘、右乘固定矩阵是线性的）。</p>\n<p>(3) 计算 $T(A_j)=PA_jP^T$，按列排得</p>\n<p>$$\nM=\\begin{pmatrix}\n1&0&0\\\\\n1&1&0\\\\\n1&2&1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（合同变换）</p>\n<h3>7. 迹的投影变换</h3>\n<p>设 $\\mathbb R^{n\\times n}$ 为所有 $n$ 阶实方阵关于矩阵加法和数乘构成的实线性空间，定义 $\\mathbb R^{n\\times n}$ 上的变换 $T$ 如下：对任意 $A\\in\\mathbb R^{n\\times n}$，</p>\n<p>$$\nT(A)=A-\\frac1n\\operatorname{tr}(A)E.\n$$</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^{n\\times n}$ 上的一个线性变换；</p>\n<p>(2) 设 $n=2$，求 $T$ 在 $\\mathbb R^{2\\times2}$ 的基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 迹线性，故 $T$ 线性。</p>\n<p>(2) $n=2$ 时 $T(A)=A-\\frac12\\operatorname{tr}(A)E$。逐基计算：</p>\n<p>$$\nT(E_{11})=\\frac12E_{11}-\\frac12E_{22},\\quad\nT(E_{12})=E_{12},\n$$</p>\n<p>$$\nT(E_{21})=E_{21},\\quad\nT(E_{22})=-\\frac12E_{11}+\\frac12E_{22}.\n$$</p>\n<p>按列排：</p>\n<p>$$\nM=\\begin{pmatrix}\n\\frac12&0&0&-\\frac12\\\\[3pt]\n0&1&0&0\\\\[3pt]\n0&0&1&0\\\\[3pt]\n-\\frac12&0&0&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<hr>\n<h2>二、附加题</h2>\n<h3>8. 一般矩阵乘法定义的变换</h3>\n<p>定义映射 $T:\\mathbb R^{2\\times2}\\to\\mathbb R^{2\\times2}$ 为</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}A.\n$$</p>\n<p>(1) 证明：$T$ 为 $\\mathbb R^{2\\times2}$ 上的线性变换；</p>\n<p>(2) 求 $T$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵；</p>\n<p>(3) 已知 $\\mathbb R^{2\\times2}$ 中的元素 $A$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的坐标为 $(1,2,3,4)^T$，求 $T(A)$；</p>\n<p>(4) 是否存在一组基，使得 $T$ 在这组基下的矩阵为对角阵？如存在，求出这组基和相应的对角阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 左乘固定矩阵是线性的。</p>\n<p>(2) 逐基计算：</p>\n<p>$$\nM=\\begin{pmatrix}\n1&1&2&2\\\\\n0&0&0&0\\\\\n0&1&\\frac12&-\\frac12\\\\\n0&-1&-\\frac12&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p>(3) 坐标为 $(1,2,3,4)$ 的矩阵 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，故</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}\n\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\n=\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}.\n$$</p>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写 $T(A)=\\begin{pmatrix}17&3\\\\0&0\\end{pmatrix}$，与题面坐标 $(1,2,3,4)$ 不符；按题面计算应为 $\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}$。若原书坐标顺序或数值不同，以原书为准。</p>\n</div></div></div>\n<p>(4) $M$ 的特征值为 $1,0,0,0$，但 $R(M)=2$，几何重数与代数重数不一致，故不能对角化。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n<hr>\n<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>迹零空间，维数 3</td>\n</tr>\n<tr>\n<td>2</td>\n<td>求导把 $x^2e^x$ 降次</td>\n</tr>\n<tr>\n<td>3</td>\n<td>生成空间维数</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$AX=0$ 逐行约束</td>\n</tr>\n<tr>\n<td>5</td>\n<td>行最简形找主元列</td>\n</tr>\n<tr>\n<td>6</td>\n<td>合同变换的矩阵</td>\n</tr>\n<tr>\n<td>7</td>\n<td>迹的投影</td>\n</tr>\n<tr>\n<td>8</td>\n<td>左乘矩阵的矩阵表示</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-2\" data-wiki=\"6-2 线性变换及其矩阵表示\">6-2 线性变换及其矩阵表示</a> ｜ <strong>返回</strong>：<span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：习题册-首页\">习题册-首页</span> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
+    "html": "<div class=\"callout \"><div><strong>这份卷子考什么</strong><div><p>子空间验证、基与坐标、过渡矩阵、线性变换在基下的矩阵、像与核。\n这一章抽象，但套路固定：<strong>先验证封闭，再找基，最后算矩阵</strong>。</p>\n</div></div></div>\n<hr>\n<h2>一、基本题</h2>\n<h3>1. 迹为零的二阶矩阵空间</h3>\n<p>以 $\\mathfrak{sl}(2,\\mathbb R)$ 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。</p>\n<p>(1) 试验证该集合对于矩阵的加法和数乘运算构成实数域上的线性空间；</p>\n<p>(2) 验证</p>\n<p>$$\nA_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nA_2=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix},\\\nA_3=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>为该空间的一组基，并写出 $M=\\begin{pmatrix}2&3\\\\-1&-2\\end{pmatrix}$ 在这组基下的坐标；</p>\n<p>(3) 试再写出该空间的一组基，并求出由这组基到 $A_1,A_2,A_3$ 的过渡矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 迹是线性的：$\\operatorname{tr}(A+B)=\\operatorname{tr}A+\\operatorname{tr}B$，$\\operatorname{tr}(kA)=k\\operatorname{tr}A$，故迹为零的矩阵对加法、数乘封闭，非空，构成子空间。</p>\n<p>(2) $A_1,A_2,A_3$ 线性无关且张成整个空间（任意迹零矩阵 $\\begin{pmatrix}a&b\\\\c&-a\\end{pmatrix}=aA_1+bA_2+cA_3$）。故是基。$M=2A_1+3A_2-A_3$，坐标为 $(2,3,-1)^T$。</p>\n<p>(3) 例如取</p>\n<p>$$\nB_1=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\\nB_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},\\\nB_3=\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix},\n$$</p>\n<p>过渡矩阵按 $B_j$ 在 $A$ 下的坐标作列即可。</p>\n<p><strong>答案</strong>：(2) $(2,3,-1)^T$；(3) 见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a>（坐标、过渡矩阵）</p>\n<h3>2. 多项式函数空间上的求导</h3>\n<p>函数集合</p>\n<p>$$\nV_3=\\{(a_2x^2+a_1x+a_0)e^x\\mid a_0,a_1,a_2\\in\\mathbb R\\}\n$$</p>\n<p>对于函数的线性运算构成 3 维实线性空间。证明：求导算子 $D:f\\mapsto f'$ 为 $V_3$ 上的线性变换，并给出 $D$ 在基 $\\alpha_1=x^2e^x,\\alpha_2=xe^x,\\alpha_3=e^x$ 下的矩阵。</p>\n<p><strong>证明/解</strong>：</p>\n<p>$$\nD(f+g)=(f+g)'=f'+g'=D(f)+D(g),\n$$</p>\n<p>$$\nD(kf)=(kf)'=kf'=kD(f).\n$$</p>\n<p>故 $D$ 线性。</p>\n<p>计算：</p>\n<p>$$\nD(\\alpha_1)=(x^2+2x)e^x=\\alpha_1+2\\alpha_2,\n$$</p>\n<p>$$\nD(\\alpha_2)=(x+1)e^x=\\alpha_2+\\alpha_3,\\qquad\nD(\\alpha_3)=e^x=\\alpha_3.\n$$</p>\n<p>按列排：</p>\n<p>$$\nA=\\begin{pmatrix}\n1&0&0\\\\\n2&1&0\\\\\n0&1&1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$A$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<h3>3. 三个向量张成的空间</h3>\n<p>已知</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\t\\end{pmatrix},\n$$</p>\n<p>由它们生成的向量空间为 $V$，$\\mathbb R^3$ 为所有 3 维向量所构成的线性空间。问：</p>\n<p>(1) $t$ 为何值时，$V\\ne\\mathbb R^3$，为什么？</p>\n<p>(2) $t$ 为何值时，$V=\\mathbb R^3$，为什么？</p>\n<p><strong>解</strong>：按题面</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\quad\n\\alpha_2=\\begin{pmatrix}-1\\\\-2\\\\-3\\end{pmatrix}=-\\alpha_1,\\quad\n\\alpha_3=\\begin{pmatrix}1\\\\1\\\\t\\end{pmatrix}.\n$$</p>\n<p>$\\alpha_1,\\alpha_2$ 成比例，故 $V=\\operatorname{span}\\{\\alpha_1,\\alpha_3\\}$，维数最多为 2。$\\alpha_3$ 与 $\\alpha_1$ 不成比例（前两个分量 $1,1$ 与 $1,2$ 不成比例），故对任意 $t$，$\\dim V=2$。</p>\n<p>因此：</p>\n<ul>\n<li>对任意 $t$，$V\\ne\\mathbb R^3$；</li>\n<li>不存在 $t$ 使 $V=\\mathbb R^3$。</li>\n</ul>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写「$t=5$ 时 $V\\ne\\mathbb R^3$；$t\\ne5$ 时 $V=\\mathbb R^3$」。按照片中的 $\\alpha_2=-\\alpha_1$，这个结论不成立；原书该题很可能有一处符号/分量印错（例如 $\\alpha_2=(-1,2,3)^T$ 时才会出现临界 $t$）。以题面为准，考试遇到时先看 $\\alpha_2$ 是否真的等于 $-\\alpha_1$。</p>\n</div></div></div>\n<p><strong>答案</strong>：按题面，对任意 $t$ 都有 $V\\ne\\mathbb R^3$，不存在使 $V=\\mathbb R^3$ 的 $t$（答案键的 $t=5$ 存疑）</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n<h3>4. 矩阵方程的解空间</h3>\n<p>设 $A$ 为已知的 $m\\times n$ 矩阵，集合 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }n\\text{ 阶方阵}\\}$。</p>\n<p>(1) 验证 $V$ 对矩阵的加法和数乘构成实数域上的线性空间；</p>\n<p>(2) 当 $A=(0,1)$ 时，求线性空间 $V=\\{X\\mid AX=O,\\ X\\text{ 为 }2\\text{ 阶方阵}\\}$ 的一组基。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 若 $AX_1=O,AX_2=O$，则 $A(X_1+X_2)=O$，$A(kX_1)=O$，故封闭；零矩阵在 $V$ 中。</p>\n<p>(2) $A=(0,1)$，$AX$ 取 $X$ 的第 2 行。$AX=O$ 即 $X$ 的第 2 行为零。故</p>\n<p>$$\nE_{11}=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\quad\nE_{21}=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}\n$$</p>\n<p>构成一组基（第 1 行任意，第 2 行为零，维数 2）。</p>\n<p><strong>答案</strong>：见上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>（子空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<h3>5. 求生成空间的维数与基</h3>\n<p>设 $V$ 是由向量</p>\n<p>$$\n\\alpha_1=\\begin{pmatrix}1\\\\2\\\\1\\\\4\\end{pmatrix},\\\n\\alpha_2=\\begin{pmatrix}0\\\\-1\\\\3\\\\2\\end{pmatrix},\\\n\\alpha_3=\\begin{pmatrix}3\\\\0\\\\7\\\\14\\end{pmatrix},\\\n\\alpha_4=\\begin{pmatrix}1\\\\-1\\\\2\\\\0\\end{pmatrix},\\\n\\alpha_5=\\begin{pmatrix}2\\\\1\\\\5\\\\6\\end{pmatrix}\n$$</p>\n<p>所生成的向量空间，求 $V$ 的维数与一组基。</p>\n<p><strong>解</strong>：以 $\\alpha_1,\\dots,\\alpha_5$ 为列作矩阵，行变换化行最简形，主元落在第 1、2、4 列，故</p>\n<p>$$\n\\dim V=3,\n$$</p>\n<p>一组基为 $\\alpha_1,\\alpha_2,\\alpha_4$。</p>\n<p><strong>答案</strong>：3 维；基 $\\alpha_1,\\alpha_2,\\alpha_4$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>（生成空间）、<a class=\"wiki-link\" href=\"#/learn/note/note-023\" data-wiki=\"极大无关组与向量组的秩\">极大无关组与向量组的秩</a></p>\n<h3>6. 对称矩阵空间上的合同变换</h3>\n<p>记 2 阶实对称矩阵的全体为 $S$。</p>\n<p>(1) 证明：$S$ 对矩阵的线性运算构成 3 维实线性空间；</p>\n<p>(2) 证明：合同变换 $T(A)=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}A\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}^T$ 是 $S$ 上的线性变换；</p>\n<p>(3) 取 $S$ 的一组基 $A_1=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},A_2=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix},A_3=\\begin{pmatrix}0&0\\\\0&1\\end{pmatrix}$，求 $T$ 在基 $A_1,A_2,A_3$ 下的矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 对称矩阵对加法、数乘封闭；维数 3，基如上。</p>\n<p>(2) 合同变换对 $A$ 线性（左乘、右乘固定矩阵是线性的）。</p>\n<p>(3) 计算 $T(A_j)=PA_jP^T$，按列排得</p>\n<p>$$\nM=\\begin{pmatrix}\n1&0&0\\\\\n1&1&0\\\\\n1&2&1\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>（合同变换）</p>\n<h3>7. 迹的投影变换</h3>\n<p>设 $\\mathbb R^{n\\times n}$ 为所有 $n$ 阶实方阵关于矩阵加法和数乘构成的实线性空间，定义 $\\mathbb R^{n\\times n}$ 上的变换 $T$ 如下：对任意 $A\\in\\mathbb R^{n\\times n}$，</p>\n<p>$$\nT(A)=A-\\frac1n\\operatorname{tr}(A)E.\n$$</p>\n<p>(1) 证明：$T$ 是 $\\mathbb R^{n\\times n}$ 上的一个线性变换；</p>\n<p>(2) 设 $n=2$，求 $T$ 在 $\\mathbb R^{2\\times2}$ 的基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 迹线性，故 $T$ 线性。</p>\n<p>(2) $n=2$ 时 $T(A)=A-\\frac12\\operatorname{tr}(A)E$。逐基计算：</p>\n<p>$$\nT(E_{11})=\\frac12E_{11}-\\frac12E_{22},\\quad\nT(E_{12})=E_{12},\n$$</p>\n<p>$$\nT(E_{21})=E_{21},\\quad\nT(E_{22})=-\\frac12E_{11}+\\frac12E_{22}.\n$$</p>\n<p>按列排：</p>\n<p>$$\nM=\\begin{pmatrix}\n\\frac12&0&0&-\\frac12\\\\[3pt]\n0&1&0&0\\\\[3pt]\n0&0&1&0\\\\[3pt]\n-\\frac12&0&0&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p><strong>答案</strong>：$M$ 如上</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>（基下的矩阵）</p>\n<hr>\n<h2>二、附加题</h2>\n<h3>8. 一般矩阵乘法定义的变换</h3>\n<p>定义映射 $T:\\mathbb R^{2\\times2}\\to\\mathbb R^{2\\times2}$ 为</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}A.\n$$</p>\n<p>(1) 证明：$T$ 为 $\\mathbb R^{2\\times2}$ 上的线性变换；</p>\n<p>(2) 求 $T$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的矩阵；</p>\n<p>(3) 已知 $\\mathbb R^{2\\times2}$ 中的元素 $A$ 在基 $E_{11},E_{12},E_{21},E_{22}$ 下的坐标为 $(1,2,3,4)^T$，求 $T(A)$；</p>\n<p>(4) 是否存在一组基，使得 $T$ 在这组基下的矩阵为对角阵？如存在，求出这组基和相应的对角阵。</p>\n<p><strong>解</strong>：</p>\n<p>(1) 左乘固定矩阵是线性的。</p>\n<p>(2) 逐基计算：</p>\n<p>$$\nM=\\begin{pmatrix}\n1&1&2&2\\\\\n0&0&0&0\\\\\n0&1&\\frac12&-\\frac12\\\\\n0&-1&-\\frac12&\\frac12\n\\end{pmatrix}.\n$$</p>\n<p>(3) 坐标为 $(1,2,3,4)$ 的矩阵 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，故</p>\n<p>$$\nT(A)=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}\n\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\n=\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}.\n$$</p>\n<div class=\"callout \"><div><strong>与答案键的差异</strong><div><p>答案键写 $T(A)=\\begin{pmatrix}17&3\\\\0&0\\end{pmatrix}$，与题面坐标 $(1,2,3,4)$ 不符；按题面计算应为 $\\begin{pmatrix}7&10\\\\0&0\\end{pmatrix}$。若原书坐标顺序或数值不同，以原书为准。</p>\n</div></div></div>\n<p>(4) $M$ 的特征值为 $1,0,0,0$，但 $R(M)=2$，几何重数与代数重数不一致，故不能对角化。</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n<hr>\n<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>迹零空间，维数 3</td>\n</tr>\n<tr>\n<td>2</td>\n<td>求导把 $x^2e^x$ 降次</td>\n</tr>\n<tr>\n<td>3</td>\n<td>生成空间维数</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$AX=0$ 逐行约束</td>\n</tr>\n<tr>\n<td>5</td>\n<td>行最简形找主元列</td>\n</tr>\n<tr>\n<td>6</td>\n<td>合同变换的矩阵</td>\n</tr>\n<tr>\n<td>7</td>\n<td>迹的投影</td>\n</tr>\n<tr>\n<td>8</td>\n<td>左乘矩阵的矩阵表示</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-2\" data-wiki=\"6-2 线性变换及其矩阵表示\">6-2 线性变换及其矩阵表示</a> ｜ <strong>返回</strong>：<span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：习题册-首页\">习题册-首页</span> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
     "excerpt": "info 这份卷子考什么 子空间验证、基与坐标、过渡矩阵、线性变换在基下的矩阵、像与核。 这一章抽象，但套路固定： 先验证封闭，再找基，最后算矩阵 。 --- 一、基本题 1. 迹为零的二阶矩阵空间 以 公式 记主对角线上元素之和等于零的 2 阶实矩阵全体所构成的集合。 1 试验证该集合对于矩阵的加",
     "minutes": 9,
     "tags": [
@@ -9470,10 +10130,9 @@ export const BOOK_SECTIONS = [
     "noteId": "book-5-1",
     "questionIds": [
       "q-0110",
-      "q-0111",
-      "q-0112"
+      "q-0111"
     ],
-    "count": 3
+    "count": 2
   },
   {
     "id": "5-2",
@@ -9482,11 +10141,10 @@ export const BOOK_SECTIONS = [
     "pages": "p57–p58",
     "noteId": "book-5-2",
     "questionIds": [
-      "q-0113",
-      "q-0114",
-      "q-0115"
+      "q-0112",
+      "q-0113"
     ],
-    "count": 3
+    "count": 2
   },
   {
     "id": "5-3",
@@ -9495,11 +10153,11 @@ export const BOOK_SECTIONS = [
     "pages": "p59–p60",
     "noteId": "book-5-3",
     "questionIds": [
+      "q-0114",
+      "q-0115",
       "q-0116",
       "q-0117",
-      "q-0118",
-      "q-0119",
-      "q-0120"
+      "q-0118"
     ],
     "count": 5
   },
@@ -9510,9 +10168,9 @@ export const BOOK_SECTIONS = [
     "pages": "p61–p62",
     "noteId": "book-5-4",
     "questionIds": [
-      "q-0121",
-      "q-0122",
-      "q-0123"
+      "q-0119",
+      "q-0120",
+      "q-0121"
     ],
     "count": 3
   },
@@ -9523,6 +10181,8 @@ export const BOOK_SECTIONS = [
     "pages": "p63–p70",
     "noteId": "book-5-5",
     "questionIds": [
+      "q-0122",
+      "q-0123",
       "q-0124",
       "q-0125",
       "q-0126",
@@ -9533,9 +10193,7 @@ export const BOOK_SECTIONS = [
       "q-0131",
       "q-0132",
       "q-0133",
-      "q-0134",
-      "q-0135",
-      "q-0136"
+      "q-0134"
     ],
     "count": 13
   },
@@ -9546,9 +10204,9 @@ export const BOOK_SECTIONS = [
     "pages": "p71–p73",
     "noteId": "book-6-1",
     "questionIds": [
-      "q-0137",
-      "q-0138",
-      "q-0139"
+      "q-0135",
+      "q-0136",
+      "q-0137"
     ],
     "count": 3
   },
@@ -9559,8 +10217,8 @@ export const BOOK_SECTIONS = [
     "pages": "p75–p76",
     "noteId": "book-6-2",
     "questionIds": [
-      "q-0140",
-      "q-0141"
+      "q-0138",
+      "q-0139"
     ],
     "count": 2
   },
@@ -9571,14 +10229,14 @@ export const BOOK_SECTIONS = [
     "pages": "p77–p80",
     "noteId": "book-6-3",
     "questionIds": [
+      "q-0140",
+      "q-0141",
       "q-0142",
       "q-0143",
       "q-0144",
       "q-0145",
       "q-0146",
-      "q-0147",
-      "q-0148",
-      "q-0149"
+      "q-0147"
     ],
     "count": 8
   }

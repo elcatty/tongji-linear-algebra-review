@@ -1,5 +1,5 @@
 // 通用学习站应用：哈希路由、章节笔记、题库、模拟卷、公式、资源与本地学习档案。
-import * as DATA from './data.js?v=20261222-3';
+import * as DATA from './data.js?v=20261223-1';
 const { SITE, NAV, CHAPTERS, NOTES, QUESTIONS, EXAMS, FORMULAS, RESOURCES, STUDY_TIPS, BOOK_NOTES = [], BOOK_SECTIONS = [] } = DATA;
 import { Store, streakDays } from './store.js';
 import { icon, esc, toast, copyText, downloadText, ring, emptyState, fmtDate } from './ui.js';
@@ -413,7 +413,7 @@ function renderQuestion(ctx, qid) {
     ${q.options?.length ? `<div class="q-options">${q.options.map((o, i) => `<div class="q-option"><span>${String.fromCharCode(65 + i)}.</span><span>${o}</span></div>`).join('')}</div>` : ''}
     <div class="btn-row" style="margin-top:18px;"><button class="btn btn--accent" type="button" data-show-answer>${icon('eye', 16)} 显示答案与解析</button><button class="btn btn--ghost" type="button" data-quiz-right="${esc(q.id)}">${icon('checkCircle', 16)} 我会了</button><button class="btn btn--ghost" type="button" data-quiz-wrong="${esc(q.id)}">${icon('alert', 16)} 还要练</button><button class="btn btn--ghost" type="button" data-toggle-bookmark="${esc(q.id)}">${icon('bookmark', 16)} ${bm ? '已收藏' : '收藏'}</button></div>
     <div class="answer-panel" id="answerPanel" hidden>
-      <div class="callout callout--green" style="margin-top:18px;">${icon('checkCircle', 17)}<div><strong>答案</strong><div class="md-body">${q.answer || ''}</div></div></div>
+      <div class="callout callout--green" style="margin-top:18px;">${icon('checkCircle', 17)}<div><strong>${q.type === 'proof' ? '证明' : '答案'}</strong><div class="md-body">${q.answer || ''}</div></div></div>
       ${q.explanation ? `<div class="callout" style="margin-top:12px;">${icon('lightbulb', 17)}<div><strong>解析</strong><div class="md-body">${q.explanation}</div></div></div>` : ''}
     </div>
     ${q.source ? `<p class="small muted" style="margin-top:16px;">来源：${esc(q.source)}</p>` : ''}
@@ -469,7 +469,7 @@ function renderExam(ctx, examId) {
       <div class="row row--between"><div class="card__label">第 ${i + 1} 题 · ${esc(typeLabel(q.type))}</div><div class="small muted">${esc(q.source || '')}</div></div>
       <div class="md-body" style="margin-top:8px;">${q.question || ''}</div>
       ${q.options?.length ? `<div class="q-options">${q.options.map((o, j) => `<div class="q-option"><span>${String.fromCharCode(65 + j)}.</span><span>${o}</span></div>`).join('')}</div>` : ''}
-      ${ex.submitted ? `<div class="answer-panel"><div class="callout callout--green" style="margin-top:14px;">${icon('checkCircle', 17)}<div><strong>答案</strong><div class="md-body">${q.answer || ''}</div></div></div>${q.explanation ? `<div class="callout" style="margin-top:10px;">${icon('lightbulb', 17)}<div><strong>解析</strong><div class="md-body">${q.explanation}</div></div></div>` : ''}<div class="btn-row" style="margin-top:10px;"><button class="btn btn--ghost btn--sm" type="button" data-exam-grade="${esc(q.id)}" data-ok="1">${icon('check', 14)} 这题会了</button><button class="btn btn--ghost btn--sm" type="button" data-exam-grade="${esc(q.id)}" data-ok="0">${icon('alert', 14)} 加入错题本</button></div></div>` : ''}
+      ${ex.submitted ? `<div class="answer-panel"><div class="callout callout--green" style="margin-top:14px;">${icon('checkCircle', 17)}<div><strong>${q.type === 'proof' ? '证明' : '答案'}</strong><div class="md-body">${q.answer || ''}</div></div></div>${q.explanation ? `<div class="callout" style="margin-top:10px;">${icon('lightbulb', 17)}<div><strong>解析</strong><div class="md-body">${q.explanation}</div></div></div>` : ''}<div class="btn-row" style="margin-top:10px;"><button class="btn btn--ghost btn--sm" type="button" data-exam-grade="${esc(q.id)}" data-ok="1">${icon('check', 14)} 这题会了</button><button class="btn btn--ghost btn--sm" type="button" data-exam-grade="${esc(q.id)}" data-ok="0">${icon('alert', 14)} 加入错题本</button></div></div>` : ''}
     </article>`).join('')}
     <div class="btn-row" style="margin-top:18px;">${!ex.submitted ? `<button class="btn btn--accent btn--lg" type="button" data-exam-submit>${icon('flag', 17)} 交卷并查看答案</button>` : `<a class="btn btn--soft btn--lg" href="#/exams">返回模拟卷列表</a><a class="btn btn--ghost btn--lg" href="#/workspace">查看学习档案</a>`}</div>
   </div>` : ''}`;
