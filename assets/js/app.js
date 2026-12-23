@@ -578,8 +578,9 @@ function renderWorkspace() {
 function bookQuestionRow(q, i) {
   const st = Store.get();
   const wrong = Boolean(st.wrong[q.id]);
+  const ref = (q.bookRef || `第 ${i + 1} 题`).replace(/^\d-\d\s*·\s*/, '');
   return `<article class="res-card book-q-card">
-    <div class="res-card__top"><div class="res-card__badges"><span class="badge badge--soft">第 ${i + 1} 题</span><span class="badge badge--soft">${esc(typeLabel(q.type))}</span>${wrong ? '<span class="badge badge--soft" style="color:var(--red);">错题</span>' : ''}</div></div>
+    <div class="res-card__top"><div class="res-card__badges"><span class="badge badge--soft">${esc(ref)}</span><span class="badge badge--soft">${esc(typeLabel(q.type))}</span>${wrong ? '<span class="badge badge--soft" style="color:var(--red);">错题</span>' : ''}</div></div>
     <h3><a href="#/quiz/q/${esc(q.id)}">${esc(q.title || q.id)}</a></h3>
     <p class="res-card__why">${esc(questionExcerpt(q))}</p>
     <div class="res-card__foot"><a class="res-card__link" href="#/quiz/q/${esc(q.id)}">查看题目与解析 ${icon('arrowRight', 14)}</a><span class="small muted">${esc(questionStatus(q))}</span></div>
