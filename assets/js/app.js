@@ -1,5 +1,5 @@
 // 通用学习站应用：哈希路由、章节笔记、题库、模拟卷、公式、资源与本地学习档案。
-import * as DATA from './data.js?v=20261223-6';
+import * as DATA from './data.js?v=20261223-7';
 const { SITE, NAV, CHAPTERS, NOTES, QUESTIONS, EXAMS, FORMULAS, RESOURCES, STUDY_TIPS, BOOK_NOTES = [], BOOK_SECTIONS = [] } = DATA;
 import { Store, streakDays } from './store.js';
 import { icon, esc, toast, copyText, downloadText, ring, emptyState, fmtDate } from './ui.js';
