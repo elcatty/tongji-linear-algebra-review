@@ -2116,7 +2116,9 @@ export const NOTES = [
     ],
     "bookSection": "1-1",
     "shortTitle": "1-1 行列式的定义",
-    "pages": "p1–p2"
+    "pages": "p1–p2",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p><strong>4 阶及 4 阶以上行列式可否用对角线法则？为什么？</strong></p>\n<p><strong>答</strong>：不可以。$n$ 阶行列式共有 $n!$ 项，而对角线法则只能画出 $2n$ 项：4 阶有 $4!=24$ 项，对角线只给出 $8$ 项，漏掉 $16$ 项；阶数越高漏得越多。对角线法则只是 $n=2,3$ 时定义式恰好能排成对角线形状的巧合。→ <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>题型</th>\n<th>方法</th>\n<th>链接</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>二、三阶计算</td>\n<td>对角线法则</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></td>\n</tr>\n<tr>\n<td>逆序数</td>\n<td>逐个数「后面比它小的」</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></td>\n</tr>\n<tr>\n<td>一般项/符号</td>\n<td>列排列的逆序数</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></td>\n</tr>\n<tr>\n<td>三角、副对角</td>\n<td>直接读对角线，注意副对角符号</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-1-2",
@@ -2147,7 +2149,9 @@ export const NOTES = [
     ],
     "bookSection": "1-2",
     "shortTitle": "1-2 行列式的性质",
-    "pages": "p3–p4"
+    "pages": "p3–p4",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>设 $n$ 阶行列式 $D=\\det(a_{ij})$，</p>\n<p>$$\nD_1=\\begin{vmatrix}\na_{n1}&\\cdots&a_{nn}\\\\\n\\vdots&&\\vdots\\\\\na_{11}&\\cdots&a_{1n}\n\\end{vmatrix},\\quad\nD_2=\\begin{vmatrix}\na_{1n}&\\cdots&a_{11}\\\\\n\\vdots&&\\vdots\\\\\na_{nn}&\\cdots&a_{n1}\n\\end{vmatrix},\\quad\nD_3=\\begin{vmatrix}\na_{nn}&\\cdots&a_{n1}\\\\\n\\vdots&&\\vdots\\\\\na_{1n}&\\cdots&a_{11}\n\\end{vmatrix}.\n$$</p>\n<p>问 $D$ 与 $D_1,D_2,D_3$ 之间的关系如何？</p>\n<p><strong>答</strong>：把行序完全颠倒需要 $\\frac{n(n-1)}{2}$ 次相邻对换，记 $s=(-1)^{\\frac{n(n-1)}{2}}$。则</p>\n<ul>\n<li>$D_1=sD$（只颠倒行序）；</li>\n<li>$D_2=sD$（只颠倒列序）；</li>\n<li>$D_3=s^2D=D$（行列都颠倒）。</li>\n</ul>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（对换变号）</p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>看到什么</th>\n<th>用哪条</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>整行有公因子</td>\n<td>提一次；整矩阵提 $k$ 是 $k^n$</td>\n</tr>\n<tr>\n<td>某行是两项和</td>\n<td>拆成两个行列式</td>\n</tr>\n<tr>\n<td>想造零</td>\n<td>倍加，值不变</td>\n</tr>\n<tr>\n<td>两行相同/成比例</td>\n<td>直接判 0</td>\n</tr>\n<tr>\n<td>行序、列序颠倒</td>\n<td>数对换次数，定符号</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-1\" data-wiki=\"1-1 行列式的定义\">1-1 行列式的定义</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-3\" data-wiki=\"1-3 行列式的计算\">1-3 行列式的计算</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-1-3",
@@ -2179,7 +2183,9 @@ export const NOTES = [
     ],
     "bookSection": "1-3",
     "shortTitle": "1-3 行列式的计算",
-    "pages": "p5–p8"
+    "pages": "p5–p8",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>题型</th>\n<th>第一反应</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>求 $A_{i1}$ 的组合</td>\n<td>把第 $i$ 行换成系数，造新行列式</td>\n</tr>\n<tr>\n<td>各行和相等</td>\n<td>全加到第 1 列，提公因子</td>\n</tr>\n<tr>\n<td>形如 $1,x,x^2,\\dots$</td>\n<td>范德蒙德</td>\n</tr>\n<tr>\n<td>三对角</td>\n<td>按第一行展开得递推</td>\n</tr>\n<tr>\n<td>每行是同一个低次多项式</td>\n<td>列线性相关，行列式为 0</td>\n</tr>\n<tr>\n<td>只有对角与两角非零</td>\n<td>展开，注意副对角符号</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-2\" data-wiki=\"1-2 行列式的性质\">1-2 行列式的性质</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-4\" data-wiki=\"1-4 行列式测验卷\">1-4 行列式测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-1-4",
@@ -2214,7 +2220,9 @@ export const NOTES = [
     ],
     "bookSection": "1-4",
     "shortTitle": "1-4 行列式测验卷",
-    "pages": "p9–p12"
+    "pages": "p9–p12",
+    "summaryHtml": "<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心手法</th>\n<th>一句话提醒</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>定义式找唯一非零项</td>\n<td>循环移位的符号是 $(-1)^{n-1}$</td>\n</tr>\n<tr>\n<td>2</td>\n<td>副对角线</td>\n<td>符号 $(-1)^{n(n-1)/2}$</td>\n</tr>\n<tr>\n<td>3</td>\n<td>代数余子式之和</td>\n<td>换成全 1 行，看是否两行相同</td>\n</tr>\n<tr>\n<td>4(1)</td>\n<td>列差、行差</td>\n<td>化成单位下三角</td>\n</tr>\n<tr>\n<td>4(2)</td>\n<td>行列式引理</td>\n<td>先提 $b_i$，再 $1+v^Tu$</td>\n</tr>\n<tr>\n<td>4(3)</td>\n<td>退化范德蒙德</td>\n<td>$(a-b)^3$</td>\n</tr>\n<tr>\n<td>4(4)</td>\n<td>范德蒙德升阶</td>\n<td>多一个 $(a+b+c+d)$</td>\n</tr>\n<tr>\n<td>4(5)</td>\n<td>副对角分块</td>\n<td>每块 $2\\times2$，符号为 $+1$</td>\n</tr>\n<tr>\n<td>5</td>\n<td>根 + 比较首项系数</td>\n<td>$K$ 是 $\\lambda$ 的范德蒙德</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-3\" data-wiki=\"1-3 行列式的计算\">1-3 行列式的计算</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-1\" data-wiki=\"2-1 矩阵的基本运算\">2-1 矩阵的基本运算</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-2-1",
@@ -2248,7 +2256,9 @@ export const NOTES = [
     ],
     "bookSection": "2-1",
     "shortTitle": "2-1 矩阵的基本运算",
-    "pages": "p13–p14"
+    "pages": "p13–p14",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>矩阵 $\\begin{pmatrix}\\cos\\varphi&-\\sin\\varphi\\\\\\sin\\varphi&\\cos\\varphi\\end{pmatrix}$ 对应的线性变换</p>\n<p>$$\n\\begin{cases}\nx_1=x\\cos\\varphi-y\\sin\\varphi,\\\\\ny_1=x\\sin\\varphi+y\\cos\\varphi\n\\end{cases}\n$$</p>\n<p>有什么几何意义？</p>\n<p><strong>答</strong>：这是把平面向量<strong>绕原点逆时针旋转角 $\\varphi$</strong> 的旋转变换；它保持长度和夹角不变，行列式为 $\\cos^2\\varphi+\\sin^2\\varphi=1$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>运算</th>\n<th>合法条件</th>\n<th>结果型</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$A+B$</td>\n<td>同型</td>\n<td>同型</td>\n</tr>\n<tr>\n<td>$kA$</td>\n<td>任意</td>\n<td>同型</td>\n</tr>\n<tr>\n<td>$AB$</td>\n<td>$A$ 的列数 $=$ $B$ 的行数</td>\n<td>$m\\times s$</td>\n</tr>\n<tr>\n<td>$AB$ 与 $BA$</td>\n<td>同型时才可能比较</td>\n<td>一般不相等</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-2-2",
@@ -2285,7 +2295,9 @@ export const NOTES = [
     ],
     "bookSection": "2-2",
     "shortTitle": "2-2 矩阵的乘法与转置",
-    "pages": "p15–p16"
+    "pages": "p15–p16",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>由上一题你可以总结出哪些常用的计算 $A^k$ 的方法？</p>\n<p><strong>答</strong>：</p>\n<ol>\n<li><strong>拆成 $A=\\lambda E+N$</strong>，用二项式定理（$N$ 幂零）；</li>\n<li><strong>找规律</strong>：算 $A^2,A^3$，猜 $A^k$ 再归纳；</li>\n<li><strong>秩一矩阵</strong>：$A=\\alpha\\beta^T$，则 $A^k=(\\beta^T\\alpha)^{k-1}A$；</li>\n<li><strong>对角化</strong>：$A=P\\Lambda P^{-1}$，则 $A^k=P\\Lambda^kP^{-1}$（见 <a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>）；</li>\n<li><strong>最小多项式/递推</strong>：由 $A^2=pA+qE$ 降阶。</li>\n</ol>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>易错点</th>\n<th>正确写法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$(AB)^T=A^TB^T$</td>\n<td>$(AB)^T=B^TA^T$</td>\n</tr>\n<tr>\n<td>$(A+B)^2=A^2+2AB+B^2$</td>\n<td>中间是 $AB+BA$</td>\n</tr>\n<tr>\n<td>$AB=O\\Rightarrow A=O$ 或 $B=O$</td>\n<td>有非零零因子</td>\n</tr>\n<tr>\n<td>$AB=BA$</td>\n<td>一般不成立</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-1\" data-wiki=\"2-1 矩阵的基本运算\">2-1 矩阵的基本运算</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-3\" data-wiki=\"2-3 矩阵的可逆性\">2-3 矩阵的可逆性</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-2-3",
@@ -2324,7 +2336,9 @@ export const NOTES = [
     ],
     "bookSection": "2-3",
     "shortTitle": "2-3 矩阵的可逆性",
-    "pages": "p17–p20"
+    "pages": "p17–p20",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>方阵 $A$ 的可逆性及逆阵与非零数 $a$ 的倒数之间有何异同？（从定义、判定及性质等方面进行比较）</p>\n<p><strong>答</strong>：</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>数 $a\\ne0$</th>\n<th>矩阵 $A$</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>定义</td>\n<td>$a\\cdot\\frac1a=1$</td>\n<td>$AB=BA=E$</td>\n</tr>\n<tr>\n<td>判定</td>\n<td>$a\\ne0$</td>\n<td>$\\lvert A\\rvert\\ne0$（$R(A)=n$）</td>\n</tr>\n<tr>\n<td>唯一性</td>\n<td>倒数唯一</td>\n<td>逆矩阵唯一</td>\n</tr>\n<tr>\n<td>运算</td>\n<td>$(ab)^{-1}=a^{-1}b^{-1}$</td>\n<td>$(AB)^{-1}=B^{-1}A^{-1}$（<strong>反序</strong>）</td>\n</tr>\n<tr>\n<td>加法</td>\n<td>无「和的倒数」公式</td>\n<td>$(A+B)^{-1}\\ne A^{-1}+B^{-1}$</td>\n</tr>\n<tr>\n<td>特殊情况</td>\n<td>不存在 $a=0$ 的倒数</td>\n<td>不可逆矩阵即「矩阵里的 0」</td>\n</tr>\n</tbody></table>\n<p>→ <a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>题型</th>\n<th>第一步</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>证明可逆</td>\n<td>凑 $AB=E$，或证 $\\lvert A\\rvert\\ne0$</td>\n</tr>\n<tr>\n<td>求逆</td>\n<td>二阶公式 / $(A\\mid E)$ 行变换 / $A^*/\\lvert A\\rvert$</td>\n</tr>\n<tr>\n<td>矩阵方程</td>\n<td>移项成 $AX=B$，再左乘 $A^{-1}$</td>\n</tr>\n<tr>\n<td>含 $A^*$</td>\n<td>先换成 $|A|A^{-1}$ 或取行列式</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-2\" data-wiki=\"2-2 矩阵的乘法与转置\">2-2 矩阵的乘法与转置</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-4\" data-wiki=\"2-4 矩阵的分块表示\">2-4 矩阵的分块表示</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-2-4",
@@ -2357,7 +2371,9 @@ export const NOTES = [
     ],
     "bookSection": "2-4",
     "shortTitle": "2-4 矩阵的分块表示",
-    "pages": "p21–p22"
+    "pages": "p21–p22",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>设 $A_i$ 是 $n_i$ 阶方阵（$i=1,\\cdots,t$），试讨论</p>\n<p>$$\nA=\\begin{pmatrix}\n&&&A_1\\\\\n&&\\cdot&\\\\\n&A_t&&\n\\end{pmatrix}\n$$</p>\n<p>的可逆性；在 $A$ 可逆时，其逆阵是何形式？</p>\n<p><strong>答</strong>：$A$ 是<strong>副对角分块矩阵</strong>。按分块行列式，</p>\n<p>$$\n|A|=(-1)^{\\sigma}|A_1|\\cdots|A_t|,\n$$</p>\n<p>其中 $\\sigma$ 由块的位置决定（把副对角块换到对角所需的对换次数）。因此</p>\n<p>$$\nA\\text{ 可逆}\\iff |A_i|\\ne0\\ (i=1,\\dots,t).\n$$</p>\n<p>可逆时，逆矩阵仍是副对角分块，块取逆并按相反顺序排列：</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}\n&&&A_t^{-1}\\\\\n&&\\cdot&\\\\\n&A_1^{-1}&&\n\\end{pmatrix}.\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（副对角分块）</p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>分块形状</th>\n<th>行列式</th>\n<th>逆</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>对角 $\\operatorname{diag}(A_i)$</td>\n<td>$\\prod\\lvert A_i\\rvert$</td>\n<td>$\\operatorname{diag}(A_i^{-1})$</td>\n</tr>\n<tr>\n<td>副对角</td>\n<td>$(-1)^\\sigma\\prod\\lvert A_i\\rvert$</td>\n<td>副对角，块逆反序</td>\n</tr>\n<tr>\n<td>上/下三角分块</td>\n<td>对角块行列式之积</td>\n<td>逐块回代</td>\n</tr>\n<tr>\n<td>$\\begin{pmatrix}O&A\\\\B&O\\end{pmatrix}$</td>\n<td>$(-1)^{n^2}\\lvert A\\rvert\\lvert B\\rvert$</td>\n<td>$\\begin{pmatrix}O&B^{-1}\\\\A^{-1}&O\\end{pmatrix}$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-3\" data-wiki=\"2-3 矩阵的可逆性\">2-3 矩阵的可逆性</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-5\" data-wiki=\"2-5 矩阵及其运算测验卷\">2-5 矩阵及其运算测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-2-5",
@@ -2394,7 +2410,9 @@ export const NOTES = [
     ],
     "bookSection": "2-5",
     "shortTitle": "2-5 矩阵及其运算测验卷",
-    "pages": "p23–p26"
+    "pages": "p23–p26",
+    "summaryHtml": "<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心手法</th>\n<th>陷阱</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>秩一矩阵平方</td>\n<td>$(\\alpha^T\\alpha)^2=\\alpha^T\\alpha\\cdot\\alpha^T\\alpha$ 要算成 $\\frac12\\alpha^T\\alpha$</td>\n</tr>\n<tr>\n<td>2</td>\n<td>$AA^T=\\lvert A\\rvert E$</td>\n<td>先排除 $\\lvert A\\rvert=0$</td>\n</tr>\n<tr>\n<td>3</td>\n<td>提取公因式 $(E-A)$</td>\n<td>只能推出 $E-A$ 可逆</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$B=AM$</td>\n<td>$M$ 是范德蒙德</td>\n</tr>\n<tr>\n<td>5</td>\n<td>周期 $A^4=E$</td>\n<td>$2008$ 被 4 整除</td>\n</tr>\n<tr>\n<td>6</td>\n<td>$A^*=4A^{-1}$</td>\n<td>先化掉 $A^*$</td>\n</tr>\n<tr>\n<td>7</td>\n<td>$B^*=\\lvert B\\rvert B^{-1}$</td>\n<td>分块求逆</td>\n</tr>\n<tr>\n<td>8</td>\n<td>$AA^*=\\lvert A\\rvert E$</td>\n<td>反证</td>\n</tr>\n<tr>\n<td>9</td>\n<td>分块乘法</td>\n<td>左下块用 $A^*A=\\lvert A\\rvert E$</td>\n</tr>\n<tr>\n<td>10</td>\n<td>$A^*=-A^T$ + 展开</td>\n<td>先证 $\\lvert A\\rvert<0$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-4\" data-wiki=\"2-4 矩阵的分块表示\">2-4 矩阵的分块表示</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-1\" data-wiki=\"3-1 矩阵的初等变换\">3-1 矩阵的初等变换</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-3-1",
@@ -2426,7 +2444,9 @@ export const NOTES = [
     ],
     "bookSection": "3-1",
     "shortTitle": "3-1 矩阵的初等变换",
-    "pages": "p27–p28"
+    "pages": "p27–p28",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>目标</th>\n<th>操作</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>化行最简形</td>\n<td>自上而下选主元，再自下而上回代消元</td>\n</tr>\n<tr>\n<td>求 $P$ 使 $PA=$ 最简形</td>\n<td>对 $(A\\mid E)$ 同步行变换</td>\n</tr>\n<tr>\n<td>求 $A^{-1}$</td>\n<td>对 $(A\\mid E)$ 行变换</td>\n</tr>\n<tr>\n<td>解 $AX=B$</td>\n<td>对 $(A\\mid B)$ 行变换，或 $X=A^{-1}B$</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-3-2",
@@ -2458,7 +2478,9 @@ export const NOTES = [
     ],
     "bookSection": "3-2",
     "shortTitle": "3-2 矩阵的秩",
-    "pages": "p29–p30"
+    "pages": "p29–p30",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>结论</th>\n<th>用法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$R(PAQ)=R(A)$（$P,Q$ 可逆）</td>\n<td>初等变换求秩</td>\n</tr>\n<tr>\n<td>$R(AB)\\le\\min\\{R(A),R(B)\\}$</td>\n<td>判断乘积秩的上界</td>\n</tr>\n<tr>\n<td>$AB=O\\Rightarrow R(A)+R(B)\\le n$</td>\n<td>证明秩和的上界</td>\n</tr>\n<tr>\n<td>$R(A+B)\\le R(A)+R(B)$</td>\n<td>证明秩和的下界（配合 $A+B=E$）</td>\n</tr>\n<tr>\n<td>最高阶非零子式</td>\n<td>求秩、证明秩</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-1\" data-wiki=\"3-1 矩阵的初等变换\">3-1 矩阵的初等变换</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-3\" data-wiki=\"3-3 线性方程组的求解\">3-3 线性方程组的求解</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-019\" data-wiki=\"第3章 矩阵的初等变换与线性方程组\">第3章 矩阵的初等变换与线性方程组</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-3-3",
@@ -2489,7 +2511,9 @@ export const NOTES = [
     ],
     "bookSection": "3-3",
     "shortTitle": "3-3 线性方程组的求解",
-    "pages": "p31–p32"
+    "pages": "p31–p32",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>秩的关系</th>\n<th>解的情况</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$R(A)<R(A,b)$</td>\n<td>无解</td>\n</tr>\n<tr>\n<td>$R(A)=R(A,b)=n$</td>\n<td>唯一解</td>\n</tr>\n<tr>\n<td>$R(A)=R(A,b)<n$</td>\n<td>无穷多解，自由变量 $n-R(A)$ 个</td>\n</tr>\n<tr>\n<td>齐次 $R(A)=n$</td>\n<td>只有零解</td>\n</tr>\n<tr>\n<td>齐次 $R(A)<n$</td>\n<td>有非零解，基础解系 $n-R(A)$ 个</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-2\" data-wiki=\"3-2 矩阵的秩\">3-2 矩阵的秩</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-4\" data-wiki=\"3-4 初等变换与方程组测验卷\">3-4 初等变换与方程组测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-019\" data-wiki=\"第3章 矩阵的初等变换与线性方程组\">第3章 矩阵的初等变换与线性方程组</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-3-4",
@@ -2528,7 +2552,9 @@ export const NOTES = [
     ],
     "bookSection": "3-4",
     "shortTitle": "3-4 初等变换与方程组测验卷",
-    "pages": "p33–p38"
+    "pages": "p33–p38",
+    "summaryHtml": "<h2>五、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>左行右列，注意顺序</td>\n</tr>\n<tr>\n<td>2</td>\n<td>分块矩阵是 $(n+1)$ 阶，秩不够</td>\n</tr>\n<tr>\n<td>3</td>\n<td>$R(AB)\\le n$，$m>n$ 则降秩</td>\n</tr>\n<tr>\n<td>4</td>\n<td>可逆不改变秩</td>\n</tr>\n<tr>\n<td>5</td>\n<td>初等矩阵可逆且逆仍初等</td>\n</tr>\n<tr>\n<td>6</td>\n<td>$(A+E)(A-3E)=O$ + 差为 $4E$</td>\n</tr>\n<tr>\n<td>7</td>\n<td>行最简形写通解</td>\n</tr>\n<tr>\n<td>8</td>\n<td>$X=BA^{-1}$</td>\n</tr>\n<tr>\n<td>9</td>\n<td>先算 $|A|=(1-\\lambda)(10-\\lambda)$</td>\n</tr>\n<tr>\n<td>10</td>\n<td>$a=1$ 无解，$a=-2$ 无穷多</td>\n</tr>\n<tr>\n<td>11</td>\n<td>$P^{-1}(A_1B_1)Q^{-1}$</td>\n</tr>\n<tr>\n<td>12</td>\n<td>秩一 = 外积</td>\n</tr>\n<tr>\n<td>13</td>\n<td>$R(AX)\\le R(A)$</td>\n</tr>\n<tr>\n<td>14</td>\n<td>解空间维数之和 $>n$</td>\n</tr>\n<tr>\n<td>15</td>\n<td>原题条件不足，需 $s>n$</td>\n</tr>\n<tr>\n<td>16</td>\n<td>自由变量回代</td>\n</tr>\n<tr>\n<td>17</td>\n<td>$AA^*=\\lvert A\\rvert E$ 夹逼</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-3\" data-wiki=\"3-3 线性方程组的求解\">3-3 线性方程组的求解</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-1\" data-wiki=\"4-1 向量的线性组合与线性表示\">4-1 向量的线性组合与线性表示</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-019\" data-wiki=\"第3章 矩阵的初等变换与线性方程组\">第3章 矩阵的初等变换与线性方程组</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-4-1",
@@ -2561,7 +2587,9 @@ export const NOTES = [
     ],
     "bookSection": "4-1",
     "shortTitle": "4-1 向量的线性组合与线性表示",
-    "pages": "p39–p40"
+    "pages": "p39–p40",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>如何从线性方程组的角度来看待「向量组 $B:\\beta_1,\\cdots,\\beta_s$ 可由向量组 $A:\\alpha_1,\\cdots,\\alpha_n$ 线性表示」？</p>\n<p><strong>答</strong>：把 $A$ 的向量作列组成矩阵 $A$，把每个 $\\beta_j$ 作列。$\\beta_j$ 可由 $A$ 表示 $\\iff$ 方程组 $Ax=\\beta_j$ 有解。于是「$B$ 可由 $A$ 表示」$\\iff$ 矩阵方程 $AX=B$ 有解 $\\iff R(A)=R(A,B)$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-012\" data-wiki=\"矩阵方程\">矩阵方程</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>说法</th>\n<th>等价条件</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$\\beta$ 可由 $A$ 表示</td>\n<td>$R(A)=R(A,\\beta)$</td>\n</tr>\n<tr>\n<td>表示唯一</td>\n<td>$R(A)=R(A,\\beta)=n$（$A$ 的列数）</td>\n</tr>\n<tr>\n<td>表示不唯一</td>\n<td>$R(A)=R(A,\\beta)<n$</td>\n</tr>\n<tr>\n<td>$B$ 可由 $A$ 表示</td>\n<td>$R(A)=R(A,B)$，即 $R(B)\\le R(A)$</td>\n</tr>\n<tr>\n<td>$A$ 与 $B$ 等价</td>\n<td>$R(A)=R(B)=R(A,B)$</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-4-2",
@@ -2595,7 +2623,9 @@ export const NOTES = [
     ],
     "bookSection": "4-2",
     "shortTitle": "4-2 向量的线性相关性",
-    "pages": "p41–p42"
+    "pages": "p41–p42",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>判定对象</th>\n<th>方法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$n$ 个 $n$ 维向量</td>\n<td>行列式是否为 0</td>\n</tr>\n<tr>\n<td>个数 $>$ 维数</td>\n<td>必相关</td>\n</tr>\n<tr>\n<td>含参数</td>\n<td>算行列式，解方程</td>\n</tr>\n<tr>\n<td>抽象向量组</td>\n<td>设组合为 0，用已知无关性推系数为 0</td>\n</tr>\n<tr>\n<td>部分和</td>\n<td>乘一个可逆三角矩阵</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-1\" data-wiki=\"4-1 向量的线性组合与线性表示\">4-1 向量的线性组合与线性表示</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-3\" data-wiki=\"4-3 向量组的秩\">4-3 向量组的秩</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-4-3",
@@ -2629,7 +2659,9 @@ export const NOTES = [
     ],
     "bookSection": "4-3",
     "shortTitle": "4-3 向量组的秩",
-    "pages": "p43–p44"
+    "pages": "p43–p44",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>全体 $n$ 维向量所构成的向量组记为 $\\mathbb R^n$，求 $\\mathbb R^n$ 的一个最大线性无关组及 $\\mathbb R^n$ 的秩。</p>\n<p><strong>答</strong>：取标准单位向量</p>\n<p>$$\ne_1=(1,0,\\dots,0)^T,\\ \\dots,\\ e_n=(0,\\dots,0,1)^T.\n$$</p>\n<p>它们线性无关，且任意 $n$ 维向量 $x=(x_1,\\dots,x_n)^T=x_1e_1+\\cdots+x_ne_n$ 都可由它们表示，故 $\\{e_1,\\dots,e_n\\}$ 是一个最大无关组，$\\mathbb R^n$ 的秩为 $n$（即维数）。→ <a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>目标</th>\n<th>操作</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>求向量组的秩</td>\n<td>以向量为列作矩阵，行变换数非零行</td>\n</tr>\n<tr>\n<td>找最大无关组</td>\n<td>主元所在的列</td>\n</tr>\n<tr>\n<td>表示其余向量</td>\n<td>行最简形中主元列之外的分量就是系数</td>\n</tr>\n<tr>\n<td>含参数</td>\n<td>先让秩「掉下来」，再回代验证</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-2\" data-wiki=\"4-2 向量的线性相关性\">4-2 向量的线性相关性</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-4\" data-wiki=\"4-4 向量空间与线性方程组解的结构\">4-4 向量空间与线性方程组解的结构</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-4-4",
@@ -2663,7 +2695,9 @@ export const NOTES = [
     ],
     "bookSection": "4-4",
     "shortTitle": "4-4 向量空间与线性方程组解的结构",
-    "pages": "p45–p48"
+    "pages": "p45–p48",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>设 $n$ 元非齐次线性方程组 $Ax=b$ 的全体解所构成的解集为 $S$，问向量组 $S$ 的秩是多少？</p>\n<p><strong>答</strong>：$S$ 不是向量空间，但 $S=\\eta^*+N(A)$。其中 $N(A)$ 的维数为 $n-R(A)$。$S$ 中线性无关向量的最大个数为 $n-R(A)+1$（特解加上基础解系），故「解集的秩」为 $n-R(A)+1$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>对象</th>\n<th>维数/结构</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$Ax=0$ 的解空间</td>\n<td>$n-R(A)$</td>\n</tr>\n<tr>\n<td>$Ax=0$ 的基础解系</td>\n<td>含 $n-R(A)$ 个向量</td>\n</tr>\n<tr>\n<td>$Ax=b$ 的通解</td>\n<td>特解 + 齐次通解</td>\n</tr>\n<tr>\n<td>解集的秩</td>\n<td>$n-R(A)+1$</td>\n</tr>\n<tr>\n<td>过渡矩阵</td>\n<td>$(\\beta)=(\\alpha)P$，$P=A^{-1}B$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-3\" data-wiki=\"4-3 向量组的秩\">4-3 向量组的秩</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-5\" data-wiki=\"4-5 向量组测验卷\">4-5 向量组测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-4-5",
@@ -2701,7 +2735,9 @@ export const NOTES = [
     ],
     "bookSection": "4-5",
     "shortTitle": "4-5 向量组测验卷",
-    "pages": "p49–p54"
+    "pages": "p49–p54",
+    "summaryHtml": "<h2>四、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>$R(AB)\\le R(A)$，$AB=E$ 逼出满行秩</td>\n</tr>\n<tr>\n<td>2</td>\n<td>按 $\\alpha\\pm\\beta$ 重新分组</td>\n</tr>\n<tr>\n<td>3</td>\n<td>表示的秩不等式</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$B$ 的列在 $N(A)$ 中</td>\n</tr>\n<tr>\n<td>5</td>\n<td>特解 + 基础解系</td>\n</tr>\n<tr>\n<td>6</td>\n<td>$n-r=4$ 不是 $r=4$</td>\n</tr>\n<tr>\n<td>7</td>\n<td>秩夹逼 + 反证</td>\n</tr>\n<tr>\n<td>8</td>\n<td>解空间维数 3</td>\n</tr>\n<tr>\n<td>9</td>\n<td>先看 $k-4$ 是否为零</td>\n</tr>\n<tr>\n<td>10</td>\n<td>循环矩阵行列式</td>\n</tr>\n<tr>\n<td>11</td>\n<td>差向量构成 $N(A)$ 的基</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-4\" data-wiki=\"4-4 向量空间与线性方程组解的结构\">4-4 向量空间与线性方程组解的结构</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-1\" data-wiki=\"5-1 向量的内积与正交\">5-1 向量的内积与正交</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-5-1",
@@ -2730,7 +2766,9 @@ export const NOTES = [
     ],
     "bookSection": "5-1",
     "shortTitle": "5-1 向量的内积与正交",
-    "pages": "p55–p56"
+    "pages": "p55–p56",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>用施密特正交化将向量组 $\\alpha_1,\\alpha_2,\\alpha_3$ 标准正交化的过程的几何意义是什么？</p>\n<p><strong>答</strong>：先取 $\\beta_1=\\alpha_1$；再把 $\\alpha_2$ 投影到 $\\beta_1$ 上并减掉，得到与 $\\beta_1$ 垂直的分量；再把 $\\alpha_3$ 投影到 $\\beta_1,\\beta_2$ 张成的平面上并减掉，得到与平面垂直的分量。最后各自单位化。几何上就是<strong>逐次减去已有方向上的投影，只保留新方向</strong>。→ <a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>概念</th>\n<th>公式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>长度</td>\n<td>$\\lVert x\\rVert=\\sqrt{x^Tx}$</td>\n</tr>\n<tr>\n<td>正交</td>\n<td>$x^Ty=0$</td>\n</tr>\n<tr>\n<td>正交矩阵</td>\n<td>$A^TA=E$，$\\lvert A\\rvert=\\pm1$</td>\n</tr>\n<tr>\n<td>正交变换</td>\n<td>保持长度与夹角</td>\n</tr>\n<tr>\n<td>Householder</td>\n<td>$H=E-2xx^T$（$x^Tx=1$）</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-5-2",
@@ -2762,7 +2800,9 @@ export const NOTES = [
     ],
     "bookSection": "5-2",
     "shortTitle": "5-2 矩阵的特征值与特征向量",
-    "pages": "p57–p58"
+    "pages": "p57–p58",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>设 $\\lambda_1\\ne\\lambda_2$ 是 $A$ 的两个不同特征值，$p_1,\\cdots,p_s$ 和 $q_1,\\cdots,q_t$ 分别是 $\\lambda_1$ 与 $\\lambda_2$ 的线性无关的特征向量。问向量组 $p_1,\\cdots,p_s,q_1,\\cdots,q_t$ 的线性相关性如何？</p>\n<p><strong>答</strong>：整体线性无关。因为不同特征值的特征向量组之间不会出现非平凡线性关系；若</p>\n<p>$$\n\\sum k_ip_i+\\sum l_jq_j=0,\n$$</p>\n<p>左乘 $A$ 得 $\\lambda_1\\sum k_ip_i+\\lambda_2\\sum l_jq_j=0$，与原式相减得 $(\\lambda_1-\\lambda_2)\\sum k_ip_i=0$，故 $k_i=0$，同理 $l_j=0$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>结论</th>\n<th>公式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>特征值之和</td>\n<td>$\\operatorname{tr}(A)$</td>\n</tr>\n<tr>\n<td>特征值之积</td>\n<td>$\\lvert A\\rvert$</td>\n</tr>\n<tr>\n<td>$A^*$ 的特征值</td>\n<td>$\\lvert A\\rvert/\\lambda$</td>\n</tr>\n<tr>\n<td>$\\varphi(A)$ 的特征值</td>\n<td>$\\varphi(\\lambda)$</td>\n</tr>\n<tr>\n<td>不同特征值的特征向量</td>\n<td>线性无关</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-1\" data-wiki=\"5-1 向量的内积与正交\">5-1 向量的内积与正交</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-3\" data-wiki=\"5-3 矩阵的相似对角化\">5-3 矩阵的相似对角化</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-5-3",
@@ -2795,7 +2835,9 @@ export const NOTES = [
     ],
     "bookSection": "5-3",
     "shortTitle": "5-3 矩阵的相似对角化",
-    "pages": "p59–p60"
+    "pages": "p59–p60",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>判定</th>\n<th>条件</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>相似的必要条件</td>\n<td>秩、行列式、迹、特征值相同</td>\n</tr>\n<tr>\n<td>可对角化</td>\n<td>$n$ 个线性无关特征向量；每个重根的几何重数 = 代数重数</td>\n</tr>\n<tr>\n<td>实对称</td>\n<td>一定可正交对角化</td>\n</tr>\n<tr>\n<td>求 $A$</td>\n<td>$A=P\\Lambda P^{-1}$</td>\n</tr>\n<tr>\n<td>求 $A^k$</td>\n<td>$A^k=P\\Lambda^kP^{-1}$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-2\" data-wiki=\"5-2 矩阵的特征值与特征向量\">5-2 矩阵的特征值与特征向量</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-4\" data-wiki=\"5-4 二次型及其标准形\">5-4 二次型及其标准形</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-5-4",
@@ -2828,7 +2870,9 @@ export const NOTES = [
     ],
     "bookSection": "5-4",
     "shortTitle": "5-4 二次型及其标准形",
-    "pages": "p61–p62"
+    "pages": "p61–p62",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>二次型 $f=x^TAx$ 在 $\\|x\\|=1$ 时的最大值为矩阵 $A$ 的最大特征值，为什么？</p>\n<p><strong>答</strong>：实对称矩阵 $A$ 可正交对角化 $A=Q\\Lambda Q^T$。令 $y=Q^Tx$，则 $\\|y\\|=\\|x\\|=1$，且</p>\n<p>$$\nf=x^TAx=y^T\\Lambda y=\\sum\\lambda_iy_i^2\n\\le\\lambda_{\\max}\\sum y_i^2=\\lambda_{\\max}.\n$$</p>\n<p>取 $x$ 为 $\\lambda_{\\max}$ 对应的单位特征向量时取等号。→ <a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>目标</th>\n<th>方法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>写二次型矩阵</td>\n<td>对角元照抄，非对角元取一半</td>\n</tr>\n<tr>\n<td>化标准形</td>\n<td>正交变换（特征值）或配方法</td>\n</tr>\n<tr>\n<td>判正定</td>\n<td>顺序主子式 / 特征值 / 正惯性指数</td>\n</tr>\n<tr>\n<td>求最值</td>\n<td>最大（小）特征值</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-3\" data-wiki=\"5-3 矩阵的相似对角化\">5-3 矩阵的相似对角化</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-5\" data-wiki=\"5-5 相似矩阵及二次型测验卷\">5-5 相似矩阵及二次型测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-5-5",
@@ -2865,7 +2909,9 @@ export const NOTES = [
     ],
     "bookSection": "5-5",
     "shortTitle": "5-5 相似矩阵及二次型测验卷",
-    "pages": "p63–p70"
+    "pages": "p63–p70",
+    "summaryHtml": "<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>$\\lvert A+E\\rvert=-\\lvert A+E\\rvert$</td>\n</tr>\n<tr>\n<td>2</td>\n<td>各行和相等 + 零和子空间</td>\n</tr>\n<tr>\n<td>3</td>\n<td>特征值与行列式</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$A^{-1}$ 与 $A$ 同特征向量</td>\n</tr>\n<tr>\n<td>5</td>\n<td>$A=P\\Lambda P^{-1}$，$\\Lambda^2=E$</td>\n</tr>\n<tr>\n<td>6</td>\n<td>行和给 3，零空间给 0</td>\n</tr>\n<tr>\n<td>7</td>\n<td>重根几何重数</td>\n</tr>\n<tr>\n<td>8</td>\n<td>$Ap=\\lambda p$ 逐分量</td>\n</tr>\n<tr>\n<td>9</td>\n<td>$A^*x=\\lambda x\\Rightarrow Ax=x/\\lambda$</td>\n</tr>\n<tr>\n<td>10</td>\n<td>正交变换，系数是特征值</td>\n</tr>\n<tr>\n<td>11</td>\n<td>迹与行列式反求</td>\n</tr>\n<tr>\n<td>12</td>\n<td>二重根 + 可对角化</td>\n</tr>\n<tr>\n<td>13</td>\n<td>特征值 $0,-2$，平移后正定</td>\n</tr>\n<tr>\n<td>14</td>\n<td>秩一矩阵</td>\n</tr>\n<tr>\n<td>15</td>\n<td>$Bx=0$ 的非零解</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-4\" data-wiki=\"5-4 二次型及其标准形\">5-4 二次型及其标准形</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-1\" data-wiki=\"6-1 线性空间\">6-1 线性空间</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-6-1",
@@ -2896,7 +2942,9 @@ export const NOTES = [
     ],
     "bookSection": "6-1",
     "shortTitle": "6-1 线性空间",
-    "pages": "p71–p73"
+    "pages": "p71–p73",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>任何 $n$ 维线性空间均与 $\\mathbb R^n$ 同构，为什么？</p>\n<p><strong>答</strong>：取 $V$ 的一组基 $\\alpha_1,\\dots,\\alpha_n$，每个向量 $x$ 对应其坐标 $(x_1,\\dots,x_n)^T\\in\\mathbb R^n$。这个映射保持加法与数乘（线性），且是一一对应，故是同构。→ <a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>任务</th>\n<th>方法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>判子空间</td>\n<td>非空 + 对加法、数乘封闭</td>\n</tr>\n<tr>\n<td>求基与维数</td>\n<td>找极大无关组</td>\n</tr>\n<tr>\n<td>求坐标</td>\n<td>解线性方程组</td>\n</tr>\n<tr>\n<td>求过渡矩阵</td>\n<td>$P=A^{-1}B$</td>\n</tr>\n<tr>\n<td>坐标变换</td>\n<td>$x=Py$</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-6-2",
@@ -2930,7 +2978,9 @@ export const NOTES = [
     ],
     "bookSection": "6-2",
     "shortTitle": "6-2 线性变换及其矩阵表示",
-    "pages": "p75–p76"
+    "pages": "p75–p76",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>由上一题，你可否看出线性空间 $V_n$ 中的线性变换 $T$ 的像空间与核空间的维数之间有何关系？</p>\n<p><strong>答</strong>：维数定理</p>\n<p>$$\n\\dim\\operatorname{Im}T+\\dim\\ker T=\\dim V_n=n.\n$$</p>\n<p>这是「秩 + 零度 = 维数」的抽象版本。→ <a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>概念</th>\n<th>矩阵表示</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>线性变换</td>\n<td>保持加法与数乘</td>\n</tr>\n<tr>\n<td>在基下的矩阵</td>\n<td>把 $T(\\alpha_j)$ 用基表示，系数作列</td>\n</tr>\n<tr>\n<td>换基</td>\n<td>$B=P^{-1}AP$</td>\n</tr>\n<tr>\n<td>像空间</td>\n<td>列空间，维数 $R(A)$</td>\n</tr>\n<tr>\n<td>核空间</td>\n<td>零空间，维数 $n-R(A)$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-1\" data-wiki=\"6-1 线性空间\">6-1 线性空间</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-3\" data-wiki=\"6-3 线性空间与线性变换测验卷\">6-3 线性空间与线性变换测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-6-3",
@@ -2964,7 +3014,9 @@ export const NOTES = [
     ],
     "bookSection": "6-3",
     "shortTitle": "6-3 线性空间与线性变换测验卷",
-    "pages": "p77–p80"
+    "pages": "p77–p80",
+    "summaryHtml": "<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>迹零空间，维数 3</td>\n</tr>\n<tr>\n<td>2</td>\n<td>求导把 $x^2e^x$ 降次</td>\n</tr>\n<tr>\n<td>3</td>\n<td>生成空间维数</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$AX=0$ 逐行约束</td>\n</tr>\n<tr>\n<td>5</td>\n<td>行最简形找主元列</td>\n</tr>\n<tr>\n<td>6</td>\n<td>合同变换的矩阵</td>\n</tr>\n<tr>\n<td>7</td>\n<td>迹的投影</td>\n</tr>\n<tr>\n<td>8</td>\n<td>左乘矩阵的矩阵表示</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-2\" data-wiki=\"6-2 线性变换及其矩阵表示\">6-2 线性变换及其矩阵表示</a> ｜ <strong>返回</strong>：<span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：习题册-首页\">习题册-首页</span> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
+    "summaryTitle": "整卷复盘"
   }
 ];
 export const QUESTIONS = [
@@ -2975,6 +3027,7 @@ export const QUESTIONS = [
     "bookSection": "1-1",
     "sectionTitle": "1-1 行列式的定义",
     "kind": "exercise",
+    "bookRef": "1-1 · 第1题",
     "order": 1,
     "title": "二阶行列式",
     "type": "calc",
@@ -2996,6 +3049,7 @@ export const QUESTIONS = [
     "bookSection": "1-1",
     "sectionTitle": "1-1 行列式的定义",
     "kind": "exercise",
+    "bookRef": "1-1 · 第2题",
     "order": 2,
     "title": "三阶行列式",
     "type": "calc",
@@ -3017,6 +3071,7 @@ export const QUESTIONS = [
     "bookSection": "1-1",
     "sectionTitle": "1-1 行列式的定义",
     "kind": "exercise",
+    "bookRef": "1-1 · 第3题",
     "order": 3,
     "title": "n 阶行列式",
     "type": "calc",
@@ -3038,6 +3093,7 @@ export const QUESTIONS = [
     "bookSection": "1-1",
     "sectionTitle": "1-1 行列式的定义",
     "kind": "exercise",
+    "bookRef": "1-1 · 第4题",
     "order": 4,
     "title": "下三角行列式",
     "type": "calc",
@@ -3059,6 +3115,7 @@ export const QUESTIONS = [
     "bookSection": "1-1",
     "sectionTitle": "1-1 行列式的定义",
     "kind": "exercise",
+    "bookRef": "1-1 · 第5题",
     "order": 5,
     "title": "副对角线行列式",
     "type": "calc",
@@ -3080,6 +3137,7 @@ export const QUESTIONS = [
     "bookSection": "1-1",
     "sectionTitle": "1-1 行列式的定义",
     "kind": "exercise",
+    "bookRef": "1-1 · 第1题",
     "order": 6,
     "title": "用对角线法则计算三阶行列式",
     "type": "calc",
@@ -3101,15 +3159,16 @@ export const QUESTIONS = [
     "bookSection": "1-1",
     "sectionTitle": "1-1 行列式的定义",
     "kind": "exercise",
+    "bookRef": "1-1 · 第2题",
     "order": 7,
     "title": "求排列的逆序数",
     "type": "fill",
     "answerLabel": "答案",
     "difficulty": 1,
-    "question": "<p>按自然数从小到大的标准次序，求下列各排列的逆序数：</p>\n<p><strong>(1)</strong> $3421$ 的逆序数为 ______</p>\n",
-    "answer": "<p>$5$</p>\n<p><strong>为什么</strong>：$3$ 后面比它小的有 $2,1$（2 个）；$4$ 后面有 $2,1$（2 个）；$2$ 后面有 $1$（1 个）。合计 $2+2+1=5$。</p>\n<p><strong>(2)</strong> $2413$ 的逆序数为 ______</p>\n<p><strong>答案</strong>：$3$</p>\n<p><strong>为什么</strong>：$2>1$；$4>1,4>3$。共 3 个。</p>\n<p><strong>(3)</strong> $1\\,3\\,\\cdots\\,(2n-1)\\,2\\,4\\,\\cdots\\,(2n)$ 的逆序数为 ______</p>\n<p><strong>答案</strong>：$\\dfrac{n(n-1)}{2}$</p>\n<p><strong>为什么</strong>：每个偶数 $2k$ 前面有 $n$ 个奇数，其中比 $2k$ 大的有 $n-k$ 个（$2k+1,\\dots,2n-1$）。故逆序数</p>\n<p>$$\n\\sum_{k=1}^{n}(n-k)=n(n-1)-\\frac{n(n+1)}{2}=\\frac{n(n-1)}{2}.\n$$</p>\n<p>→ <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（逆序数）</p>\n",
+    "question": "<p>按自然数从小到大的标准次序，求下列各排列的逆序数：</p>\n<p><strong>(1)</strong> $3421$ 的逆序数为 ______</p>\n<p><strong>(2)</strong> $2413$ 的逆序数为 ______</p>\n<p><strong>(3)</strong> $1\\,3\\,\\cdots\\,(2n-1)\\,2\\,4\\,\\cdots\\,(2n)$ 的逆序数为 ______</p>\n",
+    "answer": "<p>$5$</p>\n<p><strong>为什么</strong>：$3$ 后面比它小的有 $2,1$（2 个）；$4$ 后面有 $2,1$（2 个）；$2$ 后面有 $1$（1 个）。合计 $2+2+1=5$。\n<strong>答案</strong>：$3$</p>\n<p><strong>为什么</strong>：$2>1$；$4>1,4>3$。共 3 个。\n<strong>答案</strong>：$\\dfrac{n(n-1)}{2}$</p>\n<p><strong>为什么</strong>：每个偶数 $2k$ 前面有 $n$ 个奇数，其中比 $2k$ 大的有 $n-k$ 个（$2k+1,\\dots,2n-1$）。故逆序数</p>\n<p>$$\n\\sum_{k=1}^{n}(n-k)=n(n-1)-\\frac{n(n+1)}{2}=\\frac{n(n-1)}{2}.\n$$</p>\n<p>→ <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a>（逆序数）</p>\n",
     "explanation": "",
-    "excerpt": "按自然数从小到大的标准次序，求下列各排列的逆序数： 1 公式 的逆序数为",
+    "excerpt": "按自然数从小到大的标准次序，求下列各排列的逆序数： 1 公式 的逆序数为 2 公式 的逆序数为 3 公式 的逆序数为",
     "source": "1-1 行列式的定义 · 2. 求排列的逆序数",
     "tags": [
       "习题"
@@ -3122,6 +3181,7 @@ export const QUESTIONS = [
     "bookSection": "1-1",
     "sectionTitle": "1-1 行列式的定义",
     "kind": "exercise",
+    "bookRef": "1-1 · 第3题",
     "order": 8,
     "title": "写出四阶行列式中含 a₁₁a₂₃ 的项",
     "type": "calc",
@@ -3143,6 +3203,7 @@ export const QUESTIONS = [
     "bookSection": "1-2",
     "sectionTitle": "1-2 行列式的性质",
     "kind": "exercise",
+    "bookRef": "1-2 · 第1题",
     "order": 9,
     "title": "D 与 Dᵀ",
     "type": "fill",
@@ -3164,6 +3225,7 @@ export const QUESTIONS = [
     "bookSection": "1-2",
     "sectionTitle": "1-2 行列式的性质",
     "kind": "exercise",
+    "bookRef": "1-2 · 第2题",
     "order": 10,
     "title": "对换两行（列）",
     "type": "fill",
@@ -3185,6 +3247,7 @@ export const QUESTIONS = [
     "bookSection": "1-2",
     "sectionTitle": "1-2 行列式的性质",
     "kind": "exercise",
+    "bookRef": "1-2 · 第3题",
     "order": 11,
     "title": "某行提公因子",
     "type": "calc",
@@ -3206,6 +3269,7 @@ export const QUESTIONS = [
     "bookSection": "1-2",
     "sectionTitle": "1-2 行列式的性质",
     "kind": "exercise",
+    "bookRef": "1-2 · 第4题",
     "order": 12,
     "title": "某行拆成两项",
     "type": "calc",
@@ -3227,6 +3291,7 @@ export const QUESTIONS = [
     "bookSection": "1-2",
     "sectionTitle": "1-2 行列式的性质",
     "kind": "exercise",
+    "bookRef": "1-2 · 第5题",
     "order": 13,
     "title": "倍加不变",
     "type": "calc",
@@ -3248,6 +3313,7 @@ export const QUESTIONS = [
     "bookSection": "1-2",
     "sectionTitle": "1-2 行列式的性质",
     "kind": "exercise",
+    "bookRef": "1-2 · 第6题",
     "order": 14,
     "title": "两行（列）成比例",
     "type": "fill",
@@ -3269,6 +3335,7 @@ export const QUESTIONS = [
     "bookSection": "1-2",
     "sectionTitle": "1-2 行列式的性质",
     "kind": "exercise",
+    "bookRef": "1-2 · 第1题",
     "order": 15,
     "title": "计算下列行列式",
     "type": "calc",
@@ -3290,6 +3357,7 @@ export const QUESTIONS = [
     "bookSection": "1-2",
     "sectionTitle": "1-2 行列式的性质",
     "kind": "exercise",
+    "bookRef": "1-2 · 第2题",
     "order": 16,
     "title": "已知二阶行列式，求另一个",
     "type": "calc",
@@ -3311,6 +3379,7 @@ export const QUESTIONS = [
     "bookSection": "1-3",
     "sectionTitle": "1-3 行列式的计算",
     "kind": "exercise",
+    "bookRef": "1-3 · 第1题",
     "order": 17,
     "title": "余子式与代数余子式",
     "type": "fill",
@@ -3332,6 +3401,7 @@ export const QUESTIONS = [
     "bookSection": "1-3",
     "sectionTitle": "1-3 行列式的计算",
     "kind": "exercise",
+    "bookRef": "1-3 · 第2题",
     "order": 18,
     "title": "按行展开",
     "type": "calc",
@@ -3353,6 +3423,7 @@ export const QUESTIONS = [
     "bookSection": "1-3",
     "sectionTitle": "1-3 行列式的计算",
     "kind": "exercise",
+    "bookRef": "1-3 · 第3题",
     "order": 19,
     "title": "异乘变零",
     "type": "calc",
@@ -3374,6 +3445,7 @@ export const QUESTIONS = [
     "bookSection": "1-3",
     "sectionTitle": "1-3 行列式的计算",
     "kind": "exercise",
+    "bookRef": "1-3 · 第4题",
     "order": 20,
     "title": "范德蒙德行列式",
     "type": "calc",
@@ -3395,6 +3467,7 @@ export const QUESTIONS = [
     "bookSection": "1-3",
     "sectionTitle": "1-3 行列式的计算",
     "kind": "exercise",
+    "bookRef": "1-3 · 第1题",
     "order": 21,
     "title": "用代数余子式表示目标式",
     "type": "calc",
@@ -3416,6 +3489,7 @@ export const QUESTIONS = [
     "bookSection": "1-3",
     "sectionTitle": "1-3 行列式的计算",
     "kind": "exercise",
+    "bookRef": "1-3 · 第2题",
     "order": 22,
     "title": "计算下列行列式",
     "type": "calc",
@@ -3437,6 +3511,7 @@ export const QUESTIONS = [
     "bookSection": "1-4",
     "sectionTitle": "1-4 行列式测验卷",
     "kind": "exercise",
+    "bookRef": "1-4 · 第1题",
     "order": 23,
     "title": "循环移位型",
     "type": "calc",
@@ -3458,6 +3533,7 @@ export const QUESTIONS = [
     "bookSection": "1-4",
     "sectionTitle": "1-4 行列式测验卷",
     "kind": "exercise",
+    "bookRef": "1-4 · 第2题",
     "order": 24,
     "title": "副对角线型",
     "type": "calc",
@@ -3479,6 +3555,7 @@ export const QUESTIONS = [
     "bookSection": "1-4",
     "sectionTitle": "1-4 行列式测验卷",
     "kind": "exercise",
+    "bookRef": "1-4 · 第3题",
     "order": 25,
     "title": "代数余子式之和",
     "type": "fill",
@@ -3500,6 +3577,7 @@ export const QUESTIONS = [
     "bookSection": "1-4",
     "sectionTitle": "1-4 行列式测验卷",
     "kind": "exercise",
+    "bookRef": "1-4 · 第4题",
     "order": 26,
     "title": "计算下列行列式（Dₙ 为 n 阶）",
     "type": "calc",
@@ -3521,6 +3599,7 @@ export const QUESTIONS = [
     "bookSection": "1-4",
     "sectionTitle": "1-4 行列式测验卷",
     "kind": "exercise",
+    "bookRef": "1-4 · 第5题",
     "order": 27,
     "title": "构造多项式",
     "type": "calc",
@@ -3542,6 +3621,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-1",
     "order": 148,
     "title": "1-1（分块对角）",
     "type": "calc",
@@ -3563,6 +3643,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-2",
     "order": 149,
     "title": "1-2（逐行相减造零）",
     "type": "calc",
@@ -3584,6 +3665,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-3",
     "order": 150,
     "title": "1-3（各行元素之和相等）",
     "type": "calc",
@@ -3605,6 +3687,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-4",
     "order": 151,
     "title": "1-4（范德蒙德）",
     "type": "calc",
@@ -3626,6 +3709,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-5",
     "order": 152,
     "title": "1-5（爪型）",
     "type": "calc",
@@ -3647,6 +3731,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-6",
     "order": 153,
     "title": "1-6（三对角递推）",
     "type": "calc",
@@ -3668,6 +3753,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-7",
     "order": 154,
     "title": "1-7（代数余子式之和）",
     "type": "calc",
@@ -3689,6 +3775,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-8",
     "order": 155,
     "title": "1-8（含参数，判定为零）",
     "type": "calc",
@@ -3710,6 +3797,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-9",
     "order": 156,
     "title": "1-9（分块副对角）",
     "type": "calc",
@@ -3731,6 +3819,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-10",
     "order": 157,
     "title": "1-10（克拉默法则）",
     "type": "calc",
@@ -3752,6 +3841,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-11",
     "order": 158,
     "title": "1-11（证明题）",
     "type": "proof",
@@ -3773,6 +3863,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch1",
     "sectionTitle": "第1章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 1-12",
     "order": 159,
     "title": "1-12（a 主对角、b 其余）",
     "type": "calc",
@@ -3794,6 +3885,7 @@ export const QUESTIONS = [
     "bookSection": "2-1",
     "sectionTitle": "2-1 矩阵的基本运算",
     "kind": "exercise",
+    "bookRef": "2-1 · 第1题",
     "order": 28,
     "title": "计算下列乘积",
     "type": "calc",
@@ -3815,6 +3907,7 @@ export const QUESTIONS = [
     "bookSection": "2-1",
     "sectionTitle": "2-1 矩阵的基本运算",
     "kind": "exercise",
+    "bookRef": "2-1 · 第2题",
     "order": 29,
     "title": "用矩阵表示复合线性变换",
     "type": "calc",
@@ -3836,6 +3929,7 @@ export const QUESTIONS = [
     "bookSection": "2-1",
     "sectionTitle": "2-1 矩阵的基本运算",
     "kind": "exercise",
+    "bookRef": "2-1 · 第3题",
     "order": 30,
     "title": "先算 (A+B)(A-B) 与 A²-B²",
     "type": "calc",
@@ -3857,6 +3951,7 @@ export const QUESTIONS = [
     "bookSection": "2-2",
     "sectionTitle": "2-2 矩阵的乘法与转置",
     "kind": "exercise",
+    "bookRef": "2-2 · 第1题",
     "order": 31,
     "title": "乘法公式（一般情形）",
     "type": "calc",
@@ -3878,6 +3973,7 @@ export const QUESTIONS = [
     "bookSection": "2-2",
     "sectionTitle": "2-2 矩阵的乘法与转置",
     "kind": "exercise",
+    "bookRef": "2-2 · 第2题",
     "order": 32,
     "title": "转置运算律",
     "type": "calc",
@@ -3899,6 +3995,7 @@ export const QUESTIONS = [
     "bookSection": "2-2",
     "sectionTitle": "2-2 矩阵的乘法与转置",
     "kind": "exercise",
+    "bookRef": "2-2 · 第3题",
     "order": 33,
     "title": "行列式与转置、数乘、乘法",
     "type": "calc",
@@ -3920,15 +4017,16 @@ export const QUESTIONS = [
     "bookSection": "2-2",
     "sectionTitle": "2-2 矩阵的乘法与转置",
     "kind": "exercise",
+    "bookRef": "2-2 · 第1题",
     "order": 34,
     "title": "判断题",
     "type": "calc",
     "answerLabel": "答案",
     "difficulty": 2,
-    "question": "<p><strong>(1)</strong> 若 $A^2=O$，则 $A=O$。（ ）</p>\n",
-    "answer": "<p>错。反例 $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$，$A^2=O$ 但 $A\\ne O$。</p>\n<p><strong>(2)</strong> 若 $A^2=A$，则 $A=O$ 或 $A=E$。（ ）</p>\n<p><strong>答案</strong>：错。幂等矩阵很多，例如 $A=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$。</p>\n<p><strong>(3)</strong> 若 $AB=O$，则 $BA=O$。（ ）</p>\n<p><strong>答案</strong>：错。例如 $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$，$B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$：$AB=O$，但 $BA=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}\\ne O$。</p>\n<p><strong>(4)</strong> 设 $A$ 是 $n$ 阶方阵，若存在 $n$ 阶非零方阵 $B$，使 $AB=BA=B$，则 $A=E$。（ ）</p>\n<p><strong>答案</strong>：错。条件只说明 $B(A-E)=O$；$B$ 非零但可以不可逆，推不出 $A=E$。</p>\n<p><strong>(5)</strong> 若 $AX=AY$，则 $X=Y$。（ ）</p>\n<p><strong>答案</strong>：错。只有 $A$ 可逆时才能左乘 $A^{-1}$ 消去；否则由 $A(X-Y)=O$ 只能得 $X-Y$ 的列在 $A$ 的零空间里。→ <a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
+    "question": "<p><strong>(1)</strong> 若 $A^2=O$，则 $A=O$。（ ）</p>\n<p><strong>(2)</strong> 若 $A^2=A$，则 $A=O$ 或 $A=E$。（ ）</p>\n<p><strong>(3)</strong> 若 $AB=O$，则 $BA=O$。（ ）</p>\n<p><strong>(4)</strong> 设 $A$ 是 $n$ 阶方阵，若存在 $n$ 阶非零方阵 $B$，使 $AB=BA=B$，则 $A=E$。（ ）</p>\n<p><strong>(5)</strong> 若 $AX=AY$，则 $X=Y$。（ ）</p>\n",
+    "answer": "<p>错。反例 $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$，$A^2=O$ 但 $A\\ne O$。\n<strong>答案</strong>：错。幂等矩阵很多，例如 $A=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$。\n<strong>答案</strong>：错。例如 $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$，$B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$：$AB=O$，但 $BA=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}\\ne O$。\n<strong>答案</strong>：错。条件只说明 $B(A-E)=O$；$B$ 非零但可以不可逆，推不出 $A=E$。\n<strong>答案</strong>：错。只有 $A$ 可逆时才能左乘 $A^{-1}$ 消去；否则由 $A(X-Y)=O$ 只能得 $X-Y$ 的列在 $A$ 的零空间里。→ <a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n",
     "explanation": "",
-    "excerpt": "1 若 公式 ，则 公式 。（ ）",
+    "excerpt": "1 若 公式 ，则 公式 。（ ） 2 若 公式 ，则 公式 或 公式 。（ ） 3 若 公式 ，则 公式 。（ ） 4 设 公式 是 公式 阶方阵，若存在 公式 阶非零方阵 公式 ，使 公式 ，则 ",
     "source": "2-2 矩阵的乘法与转置 · 1. 判断题",
     "tags": [
       "习题"
@@ -3941,6 +4039,7 @@ export const QUESTIONS = [
     "bookSection": "2-2",
     "sectionTitle": "2-2 矩阵的乘法与转置",
     "kind": "exercise",
+    "bookRef": "2-2 · 第2题",
     "order": 35,
     "title": "由 ααᵀ 求 αᵀα",
     "type": "fill",
@@ -3962,6 +4061,7 @@ export const QUESTIONS = [
     "bookSection": "2-2",
     "sectionTitle": "2-2 矩阵的乘法与转置",
     "kind": "exercise",
+    "bookRef": "2-2 · 第3题",
     "order": 36,
     "title": "对称性判断",
     "type": "calc",
@@ -3983,6 +4083,7 @@ export const QUESTIONS = [
     "bookSection": "2-2",
     "sectionTitle": "2-2 矩阵的乘法与转置",
     "kind": "exercise",
+    "bookRef": "2-2 · 第4题",
     "order": 37,
     "title": "求 Aᵏ、Bᵏ、Cᵏ",
     "type": "calc",
@@ -4004,6 +4105,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第1题",
     "order": 38,
     "title": "由多项式方程证明可逆并求逆",
     "type": "proof",
@@ -4025,6 +4127,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第2题",
     "order": 39,
     "title": "解矩阵方程求 B",
     "type": "calc",
@@ -4046,6 +4149,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第3题",
     "order": 40,
     "title": "分析可逆性并求逆",
     "type": "calc",
@@ -4067,6 +4171,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第5题",
     "order": 41,
     "title": "用相似关系求矩阵多项式",
     "type": "calc",
@@ -4088,6 +4193,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第6题",
     "order": 42,
     "title": "伴随矩阵方程",
     "type": "fill",
@@ -4109,6 +4215,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第7题",
     "order": 43,
     "title": "可逆与零因子的选择题",
     "type": "choice",
@@ -4130,6 +4237,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第8题",
     "order": 44,
     "title": "伴随的伴随",
     "type": "fill",
@@ -4151,6 +4259,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第9题",
     "order": 45,
     "title": "对角矩阵的矩阵方程",
     "type": "calc",
@@ -4172,6 +4281,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第10题",
     "order": 46,
     "title": "解矩阵方程",
     "type": "calc",
@@ -4193,6 +4303,7 @@ export const QUESTIONS = [
     "bookSection": "2-3",
     "sectionTitle": "2-3 矩阵的可逆性",
     "kind": "exercise",
+    "bookRef": "2-3 · 第11题",
     "order": 47,
     "title": "齐次方程组有非零解的参数条件",
     "type": "calc",
@@ -4214,6 +4325,7 @@ export const QUESTIONS = [
     "bookSection": "2-4",
     "sectionTitle": "2-4 矩阵的分块表示",
     "kind": "exercise",
+    "bookRef": "2-4 · 第1题",
     "order": 48,
     "title": "分块矩阵的转置",
     "type": "fill",
@@ -4235,6 +4347,7 @@ export const QUESTIONS = [
     "bookSection": "2-4",
     "sectionTitle": "2-4 矩阵的分块表示",
     "kind": "exercise",
+    "bookRef": "2-4 · 第2题",
     "order": 49,
     "title": "分块对角矩阵",
     "type": "fill",
@@ -4256,6 +4369,7 @@ export const QUESTIONS = [
     "bookSection": "2-4",
     "sectionTitle": "2-4 矩阵的分块表示",
     "kind": "exercise",
+    "bookRef": "2-4 · 第1题",
     "order": 50,
     "title": "三个分块矩阵相乘",
     "type": "calc",
@@ -4277,6 +4391,7 @@ export const QUESTIONS = [
     "bookSection": "2-4",
     "sectionTitle": "2-4 矩阵的分块表示",
     "kind": "exercise",
+    "bookRef": "2-4 · 第2题",
     "order": 51,
     "title": "秩一扰动求参数",
     "type": "calc",
@@ -4298,6 +4413,7 @@ export const QUESTIONS = [
     "bookSection": "2-4",
     "sectionTitle": "2-4 矩阵的分块表示",
     "kind": "exercise",
+    "bookRef": "2-4 · 第3题",
     "order": 52,
     "title": "副对角分块的逆",
     "type": "calc",
@@ -4319,6 +4435,7 @@ export const QUESTIONS = [
     "bookSection": "2-5",
     "sectionTitle": "2-5 矩阵及其运算测验卷",
     "kind": "exercise",
+    "bookRef": "2-5 · 第1题",
     "order": 53,
     "title": "秩一扰动",
     "type": "choice",
@@ -4340,6 +4457,7 @@ export const QUESTIONS = [
     "bookSection": "2-5",
     "sectionTitle": "2-5 矩阵及其运算测验卷",
     "kind": "exercise",
+    "bookRef": "2-5 · 第2题",
     "order": 54,
     "title": "伴随等于转置",
     "type": "choice",
@@ -4361,6 +4479,7 @@ export const QUESTIONS = [
     "bookSection": "2-5",
     "sectionTitle": "2-5 矩阵及其运算测验卷",
     "kind": "exercise",
+    "bookRef": "2-5 · 第3题",
     "order": 55,
     "title": "可逆性推理",
     "type": "choice",
@@ -4382,6 +4501,7 @@ export const QUESTIONS = [
     "bookSection": "2-5",
     "sectionTitle": "2-5 矩阵及其运算测验卷",
     "kind": "exercise",
+    "bookRef": "2-5 · 第4题",
     "order": 56,
     "title": "列变换后的行列式",
     "type": "fill",
@@ -4403,6 +4523,7 @@ export const QUESTIONS = [
     "bookSection": "2-5",
     "sectionTitle": "2-5 矩阵及其运算测验卷",
     "kind": "exercise",
+    "bookRef": "2-5 · 第5题",
     "order": 57,
     "title": "周期矩阵的高次幂",
     "type": "calc",
@@ -4424,6 +4545,7 @@ export const QUESTIONS = [
     "bookSection": "2-5",
     "sectionTitle": "2-5 矩阵及其运算测验卷",
     "kind": "exercise",
+    "bookRef": "2-5 · 第6题",
     "order": 58,
     "title": "伴随矩阵方程",
     "type": "calc",
@@ -4445,6 +4567,7 @@ export const QUESTIONS = [
     "bookSection": "2-5",
     "sectionTitle": "2-5 矩阵及其运算测验卷",
     "kind": "exercise",
+    "bookRef": "2-5 · 第7题",
     "order": 59,
     "title": "由 (A-E)⁻¹ 反求 A⁻¹",
     "type": "calc",
@@ -4466,6 +4589,7 @@ export const QUESTIONS = [
     "bookSection": "2-5",
     "sectionTitle": "2-5 矩阵及其运算测验卷",
     "kind": "exercise",
+    "bookRef": "2-5 · 第9题",
     "order": 60,
     "title": "分块矩阵与可逆性",
     "type": "proof",
@@ -4487,6 +4611,7 @@ export const QUESTIONS = [
     "bookSection": "2-5",
     "sectionTitle": "2-5 矩阵及其运算测验卷",
     "kind": "exercise",
+    "bookRef": "2-5 · 第10题",
     "order": 61,
     "title": "元素与代数余子式互为相反数",
     "type": "calc",
@@ -4508,6 +4633,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-1",
     "order": 160,
     "title": "2-1（乘法与维度）",
     "type": "calc",
@@ -4529,6 +4655,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-2",
     "order": 161,
     "title": "2-2（求 Aⁿ）",
     "type": "calc",
@@ -4550,6 +4677,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-3",
     "order": 162,
     "title": "2-3（由多项式方程求逆）",
     "type": "proof",
@@ -4571,6 +4699,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-4",
     "order": 163,
     "title": "2-4（二阶逆矩阵）",
     "type": "calc",
@@ -4592,6 +4721,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-5",
     "order": 164,
     "title": "2-5（三阶求逆，用行变换）",
     "type": "calc",
@@ -4613,6 +4743,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-6",
     "order": 165,
     "title": "2-6（矩阵方程 AXB=C）",
     "type": "calc",
@@ -4634,6 +4765,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-7",
     "order": 166,
     "title": "2-7（伴随矩阵的派生公式）",
     "type": "calc",
@@ -4655,6 +4787,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-8",
     "order": 167,
     "title": "2-8（分块对角求逆）",
     "type": "calc",
@@ -4676,6 +4809,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-9",
     "order": 168,
     "title": "2-9（分块三角求逆）",
     "type": "calc",
@@ -4697,6 +4831,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch2",
     "sectionTitle": "第2章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 2-10",
     "order": 169,
     "title": "2-10（证明：对称矩阵之积）",
     "type": "proof",
@@ -4718,6 +4853,7 @@ export const QUESTIONS = [
     "bookSection": "3-1",
     "sectionTitle": "3-1 矩阵的初等变换",
     "kind": "exercise",
+    "bookRef": "3-1 · 第1题",
     "order": 62,
     "title": "化为行最简形",
     "type": "calc",
@@ -4739,6 +4875,7 @@ export const QUESTIONS = [
     "bookSection": "3-1",
     "sectionTitle": "3-1 矩阵的初等变换",
     "kind": "exercise",
+    "bookRef": "3-1 · 第2题",
     "order": 63,
     "title": "求可逆矩阵 P 使 PA 为行最简形",
     "type": "calc",
@@ -4760,6 +4897,7 @@ export const QUESTIONS = [
     "bookSection": "3-1",
     "sectionTitle": "3-1 矩阵的初等变换",
     "kind": "exercise",
+    "bookRef": "3-1 · 第3题",
     "order": 64,
     "title": "由初等变换后的等式反求 A",
     "type": "calc",
@@ -4781,6 +4919,7 @@ export const QUESTIONS = [
     "bookSection": "3-1",
     "sectionTitle": "3-1 矩阵的初等变换",
     "kind": "exercise",
+    "bookRef": "3-1 · 第4题",
     "order": 65,
     "title": "用初等变换求逆",
     "type": "calc",
@@ -4802,6 +4941,7 @@ export const QUESTIONS = [
     "bookSection": "3-1",
     "sectionTitle": "3-1 矩阵的初等变换",
     "kind": "exercise",
+    "bookRef": "3-1 · 第5题",
     "order": 66,
     "title": "解矩阵方程",
     "type": "calc",
@@ -4823,6 +4963,7 @@ export const QUESTIONS = [
     "bookSection": "3-2",
     "sectionTitle": "3-2 矩阵的秩",
     "kind": "exercise",
+    "bookRef": "3-2 · 第1题",
     "order": 67,
     "title": "秩相等的推论",
     "type": "choice",
@@ -4844,6 +4985,7 @@ export const QUESTIONS = [
     "bookSection": "3-2",
     "sectionTitle": "3-2 矩阵的秩",
     "kind": "exercise",
+    "bookRef": "3-2 · 第2题",
     "order": 68,
     "title": "乘可逆矩阵不改变秩",
     "type": "fill",
@@ -4865,6 +5007,7 @@ export const QUESTIONS = [
     "bookSection": "3-2",
     "sectionTitle": "3-2 矩阵的秩",
     "kind": "exercise",
+    "bookRef": "3-2 · 第3题",
     "order": 69,
     "title": "求秩并找最高阶非零子式",
     "type": "calc",
@@ -4886,6 +5029,7 @@ export const QUESTIONS = [
     "bookSection": "3-2",
     "sectionTitle": "3-2 矩阵的秩",
     "kind": "exercise",
+    "bookRef": "3-2 · 第4题",
     "order": 70,
     "title": "含参数矩阵的秩",
     "type": "calc",
@@ -4907,6 +5051,7 @@ export const QUESTIONS = [
     "bookSection": "3-3",
     "sectionTitle": "3-3 线性方程组的求解",
     "kind": "exercise",
+    "bookRef": "3-3 · 第1题",
     "order": 71,
     "title": "非齐次方程组 Ax=b",
     "type": "fill",
@@ -4928,6 +5073,7 @@ export const QUESTIONS = [
     "bookSection": "3-3",
     "sectionTitle": "3-3 线性方程组的求解",
     "kind": "exercise",
+    "bookRef": "3-3 · 第2题",
     "order": 72,
     "title": "齐次方程组 Ax=0",
     "type": "fill",
@@ -4949,6 +5095,7 @@ export const QUESTIONS = [
     "bookSection": "3-3",
     "sectionTitle": "3-3 线性方程组的求解",
     "kind": "exercise",
+    "bookRef": "3-3 · 第1题",
     "order": 73,
     "title": "求解下列线性方程组",
     "type": "calc",
@@ -4970,6 +5117,7 @@ export const QUESTIONS = [
     "bookSection": "3-3",
     "sectionTitle": "3-3 线性方程组的求解",
     "kind": "exercise",
+    "bookRef": "3-3 · 第2题",
     "order": 74,
     "title": "含参数方程组",
     "type": "calc",
@@ -4991,6 +5139,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第1题",
     "order": 75,
     "title": "初等矩阵的左右作用",
     "type": "choice",
@@ -5012,6 +5161,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第2题",
     "order": 76,
     "title": "分块矩阵的秩",
     "type": "choice",
@@ -5033,6 +5183,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第3题",
     "order": 77,
     "title": "乘积的行列式",
     "type": "choice",
@@ -5054,6 +5205,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第4题",
     "order": 78,
     "title": "可逆矩阵乘不改变秩",
     "type": "fill",
@@ -5075,6 +5227,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第5题",
     "order": 79,
     "title": "初等矩阵的分解",
     "type": "fill",
@@ -5096,6 +5249,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第7题",
     "order": 80,
     "title": "求解下列线性方程组",
     "type": "calc",
@@ -5117,6 +5271,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第8题",
     "order": 81,
     "title": "解矩阵方程 XA=B",
     "type": "calc",
@@ -5138,6 +5293,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第9题",
     "order": 82,
     "title": "含参数非齐次方程组",
     "type": "calc",
@@ -5159,6 +5315,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第10题",
     "order": 83,
     "title": "有无穷多解求参数",
     "type": "calc",
@@ -5180,6 +5337,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第11题",
     "order": 84,
     "title": "初等变换与乘积",
     "type": "calc",
@@ -5201,6 +5359,7 @@ export const QUESTIONS = [
     "bookSection": "3-4",
     "sectionTitle": "3-4 初等变换与方程组测验卷",
     "kind": "exercise",
+    "bookRef": "3-4 · 第16题",
     "order": 85,
     "title": "由通解反写方程组",
     "type": "calc",
@@ -5222,6 +5381,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-1",
     "order": 170,
     "title": "3-1（用行变换求秩）",
     "type": "calc",
@@ -5243,6 +5403,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-2",
     "order": 171,
     "title": "3-2（含参数求秩）",
     "type": "calc",
@@ -5264,6 +5425,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-3",
     "order": 172,
     "title": "3-3（判断无解）",
     "type": "calc",
@@ -5285,6 +5447,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-4",
     "order": 173,
     "title": "3-4（齐次方程组求基础解系）",
     "type": "calc",
@@ -5306,6 +5469,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-5",
     "order": 174,
     "title": "3-5（非齐次方程组求通解）",
     "type": "calc",
@@ -5327,6 +5491,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-6",
     "order": 175,
     "title": "3-6（含参数方程组讨论）",
     "type": "calc",
@@ -5348,6 +5513,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-7",
     "order": 176,
     "title": "3-7（秩的不等式）",
     "type": "proof",
@@ -5369,6 +5535,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-8",
     "order": 177,
     "title": "3-8（AB=O 的秩不等式）",
     "type": "proof",
@@ -5390,6 +5557,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-9",
     "order": 178,
     "title": "3-9（用行变换求逆）",
     "type": "calc",
@@ -5411,6 +5579,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch3",
     "sectionTitle": "第3章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 3-10",
     "order": 179,
     "title": "3-10（幂等矩阵的秩）",
     "type": "proof",
@@ -5432,6 +5601,7 @@ export const QUESTIONS = [
     "bookSection": "4-1",
     "sectionTitle": "4-1 向量的线性组合与线性表示",
     "kind": "exercise",
+    "bookRef": "4-1 · 第1题",
     "order": 86,
     "title": "解向量方程",
     "type": "calc",
@@ -5453,6 +5623,7 @@ export const QUESTIONS = [
     "bookSection": "4-1",
     "sectionTitle": "4-1 向量的线性组合与线性表示",
     "kind": "exercise",
+    "bookRef": "4-1 · 第3题",
     "order": 87,
     "title": "含参数的表示问题",
     "type": "calc",
@@ -5474,6 +5645,7 @@ export const QUESTIONS = [
     "bookSection": "4-2",
     "sectionTitle": "4-2 向量的线性相关性",
     "kind": "exercise",
+    "bookRef": "4-2 · 第1题",
     "order": 88,
     "title": "判定线性相关还是无关",
     "type": "calc",
@@ -5495,6 +5667,7 @@ export const QUESTIONS = [
     "bookSection": "4-2",
     "sectionTitle": "4-2 向量的线性相关性",
     "kind": "exercise",
+    "bookRef": "4-2 · 第2题",
     "order": 89,
     "title": "三个向量无关的充要条件",
     "type": "choice",
@@ -5516,6 +5689,7 @@ export const QUESTIONS = [
     "bookSection": "4-2",
     "sectionTitle": "4-2 向量的线性相关性",
     "kind": "exercise",
+    "bookRef": "4-2 · 第3题",
     "order": 90,
     "title": "含参数的相关性",
     "type": "calc",
@@ -5537,6 +5711,7 @@ export const QUESTIONS = [
     "bookSection": "4-3",
     "sectionTitle": "4-3 向量组的秩",
     "kind": "exercise",
+    "bookRef": "4-3 · 第1题",
     "order": 91,
     "title": "求秩、最大无关组并表示其余向量",
     "type": "calc",
@@ -5558,6 +5733,7 @@ export const QUESTIONS = [
     "bookSection": "4-3",
     "sectionTitle": "4-3 向量组的秩",
     "kind": "exercise",
+    "bookRef": "4-3 · 第2题",
     "order": 92,
     "title": "由秩反求参数",
     "type": "calc",
@@ -5579,6 +5755,7 @@ export const QUESTIONS = [
     "bookSection": "4-4",
     "sectionTitle": "4-4 向量空间与线性方程组解的结构",
     "kind": "exercise",
+    "bookRef": "4-4 · 第2题",
     "order": 93,
     "title": "由几个解求通解",
     "type": "calc",
@@ -5600,6 +5777,7 @@ export const QUESTIONS = [
     "bookSection": "4-4",
     "sectionTitle": "4-4 向量空间与线性方程组解的结构",
     "kind": "exercise",
+    "bookRef": "4-4 · 第4题",
     "order": 94,
     "title": "求齐次方程组的基础解系",
     "type": "calc",
@@ -5621,6 +5799,7 @@ export const QUESTIONS = [
     "bookSection": "4-4",
     "sectionTitle": "4-4 向量空间与线性方程组解的结构",
     "kind": "exercise",
+    "bookRef": "4-4 · 第5题",
     "order": 95,
     "title": "求非齐次方程组的通解",
     "type": "calc",
@@ -5642,6 +5821,7 @@ export const QUESTIONS = [
     "bookSection": "4-4",
     "sectionTitle": "4-4 向量空间与线性方程组解的结构",
     "kind": "exercise",
+    "bookRef": "4-4 · 第6题",
     "order": 96,
     "title": "求过渡矩阵",
     "type": "calc",
@@ -5663,6 +5843,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第1题",
     "order": 97,
     "title": "AB=Eₘ 的秩含义",
     "type": "choice",
@@ -5684,6 +5865,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第2题",
     "order": 98,
     "title": "组合系数的对称构造",
     "type": "choice",
@@ -5705,6 +5887,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第3题",
     "order": 99,
     "title": "表示与个数",
     "type": "choice",
@@ -5726,6 +5909,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第4题",
     "order": 100,
     "title": "AB=O 时 B 的秩",
     "type": "fill",
@@ -5747,6 +5931,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第5题",
     "order": 101,
     "title": "非齐次解的最大无关组",
     "type": "fill",
@@ -5768,15 +5953,16 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第6题",
     "order": 102,
     "title": "判断题",
     "type": "calc",
     "answerLabel": "答案",
     "difficulty": 2,
-    "question": "<p><strong>(1)</strong> 六元线性方程组 $Ax=b$ 有解，且对应的齐次线性方程组 $Ax=0$ 的基础解系由四个解向量组成，则 $R(A)=4$。（ ）</p>\n",
-    "answer": "<p>错。$n-r=4$，$n=6$，故 $R(A)=2$。</p>\n<p><strong>(2)</strong> 若向量组 $\\alpha_1,\\cdots,\\alpha_s$ 线性无关，则对任一组不全为零的数 $k_1,\\cdots,k_s$，都有 $k_1\\alpha_1+\\cdots+k_s\\alpha_s\\ne0$。（ ）</p>\n<p><strong>答案</strong>：对。这正是线性无关的定义。</p>\n<hr>\n",
+    "question": "<p><strong>(1)</strong> 六元线性方程组 $Ax=b$ 有解，且对应的齐次线性方程组 $Ax=0$ 的基础解系由四个解向量组成，则 $R(A)=4$。（ ）</p>\n<p><strong>(2)</strong> 若向量组 $\\alpha_1,\\cdots,\\alpha_s$ 线性无关，则对任一组不全为零的数 $k_1,\\cdots,k_s$，都有 $k_1\\alpha_1+\\cdots+k_s\\alpha_s\\ne0$。（ ）</p>\n",
+    "answer": "<p>错。$n-r=4$，$n=6$，故 $R(A)=2$。\n<strong>答案</strong>：对。这正是线性无关的定义。</p>\n<hr>\n",
     "explanation": "",
-    "excerpt": "1 六元线性方程组 公式 有解，且对应的齐次线性方程组 公式 的基础解系由四个解向量组成，则 公式 。（ ）",
+    "excerpt": "1 六元线性方程组 公式 有解，且对应的齐次线性方程组 公式 的基础解系由四个解向量组成，则 公式 。（ ） 2 若向量组 公式 线性无关，则对任一组不全为零的数 公式 ，都有 公式 。（ ）",
     "source": "4-5 向量组测验卷 · 6. 判断题",
     "tags": [
       "习题"
@@ -5789,6 +5975,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第8题",
     "order": 103,
     "title": "解空间里的向量组",
     "type": "calc",
@@ -5810,6 +5997,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第9题",
     "order": 104,
     "title": "含参数方程组的解",
     "type": "calc",
@@ -5831,6 +6019,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第10题",
     "order": 105,
     "title": "循环组合仍是基的条件",
     "type": "calc",
@@ -5852,6 +6041,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第12题",
     "order": 106,
     "title": "由 A³x 的关系求矩阵与行列式",
     "type": "calc",
@@ -5873,6 +6063,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第16题",
     "order": 107,
     "title": "行和为 0 的矩阵的零空间",
     "type": "calc",
@@ -5894,6 +6085,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第17题",
     "order": 108,
     "title": "不可逆矩阵的零空间",
     "type": "calc",
@@ -5915,6 +6107,7 @@ export const QUESTIONS = [
     "bookSection": "4-5",
     "sectionTitle": "4-5 向量组测验卷",
     "kind": "exercise",
+    "bookRef": "4-5 · 第18题",
     "order": 109,
     "title": "解向量组的秩",
     "type": "calc",
@@ -5936,6 +6129,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 4-1",
     "order": 180,
     "title": "4-1（判断线性相关）",
     "type": "calc",
@@ -5957,6 +6151,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 4-2",
     "order": 181,
     "title": "4-2（求极大无关组并表示其余向量）",
     "type": "calc",
@@ -5978,6 +6173,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 4-3",
     "order": 182,
     "title": "4-3（含参数判断相关）",
     "type": "calc",
@@ -5999,6 +6195,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 4-4",
     "order": 183,
     "title": "4-4（证明无关）",
     "type": "proof",
@@ -6020,6 +6217,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 4-5",
     "order": 184,
     "title": "4-5（解的结构：用已知解写通解）",
     "type": "calc",
@@ -6041,6 +6239,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 4-6",
     "order": 185,
     "title": "4-6（等价向量组的秩）",
     "type": "proof",
@@ -6062,6 +6261,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 4-7",
     "order": 186,
     "title": "4-7（生成空间的基与维数）",
     "type": "calc",
@@ -6083,6 +6283,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch4",
     "sectionTitle": "第4章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 4-8",
     "order": 187,
     "title": "4-8（表示唯一 ⇒ 无关）",
     "type": "proof",
@@ -6104,6 +6305,7 @@ export const QUESTIONS = [
     "bookSection": "5-1",
     "sectionTitle": "5-1 向量的内积与正交",
     "kind": "exercise",
+    "bookRef": "5-1 · 第1题",
     "order": 110,
     "title": "正交分解求参数",
     "type": "calc",
@@ -6125,6 +6327,7 @@ export const QUESTIONS = [
     "bookSection": "5-1",
     "sectionTitle": "5-1 向量的内积与正交",
     "kind": "exercise",
+    "bookRef": "5-1 · 第2题",
     "order": 111,
     "title": "判断正交矩阵",
     "type": "calc",
@@ -6146,6 +6349,7 @@ export const QUESTIONS = [
     "bookSection": "5-2",
     "sectionTitle": "5-2 矩阵的特征值与特征向量",
     "kind": "exercise",
+    "bookRef": "5-2 · 第1题",
     "order": 112,
     "title": "用特征值算行列式",
     "type": "fill",
@@ -6167,6 +6371,7 @@ export const QUESTIONS = [
     "bookSection": "5-2",
     "sectionTitle": "5-2 矩阵的特征值与特征向量",
     "kind": "exercise",
+    "bookRef": "5-2 · 第2题",
     "order": 113,
     "title": "求全部特征值与特征向量",
     "type": "calc",
@@ -6188,6 +6393,7 @@ export const QUESTIONS = [
     "bookSection": "5-3",
     "sectionTitle": "5-3 矩阵的相似对角化",
     "kind": "exercise",
+    "bookRef": "5-3 · 第1题",
     "order": 114,
     "title": "秩一矩阵的高次幂",
     "type": "calc",
@@ -6209,6 +6415,7 @@ export const QUESTIONS = [
     "bookSection": "5-3",
     "sectionTitle": "5-3 矩阵的相似对角化",
     "kind": "exercise",
+    "bookRef": "5-3 · 第2题",
     "order": 115,
     "title": "求可逆阵 P 对角化",
     "type": "calc",
@@ -6230,6 +6437,7 @@ export const QUESTIONS = [
     "bookSection": "5-3",
     "sectionTitle": "5-3 矩阵的相似对角化",
     "kind": "exercise",
+    "bookRef": "5-3 · 第3题",
     "order": 116,
     "title": "含参数的可对角化条件",
     "type": "calc",
@@ -6251,6 +6459,7 @@ export const QUESTIONS = [
     "bookSection": "5-3",
     "sectionTitle": "5-3 矩阵的相似对角化",
     "kind": "exercise",
+    "bookRef": "5-3 · 第4题",
     "order": 117,
     "title": "由特征值/特征向量反求矩阵",
     "type": "calc",
@@ -6272,6 +6481,7 @@ export const QUESTIONS = [
     "bookSection": "5-3",
     "sectionTitle": "5-3 矩阵的相似对角化",
     "kind": "exercise",
+    "bookRef": "5-3 · 第5题",
     "order": 118,
     "title": "实对称矩阵的正交对角化",
     "type": "calc",
@@ -6293,6 +6503,7 @@ export const QUESTIONS = [
     "bookSection": "5-4",
     "sectionTitle": "5-4 二次型及其标准形",
     "kind": "exercise",
+    "bookRef": "5-4 · 第1题",
     "order": 119,
     "title": "写出二次型的矩阵并求秩",
     "type": "fill",
@@ -6314,6 +6525,7 @@ export const QUESTIONS = [
     "bookSection": "5-4",
     "sectionTitle": "5-4 二次型及其标准形",
     "kind": "exercise",
+    "bookRef": "5-4 · 第2题",
     "order": 120,
     "title": "由标准形反求参数与正交阵",
     "type": "calc",
@@ -6335,6 +6547,7 @@ export const QUESTIONS = [
     "bookSection": "5-4",
     "sectionTitle": "5-4 二次型及其标准形",
     "kind": "exercise",
+    "bookRef": "5-4 · 第3题",
     "order": 121,
     "title": "正定的参数范围",
     "type": "calc",
@@ -6356,6 +6569,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第2题",
     "order": 122,
     "title": "a 对角、b 其余的矩阵",
     "type": "calc",
@@ -6377,6 +6591,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第3题",
     "order": 123,
     "title": "由三个特征值条件求行列式",
     "type": "calc",
@@ -6398,6 +6613,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第4题",
     "order": 124,
     "title": "逆矩阵的特征向量",
     "type": "calc",
@@ -6419,6 +6635,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第5题",
     "order": 125,
     "title": "由特征值/特征向量反求 A",
     "type": "calc",
@@ -6440,6 +6657,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第6题",
     "order": 126,
     "title": "实对称矩阵与零空间",
     "type": "calc",
@@ -6461,6 +6679,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第7题",
     "order": 127,
     "title": "可对角化的参数",
     "type": "calc",
@@ -6482,6 +6701,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第8题",
     "order": 128,
     "title": "由特征向量反求参数并判断对角化",
     "type": "calc",
@@ -6503,6 +6723,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第9题",
     "order": 129,
     "title": "伴随矩阵的特征值",
     "type": "calc",
@@ -6524,6 +6745,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第10题",
     "order": 130,
     "title": "正交变换化标准形",
     "type": "calc",
@@ -6545,6 +6767,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第11题",
     "order": 131,
     "title": "由标准形反求参数",
     "type": "calc",
@@ -6566,6 +6789,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第12题",
     "order": 132,
     "title": "含参数可对角化",
     "type": "calc",
@@ -6587,6 +6811,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第13题",
     "order": 133,
     "title": "实对称矩阵与正定",
     "type": "calc",
@@ -6608,6 +6833,7 @@ export const QUESTIONS = [
     "bookSection": "5-5",
     "sectionTitle": "5-5 相似矩阵及二次型测验卷",
     "kind": "exercise",
+    "bookRef": "5-5 · 第14题",
     "order": 134,
     "title": "秩一矩阵的特征值",
     "type": "proof",
@@ -6629,6 +6855,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-1",
     "order": 188,
     "title": "5-1（求特征值与特征向量）",
     "type": "calc",
@@ -6650,6 +6877,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-2",
     "order": 189,
     "title": "5-2（派生特征值）",
     "type": "calc",
@@ -6671,6 +6899,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-3",
     "order": 190,
     "title": "5-3（判断能否对角化）",
     "type": "calc",
@@ -6692,6 +6921,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-4",
     "order": 191,
     "title": "5-4（对角化并求 Aⁿ）",
     "type": "calc",
@@ -6713,6 +6943,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-5",
     "order": 192,
     "title": "5-5（实对称矩阵正交对角化）",
     "type": "calc",
@@ -6734,6 +6965,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-6",
     "order": 193,
     "title": "5-6（正交变换化标准形）",
     "type": "calc",
@@ -6755,6 +6987,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-7",
     "order": 194,
     "title": "5-7（配方法化标准形）",
     "type": "calc",
@@ -6776,6 +7009,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-8",
     "order": 195,
     "title": "5-8（顺序主子式判正定）",
     "type": "calc",
@@ -6797,6 +7031,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-9",
     "order": 196,
     "title": "5-9（含参数正定）",
     "type": "calc",
@@ -6818,6 +7053,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch5",
     "sectionTitle": "第5章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 5-10",
     "order": 197,
     "title": "5-10（证明：正定的派生）",
     "type": "proof",
@@ -6839,6 +7075,7 @@ export const QUESTIONS = [
     "bookSection": "6-1",
     "sectionTitle": "6-1 线性空间",
     "kind": "exercise",
+    "bookRef": "6-1 · 第1题",
     "order": 135,
     "title": "验证子空间并写基",
     "type": "calc",
@@ -6860,6 +7097,7 @@ export const QUESTIONS = [
     "bookSection": "6-1",
     "sectionTitle": "6-1 线性空间",
     "kind": "exercise",
+    "bookRef": "6-1 · 第2题",
     "order": 136,
     "title": "ℝ³ 中的两组基",
     "type": "calc",
@@ -6881,6 +7119,7 @@ export const QUESTIONS = [
     "bookSection": "6-1",
     "sectionTitle": "6-1 线性空间",
     "kind": "exercise",
+    "bookRef": "6-1 · 第3题",
     "order": 137,
     "title": "两组基的过渡矩阵",
     "type": "calc",
@@ -6902,6 +7141,7 @@ export const QUESTIONS = [
     "bookSection": "6-2",
     "sectionTitle": "6-2 线性变换及其矩阵表示",
     "kind": "exercise",
+    "bookRef": "6-2 · 第1题",
     "order": 138,
     "title": "矩阵左乘右乘定义的变换",
     "type": "proof",
@@ -6923,6 +7163,7 @@ export const QUESTIONS = [
     "bookSection": "6-2",
     "sectionTitle": "6-2 线性变换及其矩阵表示",
     "kind": "exercise",
+    "bookRef": "6-2 · 第2题",
     "order": 139,
     "title": "由矩阵乘法定义的变换",
     "type": "proof",
@@ -6944,6 +7185,7 @@ export const QUESTIONS = [
     "bookSection": "6-3",
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
+    "bookRef": "6-3 · 第1题",
     "order": 140,
     "title": "迹为零的二阶矩阵空间",
     "type": "calc",
@@ -6965,6 +7207,7 @@ export const QUESTIONS = [
     "bookSection": "6-3",
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
+    "bookRef": "6-3 · 第2题",
     "order": 141,
     "title": "多项式函数空间上的求导",
     "type": "proof",
@@ -6986,6 +7229,7 @@ export const QUESTIONS = [
     "bookSection": "6-3",
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
+    "bookRef": "6-3 · 第3题",
     "order": 142,
     "title": "三个向量张成的空间",
     "type": "calc",
@@ -7007,6 +7251,7 @@ export const QUESTIONS = [
     "bookSection": "6-3",
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
+    "bookRef": "6-3 · 第4题",
     "order": 143,
     "title": "矩阵方程的解空间",
     "type": "calc",
@@ -7028,6 +7273,7 @@ export const QUESTIONS = [
     "bookSection": "6-3",
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
+    "bookRef": "6-3 · 第5题",
     "order": 144,
     "title": "求生成空间的维数与基",
     "type": "calc",
@@ -7049,6 +7295,7 @@ export const QUESTIONS = [
     "bookSection": "6-3",
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
+    "bookRef": "6-3 · 第6题",
     "order": 145,
     "title": "对称矩阵空间上的合同变换",
     "type": "proof",
@@ -7070,6 +7317,7 @@ export const QUESTIONS = [
     "bookSection": "6-3",
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
+    "bookRef": "6-3 · 第7题",
     "order": 146,
     "title": "迹的投影变换",
     "type": "proof",
@@ -7091,6 +7339,7 @@ export const QUESTIONS = [
     "bookSection": "6-3",
     "sectionTitle": "6-3 线性空间与线性变换测验卷",
     "kind": "exercise",
+    "bookRef": "6-3 · 第8题",
     "order": 147,
     "title": "一般矩阵乘法定义的变换",
     "type": "proof",
@@ -7112,6 +7361,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch6",
     "sectionTitle": "第6章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 6-1",
     "order": 198,
     "title": "6-1（判断是否线性空间）",
     "type": "calc",
@@ -7133,6 +7383,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch6",
     "sectionTitle": "第6章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 6-2",
     "order": 199,
     "title": "6-2（基与维数）",
     "type": "calc",
@@ -7154,6 +7405,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch6",
     "sectionTitle": "第6章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 6-3",
     "order": 200,
     "title": "6-3（求坐标）",
     "type": "calc",
@@ -7175,6 +7427,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch6",
     "sectionTitle": "第6章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 6-4",
     "order": 201,
     "title": "6-4（过渡矩阵与坐标变换）",
     "type": "calc",
@@ -7196,6 +7449,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch6",
     "sectionTitle": "第6章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 6-5",
     "order": 202,
     "title": "6-5（线性变换的矩阵）",
     "type": "calc",
@@ -7217,6 +7471,7 @@ export const QUESTIONS = [
     "bookSection": "自编-ch6",
     "sectionTitle": "第6章 自编习题",
     "kind": "self",
+    "bookRef": "自编 · 6-6",
     "order": 203,
     "title": "6-6（核与值域）",
     "type": "calc",
@@ -7244,6 +7499,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、1",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、1",
     "order": 204,
     "excerpt": "设 公式 为 3 维列向量，记矩阵 公式 ， 公式 。如果 公式 ，那么 公式 。"
   },
@@ -7260,6 +7516,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、3",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、3",
     "order": 206,
     "excerpt": "矩阵 公式 中第 1 行元素的代数余子式之和为 。"
   },
@@ -7276,6 +7533,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、1",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、1",
     "order": 220,
     "excerpt": "设 3 阶矩阵 公式 ， 公式 。若 公式 ，则 公式 。"
   },
@@ -7292,6 +7550,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、3",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 一、3",
     "order": 239,
     "excerpt": "设 3 阶矩阵 公式 ， 公式 ，如果 公式 ，则 公式 。"
   },
@@ -7308,6 +7567,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、9",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、9",
     "order": 212,
     "excerpt": "设 公式 为 公式 阶可逆矩阵， 公式 为其伴随矩阵。如果矩阵 公式 可由交换矩阵 公式 的第 1、2 行得到，即 公式 ，则下面说法中正确的是（ ）。<br A. 公式 B. 公式 C. 公式 D."
   },
@@ -7324,6 +7584,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 二",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 二",
     "order": 214,
     "excerpt": "已知 公式 ， 公式 ，并且 公式 ，试求矩阵 公式 。"
   },
@@ -7340,6 +7601,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 七",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 七",
     "order": 219,
     "excerpt": "设 公式 为 公式 且为奇数 公式 阶非零实方阵，并且 公式 ，其中 公式 分别为 公式 的转置矩阵和伴随矩阵。<br （1）证明：矩阵 公式 可逆；<br （2）如果矩阵 公式 的第 1 行元素 公"
   },
@@ -7356,6 +7618,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、5",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、5",
     "order": 224,
     "excerpt": "设 公式 均为 2 阶矩阵， 公式 分别为 公式 的伴随矩阵。若 公式 ， 公式 ，则分块矩阵 公式 的伴随矩阵为（ ）。<br A. 公式 B. 公式 C. 公式 D. 公式"
   },
@@ -7372,6 +7635,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、6",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、6",
     "order": 225,
     "excerpt": "设 公式 为 公式 阶非零矩阵， 公式 为 公式 阶单位矩阵。若 公式 ，则下列说法中正确的是（ ）。<br A. 矩阵 公式 必可逆 B. 矩阵 公式 必可逆 C. 矩阵 公式 必可逆"
   },
@@ -7388,6 +7652,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 二",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 二",
     "order": 230,
     "excerpt": "设 公式 ，其中 公式 ，求矩阵 公式 。"
   },
@@ -7404,6 +7669,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、1",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 一、1",
     "order": 237,
     "excerpt": "设 公式 均为 公式 阶方阵，则下面结论正确的是（ ）。<br A. 公式 B. 公式 C. 若 公式 ，则 公式 或 公式 D. 公式"
   },
@@ -7420,6 +7686,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、2",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 一、2",
     "order": 238,
     "excerpt": "公式 ，则 公式 。"
   },
@@ -7436,6 +7703,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、5",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 一、5",
     "order": 241,
     "excerpt": "设 公式 ，若 公式 ， 公式 ，则 公式 ， 公式 。"
   },
@@ -7452,6 +7720,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、8",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、8",
     "order": 211,
     "excerpt": "设矩阵 公式 的秩为 公式 ，则下面说法中正确的是（ ）。<br A. 公式 的每一个 公式 阶子式都不为零<br B. 公式 的每一个阶数小于 公式 的子式都不为零<br C. 公式 的每一个阶数大"
   },
@@ -7468,6 +7737,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、10",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、10",
     "order": 213,
     "excerpt": "设 公式 为非齐次线性方程组，下面说法中正确的是（ ）。<br A. 如果 公式 无解，则 公式 也无解<br B. 如果 公式 有无穷多解，则 公式 也有无穷多解<br C. 如果 公式 有唯一解，"
   },
@@ -7484,6 +7754,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、7",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、7",
     "order": 226,
     "excerpt": "已知非零矩阵 公式 满足 公式 ，则下列说法中正确的是（ ）。<br A. 矩阵 公式 的行向量组一定线性无关<br B. 矩阵 公式 的行向量组一定线性无关<br C. 矩阵 公式 的行向量组一定线"
   },
@@ -7500,6 +7771,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、9",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、9",
     "order": 228,
     "excerpt": "设 公式 阶矩阵 公式 的伴随矩阵 公式 ，若 公式 是非齐次线性方程组 公式 的互不相等的解，则对应的齐次线性方程组 公式 的解空间的维数为（ ）。<br A. 1 B. 2 C. 3"
   },
@@ -7516,6 +7788,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 八",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 八",
     "order": 236,
     "excerpt": "设 公式 矩阵 公式 为行满秩，即 公式 ，试证：<br （1）对任意 公式 维列向量 公式 ，线性方程组 公式 总有解；<br （2）设 公式 矩阵 公式 ， 公式 维列向量 公式 ，则线性方程组 "
   },
@@ -7532,6 +7805,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 二",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 二",
     "order": 245,
     "excerpt": "已知 公式 ，且 公式 ， 公式 满足 公式 ，求 公式 和 公式 。"
   },
@@ -7548,6 +7822,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 三",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 三",
     "order": 246,
     "excerpt": "设 公式 ， 公式 。已知线性方程组 公式 有无穷多解。<br （1）求 公式 ；<br （2）求方程组 公式 的通解。"
   },
@@ -7564,6 +7839,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 七（2）",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 七（2）",
     "order": 251,
     "excerpt": "若对 公式 矩阵 公式 ， 公式 矩阵 公式 有 公式 ，证明：<br （Ⅰ）齐次方程组 公式 与 公式 同解；<br （Ⅱ）对任意 公式 矩阵 公式 总有 公式 。"
   },
@@ -7580,6 +7856,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、2",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、2",
     "order": 205,
     "excerpt": "设向量组 公式 、 公式 、 公式 、 公式 线性相关，且 公式 ，则 公式 。"
   },
@@ -7596,6 +7873,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 三",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 三",
     "order": 215,
     "excerpt": "求向量组 公式 ， 公式 ， 公式 ， 公式 的一个最大线性无关组和秩，并用所求最大线性无关组表示向量组中其余向量。"
   },
@@ -7612,6 +7890,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 四",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 四",
     "order": 216,
     "excerpt": "求齐次线性方程组 公式 的一个基础解系，并用该基础解系表示此齐次线性方程组的全部解。"
   },
@@ -7628,6 +7907,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、8",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、8",
     "order": 227,
     "excerpt": "已知向量组 公式 线性无关，则向量组（ ）线性无关。<br A. 公式 <br B. 公式 <br C. 公式"
   },
@@ -7644,6 +7924,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、6",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 一、6",
     "order": 242,
     "excerpt": "设 公式 是非齐次线性方程组 公式 的特解， 公式 是齐次线性方程组 公式 的基础解系，则以下命题中错误的是（ ）。<br A. 公式 是 公式 的一组线性无关解向量<br B. 公式 是 公式 的解"
   },
@@ -7660,6 +7941,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、8",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 一、8",
     "order": 244,
     "excerpt": "设向量组 公式 线性无关，向量 公式 可以由向量组 公式 线性表出，向量 公式 不可由向量组 公式 线性表出，则对任意的常数 公式 ，有（ ）。<br A. 公式 线性相关<br B. 公式 线性相关"
   },
@@ -7676,6 +7958,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、4",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、4",
     "order": 207,
     "excerpt": "已知矩阵 公式 的两个特征值为 公式 和 公式 ，则该矩阵的另一个特征值为 。"
   },
@@ -7692,6 +7975,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、5",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、5",
     "order": 208,
     "excerpt": "如果矩阵 公式 有二重特征值，则 公式 的值为 。"
   },
@@ -7708,6 +7992,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 五",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 五",
     "order": 217,
     "excerpt": "求一个正交变换 公式 ，将二次型 公式 化为标准形，并写出该标准形。"
   },
@@ -7724,6 +8009,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、3",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、3",
     "order": 222,
     "excerpt": "已知 3 阶矩阵 公式 满足 公式 ，则 公式 。"
   },
@@ -7740,6 +8026,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、4",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、4",
     "order": 223,
     "excerpt": "二次型 公式 为负定二次型，则 公式 的取值范围是 。"
   },
@@ -7756,6 +8043,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 三",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 三",
     "order": 231,
     "excerpt": "设 3 阶实对称阵 公式 的三个特征值为 公式 ，求 公式 。"
   },
@@ -7772,6 +8060,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 四",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 四",
     "order": 232,
     "excerpt": "设 公式 为 2 阶方阵， 公式 为线性无关的 2 维列向量，且 公式 ， 公式 ，求 公式 的全部特征值。"
   },
@@ -7788,6 +8077,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 五",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 五",
     "order": 233,
     "excerpt": "设 3 元二次型 公式 。<br （1）写出二次型 公式 的矩阵；<br （2）求一个正交变换 公式 ，把二次型 公式 化为标准形。"
   },
@@ -7804,6 +8094,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 七",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 七",
     "order": 235,
     "excerpt": "设 2 阶方阵 公式 ，试证： 公式 可相似于对角阵的充分必要条件是 公式 。"
   },
@@ -7820,6 +8111,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、4",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 一、4",
     "order": 240,
     "excerpt": "设 公式 为实对称矩阵， 公式 ， 公式 分别是属于 公式 的不同特征值 公式 与 公式 的特征向量，则 公式 。"
   },
@@ -7836,6 +8128,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 一、7",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 一、7",
     "order": 243,
     "excerpt": "已知实二次型 公式 为正定二次型，则参数 公式 的取值范围是 。"
   },
@@ -7852,6 +8145,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 四",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 四",
     "order": 247,
     "excerpt": "设 公式 ，其中 公式 ， 公式 。问：<br （1）当 公式 为何值时 公式 不能相似对角化，并计算 公式 的值；<br （2）当 公式 时，证明 公式 可相似对角化，并求出可逆阵 公式 使得 公式"
   },
@@ -7868,6 +8162,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 五",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 五",
     "order": 248,
     "excerpt": "已知 公式 为二次型 公式 所对应的实对称矩阵，向量 公式 。<br （1）写出矩阵 公式 并求 公式 ；<br （2）求一个正交变换 公式 ，将二次型 公式 化为标准形，并写出标准形。"
   },
@@ -7884,6 +8179,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 七（1）",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 七（1）",
     "order": 250,
     "excerpt": "设向量 公式 线性无关，非零向量 公式 与 公式 都正交，试证：向量组 公式 线性无关。"
   },
@@ -7900,6 +8196,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、6",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、6",
     "order": 209,
     "excerpt": "对 公式 ，定义 公式 ；对 公式 ，定义 公式 ，则 公式 为实数域上的线性空间。该线性空间中的零元为 ，元素 公式 的负元是 。"
   },
@@ -7916,6 +8213,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 一、7",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 一、7",
     "order": 210,
     "excerpt": "设 公式 为有限维线性空间 公式 上的线性变换 公式 在 公式 的两组不同基下的矩阵，则下面说法中不正确的是（ ）。<br A. 公式 与 公式 必合同 B. 公式 与 公式 必等价 C. 公式 与 "
   },
@@ -7932,6 +8230,7 @@ export const QUESTIONS = [
     "source": "总复习题一 · 六",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题一 · 六",
     "order": 218,
     "excerpt": "设 公式 为所有 公式 阶实方阵对于矩阵的加法和数乘构成的线性空间。定义 公式 如下：对任意 公式 ， 公式 ，其中 公式 。<br （1）证明 公式 是 公式 上的一个线性变换；<br （2）设 公"
   },
@@ -7948,6 +8247,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、2",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、2",
     "order": 221,
     "excerpt": "全体 3 阶实对称阵在矩阵的加法和数乘下构成的线性空间的维数为 。"
   },
@@ -7964,6 +8264,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 一、10",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 一、10",
     "order": 229,
     "excerpt": "设 公式 是线性空间 公式 中的线性变换， 公式 是 公式 中的元素，则下列说法中正确的是（ ）。<br A. 若 公式 线性无关，则 公式 也线性无关<br B. 若 公式 线性相关，则 公式 也线"
   },
@@ -7980,6 +8281,7 @@ export const QUESTIONS = [
     "source": "总复习题二 · 六",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题二 · 六",
     "order": 234,
     "excerpt": "设 公式 是次数不超过 3 的全体多项式在多项式加法和数乘运算下所构成的线性空间。对于任意 公式 ，变换 公式 定义为： 公式 。<br （1）证明：变换 公式 是 公式 中的线性变换；<br （2）"
   },
@@ -7996,6 +8298,7 @@ export const QUESTIONS = [
     "source": "总复习题三 · 六",
     "kind": "review",
     "bookSection": "review",
+    "bookRef": "总复习题三 · 六",
     "order": 249,
     "excerpt": "设 公式 为所有对角元之和为零的 2 阶实方阵， 公式 在矩阵的加法和数乘运算下构成实数域 公式 上的线性空间。设 公式 ，在 公式 上定义映射：对任意 公式 ， 公式 。<br （1）证明：映射 公"
   }
@@ -8022,6 +8325,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、1",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、1",
         "order": 204,
         "excerpt": "设 公式 为 3 维列向量，记矩阵 公式 ， 公式 。如果 公式 ，那么 公式 。"
       },
@@ -8038,6 +8342,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、2",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、2",
         "order": 205,
         "excerpt": "设向量组 公式 、 公式 、 公式 、 公式 线性相关，且 公式 ，则 公式 。"
       },
@@ -8054,6 +8359,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、3",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、3",
         "order": 206,
         "excerpt": "矩阵 公式 中第 1 行元素的代数余子式之和为 。"
       },
@@ -8070,6 +8376,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、4",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、4",
         "order": 207,
         "excerpt": "已知矩阵 公式 的两个特征值为 公式 和 公式 ，则该矩阵的另一个特征值为 。"
       },
@@ -8086,6 +8393,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、5",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、5",
         "order": 208,
         "excerpt": "如果矩阵 公式 有二重特征值，则 公式 的值为 。"
       },
@@ -8102,6 +8410,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、6",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、6",
         "order": 209,
         "excerpt": "对 公式 ，定义 公式 ；对 公式 ，定义 公式 ，则 公式 为实数域上的线性空间。该线性空间中的零元为 ，元素 公式 的负元是 。"
       },
@@ -8118,6 +8427,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、7",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、7",
         "order": 210,
         "excerpt": "设 公式 为有限维线性空间 公式 上的线性变换 公式 在 公式 的两组不同基下的矩阵，则下面说法中不正确的是（ ）。<br A. 公式 与 公式 必合同 B. 公式 与 公式 必等价 C. 公式 与 "
       },
@@ -8134,6 +8444,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、8",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、8",
         "order": 211,
         "excerpt": "设矩阵 公式 的秩为 公式 ，则下面说法中正确的是（ ）。<br A. 公式 的每一个 公式 阶子式都不为零<br B. 公式 的每一个阶数小于 公式 的子式都不为零<br C. 公式 的每一个阶数大"
       },
@@ -8150,6 +8461,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、9",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、9",
         "order": 212,
         "excerpt": "设 公式 为 公式 阶可逆矩阵， 公式 为其伴随矩阵。如果矩阵 公式 可由交换矩阵 公式 的第 1、2 行得到，即 公式 ，则下面说法中正确的是（ ）。<br A. 公式 B. 公式 C. 公式 D."
       },
@@ -8166,6 +8478,7 @@ export const EXAMS = [
         "source": "总复习题一 · 一、10",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 一、10",
         "order": 213,
         "excerpt": "设 公式 为非齐次线性方程组，下面说法中正确的是（ ）。<br A. 如果 公式 无解，则 公式 也无解<br B. 如果 公式 有无穷多解，则 公式 也有无穷多解<br C. 如果 公式 有唯一解，"
       },
@@ -8182,6 +8495,7 @@ export const EXAMS = [
         "source": "总复习题一 · 二",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 二",
         "order": 214,
         "excerpt": "已知 公式 ， 公式 ，并且 公式 ，试求矩阵 公式 。"
       },
@@ -8198,6 +8512,7 @@ export const EXAMS = [
         "source": "总复习题一 · 三",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 三",
         "order": 215,
         "excerpt": "求向量组 公式 ， 公式 ， 公式 ， 公式 的一个最大线性无关组和秩，并用所求最大线性无关组表示向量组中其余向量。"
       },
@@ -8214,6 +8529,7 @@ export const EXAMS = [
         "source": "总复习题一 · 四",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 四",
         "order": 216,
         "excerpt": "求齐次线性方程组 公式 的一个基础解系，并用该基础解系表示此齐次线性方程组的全部解。"
       },
@@ -8230,6 +8546,7 @@ export const EXAMS = [
         "source": "总复习题一 · 五",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 五",
         "order": 217,
         "excerpt": "求一个正交变换 公式 ，将二次型 公式 化为标准形，并写出该标准形。"
       },
@@ -8246,6 +8563,7 @@ export const EXAMS = [
         "source": "总复习题一 · 六",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 六",
         "order": 218,
         "excerpt": "设 公式 为所有 公式 阶实方阵对于矩阵的加法和数乘构成的线性空间。定义 公式 如下：对任意 公式 ， 公式 ，其中 公式 。<br （1）证明 公式 是 公式 上的一个线性变换；<br （2）设 公"
       },
@@ -8262,6 +8580,7 @@ export const EXAMS = [
         "source": "总复习题一 · 七",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题一 · 七",
         "order": 219,
         "excerpt": "设 公式 为 公式 且为奇数 公式 阶非零实方阵，并且 公式 ，其中 公式 分别为 公式 的转置矩阵和伴随矩阵。<br （1）证明：矩阵 公式 可逆；<br （2）如果矩阵 公式 的第 1 行元素 公"
       }
@@ -8288,6 +8607,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、1",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、1",
         "order": 220,
         "excerpt": "设 3 阶矩阵 公式 ， 公式 。若 公式 ，则 公式 。"
       },
@@ -8304,6 +8624,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、2",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、2",
         "order": 221,
         "excerpt": "全体 3 阶实对称阵在矩阵的加法和数乘下构成的线性空间的维数为 。"
       },
@@ -8320,6 +8641,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、3",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、3",
         "order": 222,
         "excerpt": "已知 3 阶矩阵 公式 满足 公式 ，则 公式 。"
       },
@@ -8336,6 +8658,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、4",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、4",
         "order": 223,
         "excerpt": "二次型 公式 为负定二次型，则 公式 的取值范围是 。"
       },
@@ -8352,6 +8675,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、5",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、5",
         "order": 224,
         "excerpt": "设 公式 均为 2 阶矩阵， 公式 分别为 公式 的伴随矩阵。若 公式 ， 公式 ，则分块矩阵 公式 的伴随矩阵为（ ）。<br A. 公式 B. 公式 C. 公式 D. 公式"
       },
@@ -8368,6 +8692,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、6",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、6",
         "order": 225,
         "excerpt": "设 公式 为 公式 阶非零矩阵， 公式 为 公式 阶单位矩阵。若 公式 ，则下列说法中正确的是（ ）。<br A. 矩阵 公式 必可逆 B. 矩阵 公式 必可逆 C. 矩阵 公式 必可逆"
       },
@@ -8384,6 +8709,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、7",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、7",
         "order": 226,
         "excerpt": "已知非零矩阵 公式 满足 公式 ，则下列说法中正确的是（ ）。<br A. 矩阵 公式 的行向量组一定线性无关<br B. 矩阵 公式 的行向量组一定线性无关<br C. 矩阵 公式 的行向量组一定线"
       },
@@ -8400,6 +8726,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、8",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、8",
         "order": 227,
         "excerpt": "已知向量组 公式 线性无关，则向量组（ ）线性无关。<br A. 公式 <br B. 公式 <br C. 公式"
       },
@@ -8416,6 +8743,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、9",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、9",
         "order": 228,
         "excerpt": "设 公式 阶矩阵 公式 的伴随矩阵 公式 ，若 公式 是非齐次线性方程组 公式 的互不相等的解，则对应的齐次线性方程组 公式 的解空间的维数为（ ）。<br A. 1 B. 2 C. 3"
       },
@@ -8432,6 +8760,7 @@ export const EXAMS = [
         "source": "总复习题二 · 一、10",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 一、10",
         "order": 229,
         "excerpt": "设 公式 是线性空间 公式 中的线性变换， 公式 是 公式 中的元素，则下列说法中正确的是（ ）。<br A. 若 公式 线性无关，则 公式 也线性无关<br B. 若 公式 线性相关，则 公式 也线"
       },
@@ -8448,6 +8777,7 @@ export const EXAMS = [
         "source": "总复习题二 · 二",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 二",
         "order": 230,
         "excerpt": "设 公式 ，其中 公式 ，求矩阵 公式 。"
       },
@@ -8464,6 +8794,7 @@ export const EXAMS = [
         "source": "总复习题二 · 三",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 三",
         "order": 231,
         "excerpt": "设 3 阶实对称阵 公式 的三个特征值为 公式 ，求 公式 。"
       },
@@ -8480,6 +8811,7 @@ export const EXAMS = [
         "source": "总复习题二 · 四",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 四",
         "order": 232,
         "excerpt": "设 公式 为 2 阶方阵， 公式 为线性无关的 2 维列向量，且 公式 ， 公式 ，求 公式 的全部特征值。"
       },
@@ -8496,6 +8828,7 @@ export const EXAMS = [
         "source": "总复习题二 · 五",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 五",
         "order": 233,
         "excerpt": "设 3 元二次型 公式 。<br （1）写出二次型 公式 的矩阵；<br （2）求一个正交变换 公式 ，把二次型 公式 化为标准形。"
       },
@@ -8512,6 +8845,7 @@ export const EXAMS = [
         "source": "总复习题二 · 六",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 六",
         "order": 234,
         "excerpt": "设 公式 是次数不超过 3 的全体多项式在多项式加法和数乘运算下所构成的线性空间。对于任意 公式 ，变换 公式 定义为： 公式 。<br （1）证明：变换 公式 是 公式 中的线性变换；<br （2）"
       },
@@ -8528,6 +8862,7 @@ export const EXAMS = [
         "source": "总复习题二 · 七",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 七",
         "order": 235,
         "excerpt": "设 2 阶方阵 公式 ，试证： 公式 可相似于对角阵的充分必要条件是 公式 。"
       },
@@ -8544,6 +8879,7 @@ export const EXAMS = [
         "source": "总复习题二 · 八",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题二 · 八",
         "order": 236,
         "excerpt": "设 公式 矩阵 公式 为行满秩，即 公式 ，试证：<br （1）对任意 公式 维列向量 公式 ，线性方程组 公式 总有解；<br （2）设 公式 矩阵 公式 ， 公式 维列向量 公式 ，则线性方程组 "
       }
@@ -8570,6 +8906,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、1",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 一、1",
         "order": 237,
         "excerpt": "设 公式 均为 公式 阶方阵，则下面结论正确的是（ ）。<br A. 公式 B. 公式 C. 若 公式 ，则 公式 或 公式 D. 公式"
       },
@@ -8586,6 +8923,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、2",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 一、2",
         "order": 238,
         "excerpt": "公式 ，则 公式 。"
       },
@@ -8602,6 +8940,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、3",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 一、3",
         "order": 239,
         "excerpt": "设 3 阶矩阵 公式 ， 公式 ，如果 公式 ，则 公式 。"
       },
@@ -8618,6 +8957,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、4",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 一、4",
         "order": 240,
         "excerpt": "设 公式 为实对称矩阵， 公式 ， 公式 分别是属于 公式 的不同特征值 公式 与 公式 的特征向量，则 公式 。"
       },
@@ -8634,6 +8974,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、5",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 一、5",
         "order": 241,
         "excerpt": "设 公式 ，若 公式 ， 公式 ，则 公式 ， 公式 。"
       },
@@ -8650,6 +8991,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、6",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 一、6",
         "order": 242,
         "excerpt": "设 公式 是非齐次线性方程组 公式 的特解， 公式 是齐次线性方程组 公式 的基础解系，则以下命题中错误的是（ ）。<br A. 公式 是 公式 的一组线性无关解向量<br B. 公式 是 公式 的解"
       },
@@ -8666,6 +9008,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、7",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 一、7",
         "order": 243,
         "excerpt": "已知实二次型 公式 为正定二次型，则参数 公式 的取值范围是 。"
       },
@@ -8682,6 +9025,7 @@ export const EXAMS = [
         "source": "总复习题三 · 一、8",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 一、8",
         "order": 244,
         "excerpt": "设向量组 公式 线性无关，向量 公式 可以由向量组 公式 线性表出，向量 公式 不可由向量组 公式 线性表出，则对任意的常数 公式 ，有（ ）。<br A. 公式 线性相关<br B. 公式 线性相关"
       },
@@ -8698,6 +9042,7 @@ export const EXAMS = [
         "source": "总复习题三 · 二",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 二",
         "order": 245,
         "excerpt": "已知 公式 ，且 公式 ， 公式 满足 公式 ，求 公式 和 公式 。"
       },
@@ -8714,6 +9059,7 @@ export const EXAMS = [
         "source": "总复习题三 · 三",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 三",
         "order": 246,
         "excerpt": "设 公式 ， 公式 。已知线性方程组 公式 有无穷多解。<br （1）求 公式 ；<br （2）求方程组 公式 的通解。"
       },
@@ -8730,6 +9076,7 @@ export const EXAMS = [
         "source": "总复习题三 · 四",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 四",
         "order": 247,
         "excerpt": "设 公式 ，其中 公式 ， 公式 。问：<br （1）当 公式 为何值时 公式 不能相似对角化，并计算 公式 的值；<br （2）当 公式 时，证明 公式 可相似对角化，并求出可逆阵 公式 使得 公式"
       },
@@ -8746,6 +9093,7 @@ export const EXAMS = [
         "source": "总复习题三 · 五",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 五",
         "order": 248,
         "excerpt": "已知 公式 为二次型 公式 所对应的实对称矩阵，向量 公式 。<br （1）写出矩阵 公式 并求 公式 ；<br （2）求一个正交变换 公式 ，将二次型 公式 化为标准形，并写出标准形。"
       },
@@ -8762,6 +9110,7 @@ export const EXAMS = [
         "source": "总复习题三 · 六",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 六",
         "order": 249,
         "excerpt": "设 公式 为所有对角元之和为零的 2 阶实方阵， 公式 在矩阵的加法和数乘运算下构成实数域 公式 上的线性空间。设 公式 ，在 公式 上定义映射：对任意 公式 ， 公式 。<br （1）证明：映射 公"
       },
@@ -8778,6 +9127,7 @@ export const EXAMS = [
         "source": "总复习题三 · 七（1）",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 七（1）",
         "order": 250,
         "excerpt": "设向量 公式 线性无关，非零向量 公式 与 公式 都正交，试证：向量组 公式 线性无关。"
       },
@@ -8794,6 +9144,7 @@ export const EXAMS = [
         "source": "总复习题三 · 七（2）",
         "kind": "review",
         "bookSection": "review",
+        "bookRef": "总复习题三 · 七（2）",
         "order": 251,
         "excerpt": "若对 公式 矩阵 公式 ， 公式 矩阵 公式 有 公式 ，证明：<br （Ⅰ）齐次方程组 公式 与 公式 同解；<br （Ⅱ）对任意 公式 矩阵 公式 总有 公式 。"
       }
@@ -9184,7 +9535,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "1-1",
     "shortTitle": "1-1 行列式的定义",
-    "pages": "p1–p2"
+    "pages": "p1–p2",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p><strong>4 阶及 4 阶以上行列式可否用对角线法则？为什么？</strong></p>\n<p><strong>答</strong>：不可以。$n$ 阶行列式共有 $n!$ 项，而对角线法则只能画出 $2n$ 项：4 阶有 $4!=24$ 项，对角线只给出 $8$ 项，漏掉 $16$ 项；阶数越高漏得越多。对角线法则只是 $n=2,3$ 时定义式恰好能排成对角线形状的巧合。→ <a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>题型</th>\n<th>方法</th>\n<th>链接</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>二、三阶计算</td>\n<td>对角线法则</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></td>\n</tr>\n<tr>\n<td>逆序数</td>\n<td>逐个数「后面比它小的」</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></td>\n</tr>\n<tr>\n<td>一般项/符号</td>\n<td>列排列的逆序数</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-008\" data-wiki=\"行列式的定义\">行列式的定义</a></td>\n</tr>\n<tr>\n<td>三角、副对角</td>\n<td>直接读对角线，注意副对角符号</td>\n<td><a class=\"wiki-link\" href=\"#/learn/note/note-005\" data-wiki=\"特殊行列式计算技巧\">特殊行列式计算技巧</a></td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-1-2",
@@ -9215,7 +9568,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "1-2",
     "shortTitle": "1-2 行列式的性质",
-    "pages": "p3–p4"
+    "pages": "p3–p4",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>设 $n$ 阶行列式 $D=\\det(a_{ij})$，</p>\n<p>$$\nD_1=\\begin{vmatrix}\na_{n1}&\\cdots&a_{nn}\\\\\n\\vdots&&\\vdots\\\\\na_{11}&\\cdots&a_{1n}\n\\end{vmatrix},\\quad\nD_2=\\begin{vmatrix}\na_{1n}&\\cdots&a_{11}\\\\\n\\vdots&&\\vdots\\\\\na_{nn}&\\cdots&a_{n1}\n\\end{vmatrix},\\quad\nD_3=\\begin{vmatrix}\na_{nn}&\\cdots&a_{n1}\\\\\n\\vdots&&\\vdots\\\\\na_{1n}&\\cdots&a_{11}\n\\end{vmatrix}.\n$$</p>\n<p>问 $D$ 与 $D_1,D_2,D_3$ 之间的关系如何？</p>\n<p><strong>答</strong>：把行序完全颠倒需要 $\\frac{n(n-1)}{2}$ 次相邻对换，记 $s=(-1)^{\\frac{n(n-1)}{2}}$。则</p>\n<ul>\n<li>$D_1=sD$（只颠倒行序）；</li>\n<li>$D_2=sD$（只颠倒列序）；</li>\n<li>$D_3=s^2D=D$（行列都颠倒）。</li>\n</ul>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-009\" data-wiki=\"行列式的性质\">行列式的性质</a>（对换变号）</p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>看到什么</th>\n<th>用哪条</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>整行有公因子</td>\n<td>提一次；整矩阵提 $k$ 是 $k^n$</td>\n</tr>\n<tr>\n<td>某行是两项和</td>\n<td>拆成两个行列式</td>\n</tr>\n<tr>\n<td>想造零</td>\n<td>倍加，值不变</td>\n</tr>\n<tr>\n<td>两行相同/成比例</td>\n<td>直接判 0</td>\n</tr>\n<tr>\n<td>行序、列序颠倒</td>\n<td>数对换次数，定符号</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-1\" data-wiki=\"1-1 行列式的定义\">1-1 行列式的定义</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-3\" data-wiki=\"1-3 行列式的计算\">1-3 行列式的计算</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-1-3",
@@ -9247,7 +9602,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "1-3",
     "shortTitle": "1-3 行列式的计算",
-    "pages": "p5–p8"
+    "pages": "p5–p8",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>题型</th>\n<th>第一反应</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>求 $A_{i1}$ 的组合</td>\n<td>把第 $i$ 行换成系数，造新行列式</td>\n</tr>\n<tr>\n<td>各行和相等</td>\n<td>全加到第 1 列，提公因子</td>\n</tr>\n<tr>\n<td>形如 $1,x,x^2,\\dots$</td>\n<td>范德蒙德</td>\n</tr>\n<tr>\n<td>三对角</td>\n<td>按第一行展开得递推</td>\n</tr>\n<tr>\n<td>每行是同一个低次多项式</td>\n<td>列线性相关，行列式为 0</td>\n</tr>\n<tr>\n<td>只有对角与两角非零</td>\n<td>展开，注意副对角符号</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-2\" data-wiki=\"1-2 行列式的性质\">1-2 行列式的性质</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-4\" data-wiki=\"1-4 行列式测验卷\">1-4 行列式测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-1-4",
@@ -9282,7 +9639,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "1-4",
     "shortTitle": "1-4 行列式测验卷",
-    "pages": "p9–p12"
+    "pages": "p9–p12",
+    "summaryHtml": "<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心手法</th>\n<th>一句话提醒</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>定义式找唯一非零项</td>\n<td>循环移位的符号是 $(-1)^{n-1}$</td>\n</tr>\n<tr>\n<td>2</td>\n<td>副对角线</td>\n<td>符号 $(-1)^{n(n-1)/2}$</td>\n</tr>\n<tr>\n<td>3</td>\n<td>代数余子式之和</td>\n<td>换成全 1 行，看是否两行相同</td>\n</tr>\n<tr>\n<td>4(1)</td>\n<td>列差、行差</td>\n<td>化成单位下三角</td>\n</tr>\n<tr>\n<td>4(2)</td>\n<td>行列式引理</td>\n<td>先提 $b_i$，再 $1+v^Tu$</td>\n</tr>\n<tr>\n<td>4(3)</td>\n<td>退化范德蒙德</td>\n<td>$(a-b)^3$</td>\n</tr>\n<tr>\n<td>4(4)</td>\n<td>范德蒙德升阶</td>\n<td>多一个 $(a+b+c+d)$</td>\n</tr>\n<tr>\n<td>4(5)</td>\n<td>副对角分块</td>\n<td>每块 $2\\times2$，符号为 $+1$</td>\n</tr>\n<tr>\n<td>5</td>\n<td>根 + 比较首项系数</td>\n<td>$K$ 是 $\\lambda$ 的范德蒙德</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-1-3\" data-wiki=\"1-3 行列式的计算\">1-3 行列式的计算</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-1\" data-wiki=\"2-1 矩阵的基本运算\">2-1 矩阵的基本运算</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-006\" data-wiki=\"第1章 行列式\">第1章 行列式</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-2-1",
@@ -9316,7 +9675,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "2-1",
     "shortTitle": "2-1 矩阵的基本运算",
-    "pages": "p13–p14"
+    "pages": "p13–p14",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>矩阵 $\\begin{pmatrix}\\cos\\varphi&-\\sin\\varphi\\\\\\sin\\varphi&\\cos\\varphi\\end{pmatrix}$ 对应的线性变换</p>\n<p>$$\n\\begin{cases}\nx_1=x\\cos\\varphi-y\\sin\\varphi,\\\\\ny_1=x\\sin\\varphi+y\\cos\\varphi\n\\end{cases}\n$$</p>\n<p>有什么几何意义？</p>\n<p><strong>答</strong>：这是把平面向量<strong>绕原点逆时针旋转角 $\\varphi$</strong> 的旋转变换；它保持长度和夹角不变，行列式为 $\\cos^2\\varphi+\\sin^2\\varphi=1$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>运算</th>\n<th>合法条件</th>\n<th>结果型</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$A+B$</td>\n<td>同型</td>\n<td>同型</td>\n</tr>\n<tr>\n<td>$kA$</td>\n<td>任意</td>\n<td>同型</td>\n</tr>\n<tr>\n<td>$AB$</td>\n<td>$A$ 的列数 $=$ $B$ 的行数</td>\n<td>$m\\times s$</td>\n</tr>\n<tr>\n<td>$AB$ 与 $BA$</td>\n<td>同型时才可能比较</td>\n<td>一般不相等</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-2-2",
@@ -9353,7 +9714,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "2-2",
     "shortTitle": "2-2 矩阵的乘法与转置",
-    "pages": "p15–p16"
+    "pages": "p15–p16",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>由上一题你可以总结出哪些常用的计算 $A^k$ 的方法？</p>\n<p><strong>答</strong>：</p>\n<ol>\n<li><strong>拆成 $A=\\lambda E+N$</strong>，用二项式定理（$N$ 幂零）；</li>\n<li><strong>找规律</strong>：算 $A^2,A^3$，猜 $A^k$ 再归纳；</li>\n<li><strong>秩一矩阵</strong>：$A=\\alpha\\beta^T$，则 $A^k=(\\beta^T\\alpha)^{k-1}A$；</li>\n<li><strong>对角化</strong>：$A=P\\Lambda P^{-1}$，则 $A^k=P\\Lambda^kP^{-1}$（见 <a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a>）；</li>\n<li><strong>最小多项式/递推</strong>：由 $A^2=pA+qE$ 降阶。</li>\n</ol>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>易错点</th>\n<th>正确写法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$(AB)^T=A^TB^T$</td>\n<td>$(AB)^T=B^TA^T$</td>\n</tr>\n<tr>\n<td>$(A+B)^2=A^2+2AB+B^2$</td>\n<td>中间是 $AB+BA$</td>\n</tr>\n<tr>\n<td>$AB=O\\Rightarrow A=O$ 或 $B=O$</td>\n<td>有非零零因子</td>\n</tr>\n<tr>\n<td>$AB=BA$</td>\n<td>一般不成立</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-1\" data-wiki=\"2-1 矩阵的基本运算\">2-1 矩阵的基本运算</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-3\" data-wiki=\"2-3 矩阵的可逆性\">2-3 矩阵的可逆性</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-2-3",
@@ -9392,7 +9755,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "2-3",
     "shortTitle": "2-3 矩阵的可逆性",
-    "pages": "p17–p20"
+    "pages": "p17–p20",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>方阵 $A$ 的可逆性及逆阵与非零数 $a$ 的倒数之间有何异同？（从定义、判定及性质等方面进行比较）</p>\n<p><strong>答</strong>：</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>数 $a\\ne0$</th>\n<th>矩阵 $A$</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>定义</td>\n<td>$a\\cdot\\frac1a=1$</td>\n<td>$AB=BA=E$</td>\n</tr>\n<tr>\n<td>判定</td>\n<td>$a\\ne0$</td>\n<td>$\\lvert A\\rvert\\ne0$（$R(A)=n$）</td>\n</tr>\n<tr>\n<td>唯一性</td>\n<td>倒数唯一</td>\n<td>逆矩阵唯一</td>\n</tr>\n<tr>\n<td>运算</td>\n<td>$(ab)^{-1}=a^{-1}b^{-1}$</td>\n<td>$(AB)^{-1}=B^{-1}A^{-1}$（<strong>反序</strong>）</td>\n</tr>\n<tr>\n<td>加法</td>\n<td>无「和的倒数」公式</td>\n<td>$(A+B)^{-1}\\ne A^{-1}+B^{-1}$</td>\n</tr>\n<tr>\n<td>特殊情况</td>\n<td>不存在 $a=0$ 的倒数</td>\n<td>不可逆矩阵即「矩阵里的 0」</td>\n</tr>\n</tbody></table>\n<p>→ <a class=\"wiki-link\" href=\"#/learn/note/note-016\" data-wiki=\"逆矩阵\">逆矩阵</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>题型</th>\n<th>第一步</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>证明可逆</td>\n<td>凑 $AB=E$，或证 $\\lvert A\\rvert\\ne0$</td>\n</tr>\n<tr>\n<td>求逆</td>\n<td>二阶公式 / $(A\\mid E)$ 行变换 / $A^*/\\lvert A\\rvert$</td>\n</tr>\n<tr>\n<td>矩阵方程</td>\n<td>移项成 $AX=B$，再左乘 $A^{-1}$</td>\n</tr>\n<tr>\n<td>含 $A^*$</td>\n<td>先换成 $|A|A^{-1}$ 或取行列式</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-2\" data-wiki=\"2-2 矩阵的乘法与转置\">2-2 矩阵的乘法与转置</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-4\" data-wiki=\"2-4 矩阵的分块表示\">2-4 矩阵的分块表示</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-2-4",
@@ -9425,7 +9790,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "2-4",
     "shortTitle": "2-4 矩阵的分块表示",
-    "pages": "p21–p22"
+    "pages": "p21–p22",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>设 $A_i$ 是 $n_i$ 阶方阵（$i=1,\\cdots,t$），试讨论</p>\n<p>$$\nA=\\begin{pmatrix}\n&&&A_1\\\\\n&&\\cdot&\\\\\n&A_t&&\n\\end{pmatrix}\n$$</p>\n<p>的可逆性；在 $A$ 可逆时，其逆阵是何形式？</p>\n<p><strong>答</strong>：$A$ 是<strong>副对角分块矩阵</strong>。按分块行列式，</p>\n<p>$$\n|A|=(-1)^{\\sigma}|A_1|\\cdots|A_t|,\n$$</p>\n<p>其中 $\\sigma$ 由块的位置决定（把副对角块换到对角所需的对换次数）。因此</p>\n<p>$$\nA\\text{ 可逆}\\iff |A_i|\\ne0\\ (i=1,\\dots,t).\n$$</p>\n<p>可逆时，逆矩阵仍是副对角分块，块取逆并按相反顺序排列：</p>\n<p>$$\nA^{-1}=\\begin{pmatrix}\n&&&A_t^{-1}\\\\\n&&\\cdot&\\\\\n&A_1^{-1}&&\n\\end{pmatrix}.\n$$</p>\n<p><strong>考点</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-011\" data-wiki=\"分块矩阵\">分块矩阵</a>（副对角分块）</p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>分块形状</th>\n<th>行列式</th>\n<th>逆</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>对角 $\\operatorname{diag}(A_i)$</td>\n<td>$\\prod\\lvert A_i\\rvert$</td>\n<td>$\\operatorname{diag}(A_i^{-1})$</td>\n</tr>\n<tr>\n<td>副对角</td>\n<td>$(-1)^\\sigma\\prod\\lvert A_i\\rvert$</td>\n<td>副对角，块逆反序</td>\n</tr>\n<tr>\n<td>上/下三角分块</td>\n<td>对角块行列式之积</td>\n<td>逐块回代</td>\n</tr>\n<tr>\n<td>$\\begin{pmatrix}O&A\\\\B&O\\end{pmatrix}$</td>\n<td>$(-1)^{n^2}\\lvert A\\rvert\\lvert B\\rvert$</td>\n<td>$\\begin{pmatrix}O&B^{-1}\\\\A^{-1}&O\\end{pmatrix}$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-3\" data-wiki=\"2-3 矩阵的可逆性\">2-3 矩阵的可逆性</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-5\" data-wiki=\"2-5 矩阵及其运算测验卷\">2-5 矩阵及其运算测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-2-5",
@@ -9462,7 +9829,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "2-5",
     "shortTitle": "2-5 矩阵及其运算测验卷",
-    "pages": "p23–p26"
+    "pages": "p23–p26",
+    "summaryHtml": "<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心手法</th>\n<th>陷阱</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>秩一矩阵平方</td>\n<td>$(\\alpha^T\\alpha)^2=\\alpha^T\\alpha\\cdot\\alpha^T\\alpha$ 要算成 $\\frac12\\alpha^T\\alpha$</td>\n</tr>\n<tr>\n<td>2</td>\n<td>$AA^T=\\lvert A\\rvert E$</td>\n<td>先排除 $\\lvert A\\rvert=0$</td>\n</tr>\n<tr>\n<td>3</td>\n<td>提取公因式 $(E-A)$</td>\n<td>只能推出 $E-A$ 可逆</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$B=AM$</td>\n<td>$M$ 是范德蒙德</td>\n</tr>\n<tr>\n<td>5</td>\n<td>周期 $A^4=E$</td>\n<td>$2008$ 被 4 整除</td>\n</tr>\n<tr>\n<td>6</td>\n<td>$A^*=4A^{-1}$</td>\n<td>先化掉 $A^*$</td>\n</tr>\n<tr>\n<td>7</td>\n<td>$B^*=\\lvert B\\rvert B^{-1}$</td>\n<td>分块求逆</td>\n</tr>\n<tr>\n<td>8</td>\n<td>$AA^*=\\lvert A\\rvert E$</td>\n<td>反证</td>\n</tr>\n<tr>\n<td>9</td>\n<td>分块乘法</td>\n<td>左下块用 $A^*A=\\lvert A\\rvert E$</td>\n</tr>\n<tr>\n<td>10</td>\n<td>$A^*=-A^T$ + 展开</td>\n<td>先证 $\\lvert A\\rvert<0$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-2-4\" data-wiki=\"2-4 矩阵的分块表示\">2-4 矩阵的分块表示</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-1\" data-wiki=\"3-1 矩阵的初等变换\">3-1 矩阵的初等变换</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-015\" data-wiki=\"第2章 矩阵及其运算\">第2章 矩阵及其运算</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-3-1",
@@ -9494,7 +9863,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "3-1",
     "shortTitle": "3-1 矩阵的初等变换",
-    "pages": "p27–p28"
+    "pages": "p27–p28",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>目标</th>\n<th>操作</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>化行最简形</td>\n<td>自上而下选主元，再自下而上回代消元</td>\n</tr>\n<tr>\n<td>求 $P$ 使 $PA=$ 最简形</td>\n<td>对 $(A\\mid E)$ 同步行变换</td>\n</tr>\n<tr>\n<td>求 $A^{-1}$</td>\n<td>对 $(A\\mid E)$ 行变换</td>\n</tr>\n<tr>\n<td>解 $AX=B$</td>\n<td>对 $(A\\mid B)$ 行变换，或 $X=A^{-1}B$</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-3-2",
@@ -9526,7 +9897,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "3-2",
     "shortTitle": "3-2 矩阵的秩",
-    "pages": "p29–p30"
+    "pages": "p29–p30",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>结论</th>\n<th>用法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$R(PAQ)=R(A)$（$P,Q$ 可逆）</td>\n<td>初等变换求秩</td>\n</tr>\n<tr>\n<td>$R(AB)\\le\\min\\{R(A),R(B)\\}$</td>\n<td>判断乘积秩的上界</td>\n</tr>\n<tr>\n<td>$AB=O\\Rightarrow R(A)+R(B)\\le n$</td>\n<td>证明秩和的上界</td>\n</tr>\n<tr>\n<td>$R(A+B)\\le R(A)+R(B)$</td>\n<td>证明秩和的下界（配合 $A+B=E$）</td>\n</tr>\n<tr>\n<td>最高阶非零子式</td>\n<td>求秩、证明秩</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-1\" data-wiki=\"3-1 矩阵的初等变换\">3-1 矩阵的初等变换</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-3\" data-wiki=\"3-3 线性方程组的求解\">3-3 线性方程组的求解</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-019\" data-wiki=\"第3章 矩阵的初等变换与线性方程组\">第3章 矩阵的初等变换与线性方程组</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-3-3",
@@ -9557,7 +9930,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "3-3",
     "shortTitle": "3-3 线性方程组的求解",
-    "pages": "p31–p32"
+    "pages": "p31–p32",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>秩的关系</th>\n<th>解的情况</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$R(A)<R(A,b)$</td>\n<td>无解</td>\n</tr>\n<tr>\n<td>$R(A)=R(A,b)=n$</td>\n<td>唯一解</td>\n</tr>\n<tr>\n<td>$R(A)=R(A,b)<n$</td>\n<td>无穷多解，自由变量 $n-R(A)$ 个</td>\n</tr>\n<tr>\n<td>齐次 $R(A)=n$</td>\n<td>只有零解</td>\n</tr>\n<tr>\n<td>齐次 $R(A)<n$</td>\n<td>有非零解，基础解系 $n-R(A)$ 个</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-2\" data-wiki=\"3-2 矩阵的秩\">3-2 矩阵的秩</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-4\" data-wiki=\"3-4 初等变换与方程组测验卷\">3-4 初等变换与方程组测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-019\" data-wiki=\"第3章 矩阵的初等变换与线性方程组\">第3章 矩阵的初等变换与线性方程组</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-3-4",
@@ -9596,7 +9971,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "3-4",
     "shortTitle": "3-4 初等变换与方程组测验卷",
-    "pages": "p33–p38"
+    "pages": "p33–p38",
+    "summaryHtml": "<h2>五、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>左行右列，注意顺序</td>\n</tr>\n<tr>\n<td>2</td>\n<td>分块矩阵是 $(n+1)$ 阶，秩不够</td>\n</tr>\n<tr>\n<td>3</td>\n<td>$R(AB)\\le n$，$m>n$ 则降秩</td>\n</tr>\n<tr>\n<td>4</td>\n<td>可逆不改变秩</td>\n</tr>\n<tr>\n<td>5</td>\n<td>初等矩阵可逆且逆仍初等</td>\n</tr>\n<tr>\n<td>6</td>\n<td>$(A+E)(A-3E)=O$ + 差为 $4E$</td>\n</tr>\n<tr>\n<td>7</td>\n<td>行最简形写通解</td>\n</tr>\n<tr>\n<td>8</td>\n<td>$X=BA^{-1}$</td>\n</tr>\n<tr>\n<td>9</td>\n<td>先算 $|A|=(1-\\lambda)(10-\\lambda)$</td>\n</tr>\n<tr>\n<td>10</td>\n<td>$a=1$ 无解，$a=-2$ 无穷多</td>\n</tr>\n<tr>\n<td>11</td>\n<td>$P^{-1}(A_1B_1)Q^{-1}$</td>\n</tr>\n<tr>\n<td>12</td>\n<td>秩一 = 外积</td>\n</tr>\n<tr>\n<td>13</td>\n<td>$R(AX)\\le R(A)$</td>\n</tr>\n<tr>\n<td>14</td>\n<td>解空间维数之和 $>n$</td>\n</tr>\n<tr>\n<td>15</td>\n<td>原题条件不足，需 $s>n$</td>\n</tr>\n<tr>\n<td>16</td>\n<td>自由变量回代</td>\n</tr>\n<tr>\n<td>17</td>\n<td>$AA^*=\\lvert A\\rvert E$ 夹逼</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-3-3\" data-wiki=\"3-3 线性方程组的求解\">3-3 线性方程组的求解</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-1\" data-wiki=\"4-1 向量的线性组合与线性表示\">4-1 向量的线性组合与线性表示</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-019\" data-wiki=\"第3章 矩阵的初等变换与线性方程组\">第3章 矩阵的初等变换与线性方程组</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-4-1",
@@ -9629,7 +10006,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "4-1",
     "shortTitle": "4-1 向量的线性组合与线性表示",
-    "pages": "p39–p40"
+    "pages": "p39–p40",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>如何从线性方程组的角度来看待「向量组 $B:\\beta_1,\\cdots,\\beta_s$ 可由向量组 $A:\\alpha_1,\\cdots,\\alpha_n$ 线性表示」？</p>\n<p><strong>答</strong>：把 $A$ 的向量作列组成矩阵 $A$，把每个 $\\beta_j$ 作列。$\\beta_j$ 可由 $A$ 表示 $\\iff$ 方程组 $Ax=\\beta_j$ 有解。于是「$B$ 可由 $A$ 表示」$\\iff$ 矩阵方程 $AX=B$ 有解 $\\iff R(A)=R(A,B)$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-026\" data-wiki=\"线性组合与线性表示\">线性组合与线性表示</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-012\" data-wiki=\"矩阵方程\">矩阵方程</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>说法</th>\n<th>等价条件</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$\\beta$ 可由 $A$ 表示</td>\n<td>$R(A)=R(A,\\beta)$</td>\n</tr>\n<tr>\n<td>表示唯一</td>\n<td>$R(A)=R(A,\\beta)=n$（$A$ 的列数）</td>\n</tr>\n<tr>\n<td>表示不唯一</td>\n<td>$R(A)=R(A,\\beta)<n$</td>\n</tr>\n<tr>\n<td>$B$ 可由 $A$ 表示</td>\n<td>$R(A)=R(A,B)$，即 $R(B)\\le R(A)$</td>\n</tr>\n<tr>\n<td>$A$ 与 $B$ 等价</td>\n<td>$R(A)=R(B)=R(A,B)$</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-4-2",
@@ -9663,7 +10042,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "4-2",
     "shortTitle": "4-2 向量的线性相关性",
-    "pages": "p41–p42"
+    "pages": "p41–p42",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>判定对象</th>\n<th>方法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$n$ 个 $n$ 维向量</td>\n<td>行列式是否为 0</td>\n</tr>\n<tr>\n<td>个数 $>$ 维数</td>\n<td>必相关</td>\n</tr>\n<tr>\n<td>含参数</td>\n<td>算行列式，解方程</td>\n</tr>\n<tr>\n<td>抽象向量组</td>\n<td>设组合为 0，用已知无关性推系数为 0</td>\n</tr>\n<tr>\n<td>部分和</td>\n<td>乘一个可逆三角矩阵</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-1\" data-wiki=\"4-1 向量的线性组合与线性表示\">4-1 向量的线性组合与线性表示</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-3\" data-wiki=\"4-3 向量组的秩\">4-3 向量组的秩</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-4-3",
@@ -9697,7 +10078,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "4-3",
     "shortTitle": "4-3 向量组的秩",
-    "pages": "p43–p44"
+    "pages": "p43–p44",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>全体 $n$ 维向量所构成的向量组记为 $\\mathbb R^n$，求 $\\mathbb R^n$ 的一个最大线性无关组及 $\\mathbb R^n$ 的秩。</p>\n<p><strong>答</strong>：取标准单位向量</p>\n<p>$$\ne_1=(1,0,\\dots,0)^T,\\ \\dots,\\ e_n=(0,\\dots,0,1)^T.\n$$</p>\n<p>它们线性无关，且任意 $n$ 维向量 $x=(x_1,\\dots,x_n)^T=x_1e_1+\\cdots+x_ne_n$ 都可由它们表示，故 $\\{e_1,\\dots,e_n\\}$ 是一个最大无关组，$\\mathbb R^n$ 的秩为 $n$（即维数）。→ <a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>目标</th>\n<th>操作</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>求向量组的秩</td>\n<td>以向量为列作矩阵，行变换数非零行</td>\n</tr>\n<tr>\n<td>找最大无关组</td>\n<td>主元所在的列</td>\n</tr>\n<tr>\n<td>表示其余向量</td>\n<td>行最简形中主元列之外的分量就是系数</td>\n</tr>\n<tr>\n<td>含参数</td>\n<td>先让秩「掉下来」，再回代验证</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-2\" data-wiki=\"4-2 向量的线性相关性\">4-2 向量的线性相关性</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-4\" data-wiki=\"4-4 向量空间与线性方程组解的结构\">4-4 向量空间与线性方程组解的结构</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-4-4",
@@ -9731,7 +10114,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "4-4",
     "shortTitle": "4-4 向量空间与线性方程组解的结构",
-    "pages": "p45–p48"
+    "pages": "p45–p48",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>设 $n$ 元非齐次线性方程组 $Ax=b$ 的全体解所构成的解集为 $S$，问向量组 $S$ 的秩是多少？</p>\n<p><strong>答</strong>：$S$ 不是向量空间，但 $S=\\eta^*+N(A)$。其中 $N(A)$ 的维数为 $n-R(A)$。$S$ 中线性无关向量的最大个数为 $n-R(A)+1$（特解加上基础解系），故「解集的秩」为 $n-R(A)+1$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-022\" data-wiki=\"基础解系与解的结构\">基础解系与解的结构</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>对象</th>\n<th>维数/结构</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>$Ax=0$ 的解空间</td>\n<td>$n-R(A)$</td>\n</tr>\n<tr>\n<td>$Ax=0$ 的基础解系</td>\n<td>含 $n-R(A)$ 个向量</td>\n</tr>\n<tr>\n<td>$Ax=b$ 的通解</td>\n<td>特解 + 齐次通解</td>\n</tr>\n<tr>\n<td>解集的秩</td>\n<td>$n-R(A)+1$</td>\n</tr>\n<tr>\n<td>过渡矩阵</td>\n<td>$(\\beta)=(\\alpha)P$，$P=A^{-1}B$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-3\" data-wiki=\"4-3 向量组的秩\">4-3 向量组的秩</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-5\" data-wiki=\"4-5 向量组测验卷\">4-5 向量组测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-4-5",
@@ -9769,7 +10154,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "4-5",
     "shortTitle": "4-5 向量组测验卷",
-    "pages": "p49–p54"
+    "pages": "p49–p54",
+    "summaryHtml": "<h2>四、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>$R(AB)\\le R(A)$，$AB=E$ 逼出满行秩</td>\n</tr>\n<tr>\n<td>2</td>\n<td>按 $\\alpha\\pm\\beta$ 重新分组</td>\n</tr>\n<tr>\n<td>3</td>\n<td>表示的秩不等式</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$B$ 的列在 $N(A)$ 中</td>\n</tr>\n<tr>\n<td>5</td>\n<td>特解 + 基础解系</td>\n</tr>\n<tr>\n<td>6</td>\n<td>$n-r=4$ 不是 $r=4$</td>\n</tr>\n<tr>\n<td>7</td>\n<td>秩夹逼 + 反证</td>\n</tr>\n<tr>\n<td>8</td>\n<td>解空间维数 3</td>\n</tr>\n<tr>\n<td>9</td>\n<td>先看 $k-4$ 是否为零</td>\n</tr>\n<tr>\n<td>10</td>\n<td>循环矩阵行列式</td>\n</tr>\n<tr>\n<td>11</td>\n<td>差向量构成 $N(A)$ 的基</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-4-4\" data-wiki=\"4-4 向量空间与线性方程组解的结构\">4-4 向量空间与线性方程组解的结构</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-1\" data-wiki=\"5-1 向量的内积与正交\">5-1 向量的内积与正交</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-024\" data-wiki=\"第4章 向量组的线性相关性\">第4章 向量组的线性相关性</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-5-1",
@@ -9798,7 +10185,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "5-1",
     "shortTitle": "5-1 向量的内积与正交",
-    "pages": "p55–p56"
+    "pages": "p55–p56",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>用施密特正交化将向量组 $\\alpha_1,\\alpha_2,\\alpha_3$ 标准正交化的过程的几何意义是什么？</p>\n<p><strong>答</strong>：先取 $\\beta_1=\\alpha_1$；再把 $\\alpha_2$ 投影到 $\\beta_1$ 上并减掉，得到与 $\\beta_1$ 垂直的分量；再把 $\\alpha_3$ 投影到 $\\beta_1,\\beta_2$ 张成的平面上并减掉，得到与平面垂直的分量。最后各自单位化。几何上就是<strong>逐次减去已有方向上的投影，只保留新方向</strong>。→ <a class=\"wiki-link\" href=\"#/learn/note/note-028\" data-wiki=\"内积与正交\">内积与正交</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>概念</th>\n<th>公式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>长度</td>\n<td>$\\lVert x\\rVert=\\sqrt{x^Tx}$</td>\n</tr>\n<tr>\n<td>正交</td>\n<td>$x^Ty=0$</td>\n</tr>\n<tr>\n<td>正交矩阵</td>\n<td>$A^TA=E$，$\\lvert A\\rvert=\\pm1$</td>\n</tr>\n<tr>\n<td>正交变换</td>\n<td>保持长度与夹角</td>\n</tr>\n<tr>\n<td>Householder</td>\n<td>$H=E-2xx^T$（$x^Tx=1$）</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-5-2",
@@ -9830,7 +10219,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "5-2",
     "shortTitle": "5-2 矩阵的特征值与特征向量",
-    "pages": "p57–p58"
+    "pages": "p57–p58",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>设 $\\lambda_1\\ne\\lambda_2$ 是 $A$ 的两个不同特征值，$p_1,\\cdots,p_s$ 和 $q_1,\\cdots,q_t$ 分别是 $\\lambda_1$ 与 $\\lambda_2$ 的线性无关的特征向量。问向量组 $p_1,\\cdots,p_s,q_1,\\cdots,q_t$ 的线性相关性如何？</p>\n<p><strong>答</strong>：整体线性无关。因为不同特征值的特征向量组之间不会出现非平凡线性关系；若</p>\n<p>$$\n\\sum k_ip_i+\\sum l_jq_j=0,\n$$</p>\n<p>左乘 $A$ 得 $\\lambda_1\\sum k_ip_i+\\lambda_2\\sum l_jq_j=0$，与原式相减得 $(\\lambda_1-\\lambda_2)\\sum k_ip_i=0$，故 $k_i=0$，同理 $l_j=0$。→ <a class=\"wiki-link\" href=\"#/learn/note/note-032\" data-wiki=\"相似矩阵与对角化\">相似矩阵与对角化</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>结论</th>\n<th>公式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>特征值之和</td>\n<td>$\\operatorname{tr}(A)$</td>\n</tr>\n<tr>\n<td>特征值之积</td>\n<td>$\\lvert A\\rvert$</td>\n</tr>\n<tr>\n<td>$A^*$ 的特征值</td>\n<td>$\\lvert A\\rvert/\\lambda$</td>\n</tr>\n<tr>\n<td>$\\varphi(A)$ 的特征值</td>\n<td>$\\varphi(\\lambda)$</td>\n</tr>\n<tr>\n<td>不同特征值的特征向量</td>\n<td>线性无关</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-1\" data-wiki=\"5-1 向量的内积与正交\">5-1 向量的内积与正交</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-3\" data-wiki=\"5-3 矩阵的相似对角化\">5-3 矩阵的相似对角化</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-5-3",
@@ -9863,7 +10254,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "5-3",
     "shortTitle": "5-3 矩阵的相似对角化",
-    "pages": "p59–p60"
+    "pages": "p59–p60",
+    "summaryHtml": "<h2>三、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>判定</th>\n<th>条件</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>相似的必要条件</td>\n<td>秩、行列式、迹、特征值相同</td>\n</tr>\n<tr>\n<td>可对角化</td>\n<td>$n$ 个线性无关特征向量；每个重根的几何重数 = 代数重数</td>\n</tr>\n<tr>\n<td>实对称</td>\n<td>一定可正交对角化</td>\n</tr>\n<tr>\n<td>求 $A$</td>\n<td>$A=P\\Lambda P^{-1}$</td>\n</tr>\n<tr>\n<td>求 $A^k$</td>\n<td>$A^k=P\\Lambda^kP^{-1}$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-2\" data-wiki=\"5-2 矩阵的特征值与特征向量\">5-2 矩阵的特征值与特征向量</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-4\" data-wiki=\"5-4 二次型及其标准形\">5-4 二次型及其标准形</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-5-4",
@@ -9896,7 +10289,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "5-4",
     "shortTitle": "5-4 二次型及其标准形",
-    "pages": "p61–p62"
+    "pages": "p61–p62",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>二次型 $f=x^TAx$ 在 $\\|x\\|=1$ 时的最大值为矩阵 $A$ 的最大特征值，为什么？</p>\n<p><strong>答</strong>：实对称矩阵 $A$ 可正交对角化 $A=Q\\Lambda Q^T$。令 $y=Q^Tx$，则 $\\|y\\|=\\|x\\|=1$，且</p>\n<p>$$\nf=x^TAx=y^T\\Lambda y=\\sum\\lambda_iy_i^2\n\\le\\lambda_{\\max}\\sum y_i^2=\\lambda_{\\max}.\n$$</p>\n<p>取 $x$ 为 $\\lambda_{\\max}$ 对应的单位特征向量时取等号。→ <a class=\"wiki-link\" href=\"#/learn/note/note-027\" data-wiki=\"二次型与标准形\">二次型与标准形</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-030\" data-wiki=\"正定二次型\">正定二次型</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>目标</th>\n<th>方法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>写二次型矩阵</td>\n<td>对角元照抄，非对角元取一半</td>\n</tr>\n<tr>\n<td>化标准形</td>\n<td>正交变换（特征值）或配方法</td>\n</tr>\n<tr>\n<td>判正定</td>\n<td>顺序主子式 / 特征值 / 正惯性指数</td>\n</tr>\n<tr>\n<td>求最值</td>\n<td>最大（小）特征值</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-3\" data-wiki=\"5-3 矩阵的相似对角化\">5-3 矩阵的相似对角化</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-5\" data-wiki=\"5-5 相似矩阵及二次型测验卷\">5-5 相似矩阵及二次型测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-5-5",
@@ -9933,7 +10328,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "5-5",
     "shortTitle": "5-5 相似矩阵及二次型测验卷",
-    "pages": "p63–p70"
+    "pages": "p63–p70",
+    "summaryHtml": "<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>$\\lvert A+E\\rvert=-\\lvert A+E\\rvert$</td>\n</tr>\n<tr>\n<td>2</td>\n<td>各行和相等 + 零和子空间</td>\n</tr>\n<tr>\n<td>3</td>\n<td>特征值与行列式</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$A^{-1}$ 与 $A$ 同特征向量</td>\n</tr>\n<tr>\n<td>5</td>\n<td>$A=P\\Lambda P^{-1}$，$\\Lambda^2=E$</td>\n</tr>\n<tr>\n<td>6</td>\n<td>行和给 3，零空间给 0</td>\n</tr>\n<tr>\n<td>7</td>\n<td>重根几何重数</td>\n</tr>\n<tr>\n<td>8</td>\n<td>$Ap=\\lambda p$ 逐分量</td>\n</tr>\n<tr>\n<td>9</td>\n<td>$A^*x=\\lambda x\\Rightarrow Ax=x/\\lambda$</td>\n</tr>\n<tr>\n<td>10</td>\n<td>正交变换，系数是特征值</td>\n</tr>\n<tr>\n<td>11</td>\n<td>迹与行列式反求</td>\n</tr>\n<tr>\n<td>12</td>\n<td>二重根 + 可对角化</td>\n</tr>\n<tr>\n<td>13</td>\n<td>特征值 $0,-2$，平移后正定</td>\n</tr>\n<tr>\n<td>14</td>\n<td>秩一矩阵</td>\n</tr>\n<tr>\n<td>15</td>\n<td>$Bx=0$ 的非零解</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-5-4\" data-wiki=\"5-4 二次型及其标准形\">5-4 二次型及其标准形</a> ｜ <strong>下一章</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-1\" data-wiki=\"6-1 线性空间\">6-1 线性空间</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-033\" data-wiki=\"第5章 相似矩阵及二次型\">第5章 相似矩阵及二次型</a></p>\n",
+    "summaryTitle": "整卷复盘"
   },
   {
     "id": "book-6-1",
@@ -9964,7 +10361,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "6-1",
     "shortTitle": "6-1 线性空间",
-    "pages": "p71–p73"
+    "pages": "p71–p73",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>任何 $n$ 维线性空间均与 $\\mathbb R^n$ 同构，为什么？</p>\n<p><strong>答</strong>：取 $V$ 的一组基 $\\alpha_1,\\dots,\\alpha_n$，每个向量 $x$ 对应其坐标 $(x_1,\\dots,x_n)^T\\in\\mathbb R^n$。这个映射保持加法与数乘（线性），且是一一对应，故是同构。→ <a class=\"wiki-link\" href=\"#/learn/note/note-036\" data-wiki=\"线性空间\">线性空间</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-037\" data-wiki=\"维数基与坐标\">维数基与坐标</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>任务</th>\n<th>方法</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>判子空间</td>\n<td>非空 + 对加法、数乘封闭</td>\n</tr>\n<tr>\n<td>求基与维数</td>\n<td>找极大无关组</td>\n</tr>\n<tr>\n<td>求坐标</td>\n<td>解线性方程组</td>\n</tr>\n<tr>\n<td>求过渡矩阵</td>\n<td>$P=A^{-1}B$</td>\n</tr>\n<tr>\n<td>坐标变换</td>\n<td>$x=Py$</td>\n</tr>\n</tbody></table>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-6-2",
@@ -9998,7 +10397,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "6-2",
     "shortTitle": "6-2 线性变换及其矩阵表示",
-    "pages": "p75–p76"
+    "pages": "p75–p76",
+    "summaryHtml": "<h2>三、思考题</h2>\n<p>由上一题，你可否看出线性空间 $V_n$ 中的线性变换 $T$ 的像空间与核空间的维数之间有何关系？</p>\n<p><strong>答</strong>：维数定理</p>\n<p>$$\n\\dim\\operatorname{Im}T+\\dim\\ker T=\\dim V_n=n.\n$$</p>\n<p>这是「秩 + 零度 = 维数」的抽象版本。→ <a class=\"wiki-link\" href=\"#/learn/note/note-035\" data-wiki=\"线性变换及其矩阵\">线性变换及其矩阵</a>、<a class=\"wiki-link\" href=\"#/learn/note/note-021\" data-wiki=\"向量空间\">向量空间</a></p>\n<hr>\n<h2>四、本节小结</h2>\n<table>\n<thead>\n<tr>\n<th>概念</th>\n<th>矩阵表示</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>线性变换</td>\n<td>保持加法与数乘</td>\n</tr>\n<tr>\n<td>在基下的矩阵</td>\n<td>把 $T(\\alpha_j)$ 用基表示，系数作列</td>\n</tr>\n<tr>\n<td>换基</td>\n<td>$B=P^{-1}AP$</td>\n</tr>\n<tr>\n<td>像空间</td>\n<td>列空间，维数 $R(A)$</td>\n</tr>\n<tr>\n<td>核空间</td>\n<td>零空间，维数 $n-R(A)$</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-1\" data-wiki=\"6-1 线性空间\">6-1 线性空间</a> ｜ <strong>下一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-3\" data-wiki=\"6-3 线性空间与线性变换测验卷\">6-3 线性空间与线性变换测验卷</a> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
+    "summaryTitle": "思考题与本节小结"
   },
   {
     "id": "book-6-3",
@@ -10032,7 +10433,9 @@ export const BOOK_NOTES = [
     ],
     "bookSection": "6-3",
     "shortTitle": "6-3 线性空间与线性变换测验卷",
-    "pages": "p77–p80"
+    "pages": "p77–p80",
+    "summaryHtml": "<h2>三、整卷复盘</h2>\n<table>\n<thead>\n<tr>\n<th>题</th>\n<th>核心</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>迹零空间，维数 3</td>\n</tr>\n<tr>\n<td>2</td>\n<td>求导把 $x^2e^x$ 降次</td>\n</tr>\n<tr>\n<td>3</td>\n<td>生成空间维数</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$AX=0$ 逐行约束</td>\n</tr>\n<tr>\n<td>5</td>\n<td>行最简形找主元列</td>\n</tr>\n<tr>\n<td>6</td>\n<td>合同变换的矩阵</td>\n</tr>\n<tr>\n<td>7</td>\n<td>迹的投影</td>\n</tr>\n<tr>\n<td>8</td>\n<td>左乘矩阵的矩阵表示</td>\n</tr>\n</tbody></table>\n<p><strong>上一节</strong>：<a class=\"wiki-link\" href=\"#/learn/note/book-6-2\" data-wiki=\"6-2 线性变换及其矩阵表示\">6-2 线性变换及其矩阵表示</a> ｜ <strong>返回</strong>：<span class=\"wiki-link wiki-link--missing\" title=\"暂未收录：习题册-首页\">习题册-首页</span> ｜ <strong>章首页</strong>：<a class=\"wiki-link\" href=\"#/learn/note/note-034\" data-wiki=\"第6章 线性空间与线性变换\">第6章 线性空间与线性变换</a></p>\n",
+    "summaryTitle": "整卷复盘"
   }
 ];
 export const BOOK_SECTIONS = [

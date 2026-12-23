@@ -1,5 +1,5 @@
 // 通用学习站应用：哈希路由、章节笔记、题库、模拟卷、公式、资源与本地学习档案。
-import * as DATA from './data.js?v=20261223-3';
+import * as DATA from './data.js?v=20261223-4';
 const { SITE, NAV, CHAPTERS, NOTES, QUESTIONS, EXAMS, FORMULAS, RESOURCES, STUDY_TIPS, BOOK_NOTES = [], BOOK_SECTIONS = [] } = DATA;
 import { Store, streakDays } from './store.js';
 import { icon, esc, toast, copyText, downloadText, ring, emptyState, fmtDate } from './ui.js';
@@ -334,7 +334,7 @@ function questionRow(q) {
   const st = Store.get();
   const wrong = Boolean(st.wrong[q.id]);
   return `<article class="res-card">
-    <div class="res-card__top"><div class="res-card__badges"><span class="badge badge--soft">${esc(chapterLabel(q.chapter))}</span><span class="badge badge--soft">${esc(typeLabel(q.type))}</span><span class="badge badge--soft">难度 ${'★'.repeat(q.difficulty || 2)}</span>${wrong ? '<span class="badge badge--soft" style="color:var(--red);">错题</span>' : ''}</div></div>
+    <div class="res-card__top"><div class="res-card__badges"><span class="badge badge--soft">${esc(chapterLabel(q.chapter))}</span><span class="badge badge--soft">${esc(typeLabel(q.type))}</span><span class="badge badge--soft">难度 ${'★'.repeat(q.difficulty || 2)}</span>${q.bookRef ? `<span class="badge badge--soft">${esc(q.kind === 'exercise' ? '习题册 ' : '')}${esc(q.bookRef)}</span>` : ''}${wrong ? '<span class="badge badge--soft" style="color:var(--red);">错题</span>' : ''}</div></div>
     <h3><a href="#/quiz/q/${esc(q.id)}">${esc(q.title || `第 ${q.no || ''} 题`)}</a></h3>
     <p class="res-card__why">${esc(questionExcerpt(q))}</p>
     <div class="res-card__foot"><a class="res-card__link" href="#/quiz/q/${esc(q.id)}">去做题 ${icon('arrowRight', 14)}</a><span class="small muted">${esc(questionStatus(q))}</span></div>
@@ -408,7 +408,7 @@ function renderQuestion(ctx, qid) {
   <div class="row row--between row--wrap" style="margin-bottom:14px;">
     <a class="btn btn--ghost btn--sm" href="#/quiz">${icon('arrowRight', 14)} 返回题库</a>
     <div class="q-toolbar">
-      <div class="chip-row"><span class="chip">${esc(chapterLabel(q.chapter))}</span><span class="chip">${esc(typeLabel(q.type))}</span><span class="chip">难度 ${'★'.repeat(q.difficulty || 2)}</span></div>
+      <div class="chip-row">${q.bookRef ? `<span class="chip" style="color:var(--accent);">${esc(q.kind === 'exercise' ? '习题册 ' : '')}${esc(q.bookRef)}</span>` : ''}<span class="chip">${esc(chapterLabel(q.chapter))}</span><span class="chip">${esc(typeLabel(q.type))}</span><span class="chip">难度 ${'★'.repeat(q.difficulty || 2)}</span></div>
       <button class="btn btn--ghost btn--sm q-fav-btn ${bm ? 'is-on' : ''}" type="button" data-toggle-bookmark="${esc(q.id)}" aria-pressed="${bm}" title="${bm ? '取消收藏题目' : '收藏题目'}">${icon('bookmark', 16)} ${bm ? '已收藏' : '收藏题目'}</button>
       ${next ? `<a class="btn btn--accent btn--sm q-next-btn" href="#/quiz/q/${esc(next.id)}" title="下一题" aria-label="下一题">${icon('arrowRight', 18)}</a>` : `<button class="btn btn--ghost btn--sm q-next-btn" type="button" disabled title="已经是最后一题" aria-label="已经是最后一题">${icon('arrowRight', 18)}</button>`}
     </div>
@@ -604,7 +604,8 @@ function renderBookSection(ctx, id) {
   <div class="row row--between row--wrap" style="margin-bottom:14px;"><a class="btn btn--ghost btn--sm" href="#/book">${icon('arrowRight', 14)} 返回习题册</a><div class="btn-row">${note ? `<a class="btn btn--soft btn--sm" href="#/learn/note/${esc(note.id)}">${icon('book', 14)} 先读本节精讲</a>` : ''}<a class="btn btn--accent btn--sm" href="#/quiz/q/${esc(qs[0]?.id || '')}">${icon('play', 14)} 从第 1 题开始</a></div></div>
   ${pageHead(`EXERCISE ${esc(s.id)}`, esc(s.title), `原书 ${esc(s.pages || '')} · 共 ${qs.length} 题 · 按原书题号顺序排列。建议先自己做，再点开答案与解析。`)}
   <div class="callout" style="margin-bottom:18px;">${icon('info', 17)}<div><strong>本节顺序：</strong>概念精讲 → 知识点巩固练习 → 练习题 → 思考题。做完一题点“查看题目与解析”，错题会自动进入错题本。</div></div>
-  <div class="grid grid--2">${qs.map(bookQuestionRow).join('')}</div>`;
+  <div class="grid grid--2">${qs.map(bookQuestionRow).join('')}</div>
+  ${note?.summaryHtml ? `<section class="section book-summary"><div class="section-head"><div class="section-head__left"><div class="section-head__kicker">SUMMARY</div><h2>${esc(note.summaryTitle || '本节小结')}</h2></div></div><article class="card" style="padding:clamp(18px,3vw,30px);"><div class="md-body">${note.summaryHtml}</div></article></section>` : ''}`;
 }
 
 /* ── 知识图谱 ─────────────────────────────────────────────────────────── */
